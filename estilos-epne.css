@@ -1,0 +1,1571 @@
+/* ===================================================
+   1. CONFIGURACIÓN GENERAL
+   =================================================== */
+
+:root {
+    --epne-texto: var(--marron);
+    --epne-fondo: var(--fondo);
+    --epne-borde: var(--borde);
+}
+
+body {
+    background: var(--epne-fondo);
+    color: #15192D;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Aprovechar el ancho disponible */
+#quarto-content .page-columns {
+  max-width: 100% !important;
+}
+
+#quarto-content main {
+  max-width: none !important;
+  padding-top: 0 !important;
+}
+
+main.content {
+  width: 100%;
+  max-width: none !important;
+  min-width: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Ocultar encabezado automático */
+#title-block-header {
+  display: none !important;
+}
+
+/* ===================================================
+   2. ENCABEZADO HORIZONTAL
+   =================================================== */
+
+/* Título a la izquierda y filtros a la derecha */
+.epne-cabecera {
+  display: grid;
+  grid-template-columns:
+    minmax(300px, 0.9fr)
+    minmax(0, 2.1fr);
+
+  align-items: center;
+  gap: 18px;
+
+  margin: 4px 0 14px;
+  width: 100%;
+}
+
+/* Título principal */
+.epne-cabecera-titulo {
+  min-width: 0;
+}
+
+/* Título principal */
+.epne-cabecera-titulo h1 {
+    color: #392516;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(23px, 1.8vw, 30px);
+    font-weight: 750;
+    line-height: 1.15;
+    margin: 0 0 4px;
+    border: none;
+}
+
+/* Subtítulo principal */
+.epne-cabecera-titulo p {
+    color: #675E59;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* ===================================================
+   3. FILTROS COMPACTOS
+   =================================================== */
+
+.epne-filtros {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    auto;
+
+  gap: 8px;
+  align-items: stretch;
+
+  margin: 0;
+  min-width: 0;
+  overflow: visible;
+}
+
+/* Recuadro de cada filtro */
+.epne-filtro-card {
+  background: #FFFFFF;
+  border: 1px solid var(--epne-borde);
+  border-radius: 9px;
+
+  padding: 7px 9px;
+  min-width: 0;
+
+  box-shadow:
+    0 3px 10px rgba(20,54,92,0.04);
+}
+
+/* Etiqueta superior */
+.epne-filtro-card > label {
+  display: block;
+
+  color: var(--epne-texto);
+  font-size: 12px;
+  font-weight: 700;
+
+  margin-bottom: 4px;
+}
+
+/* Selectores */
+.epne-filtro-card select,
+.epne-selector-multiple {
+  width: 100%;
+  height: 34px;
+  box-sizing: border-box;
+
+  background: #FFFFFF;
+  border: 1px solid #D6E1EF;
+  border-radius: 6px;
+
+  padding: 5px 8px;
+
+  color: var(--epne-texto);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Selectores múltiples */
+.epne-selector-multiple {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+}
+
+.epne-selector-texto {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.epne-filtro-card select:focus,
+.epne-selector-multiple:focus {
+  outline: none;
+  border-color: #2465B0;
+
+  box-shadow:
+    0 0 0 2px rgba(36,101,176,0.1);
+}
+
+/* ===================================================
+   4. BOTÓN LIMPIAR FILTROS
+   =================================================== */
+
+.epne-filtro-acciones {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.epne-boton-limpiar {
+  background: #F7FAFD;
+  border: 1px solid #CBD8E8;
+  border-radius: 8px;
+
+  padding: 10px 12px;
+  height: 38px;
+
+  color: #0E3D75;
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.epne-boton-limpiar:hover {
+  background: #EAF1FA;
+}
+
+/* ===================================================
+   5. MENÚS FLOTANTES
+   =================================================== */
+
+.epne-menu-flotante {
+  position: fixed;
+  z-index: 99999;
+
+  box-sizing: border-box;
+  max-height: 260px;
+  overflow-y: auto;
+
+  background: #FFFFFF;
+  border: 1px solid #D6E1EF;
+  border-radius: 9px;
+
+  padding: 10px;
+
+  box-shadow:
+    0 12px 28px rgba(15,47,84,0.18);
+}
+
+.epne-menu-flotante[hidden] {
+  display: none !important;
+}
+
+.epne-opcion {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 7px 5px;
+  margin: 0;
+
+  color: #23466E;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.epne-opcion:hover {
+  background: #F0F5FB;
+}
+
+.epne-opcion input {
+  accent-color: #0E3D75;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+/* ===================================================
+   6. TARJETAS DE INDICADORES
+   =================================================== */
+
+
+.epne-tarjetas {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin: 0 0 14px;
+}
+
+.epne-tarjeta {
+
+    /* Fondo */
+    background-color: #FFFFFF;
+
+    /* Bordes */
+    border: 1px solid var(--epne-borde);
+    border-left: 5px solid;
+
+    /* Redondeo de esquinas */
+    border-radius: 12px;
+
+    /* Espacios interiores */
+    padding: 16px 20px;
+
+    /* Dimensiones */
+    min-width: 0;
+    box-sizing: border-box;
+
+    /* Sombra */
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Desembolsos */
+.epne-tarjeta.azul {
+    border-left-color: var(--bronce);
+}
+
+/* Amortizaciones */
+.epne-tarjeta.verde {
+    border-left-color: var(--rojo);
+}
+
+/* Intereses */
+.epne-tarjeta.dorado {
+    border-left-color: var(--plata);
+}
+
+/* Flujo neto de capital */
+.epne-tarjeta.morado {
+    border-left-color: var(--violeta);
+}
+
+/* Título del indicador */
+.epne-etiqueta {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #392516;
+    font-size: 17px;
+    font-weight: 700;
+
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+/* Valor del indicador */
+.epne-valor {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #15192D;
+    font-size: 29px;
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    margin-top: 0px;
+    margin-bottom: 10px;
+
+    font-variant-numeric: tabular-nums;
+
+    overflow-wrap: anywhere;
+}
+
+/* Unidad de medida */
+.epne-unidad {
+
+    color: #675E59;
+    font-size: 12px;
+    font-weight: 400;
+
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+/* ===================================================
+   7. CONTENEDOR DE GRÁFICOS
+   =================================================== */
+
+.epne-graficos {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 12px;
+  margin: 0 0 14px;
+
+  align-items: start;
+}
+
+/* Recuadro de cada gráfico */
+.epne-panel {
+  background: #FFFFFF;
+  border: 1px solid var(--epne-borde);
+  border-radius: 12px;
+
+  padding: 12px 14px;
+  min-width: 0;
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 14px rgba(20,54,92,0.05);
+}
+
+/* ===================================================
+   8. TÍTULOS DINÁMICOS DENTRO DE GRÁFICOS
+   =================================================== */
+
+.epne-encabezado-panel {
+  margin: 0 0 8px;
+}
+
+/* Título del gráfico */
+.epne-panel h3 {
+    color: #392516;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 3px;
+    border: none;
+}
+
+/* Entidad seleccionada */
+.epne-entidad-titulo {
+    color: #675E59;
+    font-size: 0.88em;
+    font-weight: 550;
+    overflow-wrap: anywhere;
+}
+
+/* Subtítulo del gráfico */
+.epne-subtitulo {
+    color: #675E59;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* ===================================================
+   9. GRÁFICOS OBSERVABLE PLOT
+   =================================================== */
+
+.epne-panel svg.plot {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.epne-panel figure {
+  max-width: 100%;
+  margin: 0;
+}
+
+.epne-panel .cell,
+.epne-panel .cell-output {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.epne-graficos .observablehq {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Proyectos con altura variable */
+.epne-graficos-proyectos .epne-panel {
+  align-self: start;
+}
+
+/* ===================================================
+   10. TABLAS
+   =================================================== */
+
+/* ===================================================
+   10. TABLAS EJECUTIVAS INSTITUCIONALES
+   =================================================== */
+
+/* Contenedor general de la tabla */
+.epne-panel-tabla {
+  background: #FFFFFF;
+  border: 1px solid #DFDAD1;
+  border-radius: 12px;
+
+  padding: 16px 18px;
+  margin-bottom: 14px;
+
+  overflow-x: auto;
+}
+
+/* Configuración general */
+.epne-panel-tabla table {
+  width: 100%;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #3E2C1E;
+
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* Encabezado */
+.epne-panel-tabla thead {
+  background: #3E2C1E;
+}
+
+/* Celdas del encabezado */
+.epne-panel-tabla th {
+  background: #3E2C1E !important;
+  color: #FFFFFF !important;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  padding: 10px 12px;
+
+  border: none;
+  vertical-align: middle;
+}
+
+/* Celdas del cuerpo */
+.epne-panel-tabla td {
+  color: #3E2C1E;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  padding: 10px 12px;
+
+  border-bottom: 1px solid #DFDAD1;
+  vertical-align: middle;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* Filas impares */
+.epne-panel-tabla tbody tr:nth-child(odd) {
+  background: #FFFFFF;
+}
+
+/* Filas pares */
+.epne-panel-tabla tbody tr:nth-child(even) {
+  background: #F3F1EA;
+}
+
+/* Resaltar fila al pasar el cursor */
+.epne-panel-tabla tbody tr:hover {
+  background: #E9E3D7;
+}
+
+/* Fila de totales */
+.epne-panel-tabla tfoot td {
+  background: #3E2C1E !important;
+  color: #FFFFFF !important;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  padding: 11px 12px;
+  border: none;
+}
+
+/* Alinear columnas numéricas */
+.epne-panel-tabla th,
+.epne-panel-tabla td {
+  text-align: right;
+}
+
+/* Primera columna a la izquierda */
+.epne-panel-tabla th:first-child,
+.epne-panel-tabla td:first-child {
+  text-align: left;
+}
+
+/* Nota al pie de tabla */
+.epne-nota-tabla {
+  color: #756B62;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  margin-top: 12px;
+}
+
+/* ===================================================
+   AJUSTE DE ALINEACIÓN Y NOMBRES DE PROYECTOS
+   =================================================== */
+
+/* Primera columna alineada a la izquierda */
+.epne-panel-tabla table th:first-child,
+.epne-panel-tabla table td:first-child {
+  text-align: left !important;
+}
+
+/* Entidad y proyecto en la tabla de operaciones */
+.epne-panel-tabla table:has(th:nth-child(6)) th:nth-child(2),
+.epne-panel-tabla table:has(th:nth-child(6)) td:nth-child(2),
+.epne-panel-tabla table:has(th:nth-child(6)) th:nth-child(3),
+.epne-panel-tabla table:has(th:nth-child(6)) td:nth-child(3) {
+  text-align: left !important;
+}
+
+/* Mostrar el nombre completo del proyecto */
+.epne-panel-tabla table:has(th:nth-child(6)) td:nth-child(3) {
+
+  white-space: normal !important;
+  text-overflow: clip !important;
+  overflow: visible !important;
+  overflow-wrap: break-word;
+
+  font-size: 13px;
+  line-height: 1.4;
+
+  padding-top: 8px;
+  padding-bottom: 8px;
+
+}
+
+/* ===================================================
+   11. REDUCIR ESPACIOS DE QUARTO
+   =================================================== */
+
+#quarto-content main > .cell,
+#quarto-content main > .cell > .cell-output {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+#quarto-content main > .observablehq {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* ===================================================
+   12. PANTALLAS MEDIANAS
+   =================================================== */
+
+@media (max-width: 1400px) {
+
+  .epne-cabecera {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .epne-filtros {
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr)) auto;
+  }
+}
+
+@media (max-width: 1050px) {
+
+  .epne-graficos {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .epne-filtros {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .epne-filtro-acciones {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .epne-tarjetas {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ===================================================
+   13. CELULARES
+   =================================================== */
+
+@media (max-width: 650px) {
+
+  main.content {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .epne-cabecera {
+    grid-template-columns: 1fr;
+  }
+
+  .epne-cabecera-titulo h1 {
+    font-size: 25px;
+  }
+
+  .epne-graficos,
+  .epne-filtros,
+  .epne-tarjetas {
+    grid-template-columns: 1fr;
+  }
+
+  .epne-filtro-acciones {
+    grid-column: auto;
+  }
+
+  .epne-boton-limpiar {
+    width: 100%;
+  }
+
+  .epne-panel h3 {
+    font-size: 16px;
+  }
+}
+
+
+/*--------------------------------------------------------------------------------*/
+
+/* ============================================================
+   PROGRAMACIÓN DE PAGOS DE DEUDA - EPNE
+   ============================================================ */
+
+
+/* ============================================================
+   1. VARIABLES
+   ============================================================ */
+
+.epne-programacion {
+
+    --pago-marron: #3E2C1E;
+    --pago-blanco: #FFFFFF;
+    --pago-fondo: #F3F1EA;
+    --pago-gris: #71675F;
+    --pago-borde: #DDD6CB;
+
+    --pago-dorado: #F0B429;
+    --pago-bronce: #8C6D3F;
+    --pago-violeta: #3B1E6E;
+    --pago-verde: #6E8B5A;
+
+    font-family: Arial, sans-serif;
+
+    width: 100%;
+
+    min-width: 0;
+
+    max-width: 100%;
+
+}
+
+
+.epne-programacion * {
+
+    box-sizing: border-box;
+
+}
+
+
+/* ============================================================
+   2. DISTRIBUCIÓN DE LOS CARDS
+   ============================================================ */
+
+.epne-programacion-cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin: 4px 0 8px;
+
+}
+
+
+/* ============================================================
+   3. DISEÑO INSTITUCIONAL DE LOS CARDS
+   ============================================================ */
+
+.epne-programacion-card {
+
+    background-color: #FFFFFF !important;
+
+    border: 1px solid #DCE0E5;
+
+    border-left: 5px solid #F0B429;
+
+    border-radius: 12px;
+
+    padding: 10px 20px;
+
+    min-width: 0;
+
+    min-height: 96px;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.03);
+
+}
+
+
+/* Título */
+
+.epne-programacion-card > p:first-child {
+
+    color: #3E2C1E;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    margin: 0 0 4px;
+
+}
+
+
+/* Valor principal */
+
+.epne-programacion-card .cell-output-display p,
+.epne-programacion-card .cell-output-markdown p {
+
+    color: #3E2C1E;
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    margin: 0;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* Descripción inferior */
+
+.epne-programacion-card > p:last-child {
+
+    color: #71675F;
+
+    font-size: 12px;
+
+    margin: 5px 0 0;
+
+}
+
+
+/* ============================================================
+   4. COLORES LATERALES DE LOS CARDS
+   ============================================================ */
+
+.epne-card-servicio {
+
+    border-left-color: #F0B429;
+
+}
+
+
+.epne-card-capital {
+
+    border-left-color: #8C6D3F;
+
+}
+
+
+.epne-card-intereses {
+
+    border-left-color: #3B1E6E;
+
+}
+
+
+.epne-card-vencimientos {
+
+    border-left-color: #6E8B5A;
+
+}
+
+
+/* ============================================================
+   5. ELIMINAR SCROLL DE LOS CARDS
+   ============================================================ */
+
+.epne-programacion-card .cell,
+.epne-programacion-card .cell-output,
+.epne-programacion-card .cell-output-display,
+.epne-programacion-card .cell-output-markdown {
+
+    overflow: visible !important;
+
+    height: auto !important;
+
+    max-height: none !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+}
+
+
+.epne-programacion-card * {
+
+    scrollbar-width: none !important;
+
+}
+
+
+.epne-programacion-card *::-webkit-scrollbar {
+
+    display: none !important;
+
+}
+
+
+/* ============================================================
+   6. PANEL PRINCIPAL
+   ============================================================ */
+
+.epne-programacion-panel {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 3fr)
+        minmax(0, 3fr);
+
+    gap: 18px;
+
+    align-items: start;
+
+    width: 100%;
+
+    min-width: 0;
+
+    background-color: #FFFFFF !important;
+
+    border: 1px solid #DDD6CB;
+
+    border-radius: 12px;
+
+    padding: 16px;
+
+    margin-bottom: 16px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.025);
+
+}
+
+
+/* ============================================================
+   7. CONTENEDOR DEL GRÁFICO
+   ============================================================ */
+
+.epne-programacion-grafico {
+
+    width: 100%;
+
+    min-width: 0;
+
+    max-width: 100%;
+
+}
+
+
+/* ============================================================
+   8. CONTENEDOR DE LA TABLA
+   ============================================================ */
+
+.epne-programacion-detalle {
+
+    width: 100%;
+
+    min-width: 0;
+
+    max-width: 100%;
+
+    border-left: 1px solid #DDD6CB;
+
+    padding-left: 16px;
+
+}
+
+
+/* ============================================================
+   9. TÍTULOS Y SUBTÍTULOS
+   ============================================================ */
+
+.epne-programacion-panel h4 {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #3E2C1E;
+
+    margin: 0 0 5px;
+
+    padding: 0;
+
+    border: none;
+
+}
+
+
+.epne-programacion-subtitulo {
+
+    color: #71675F;
+
+    font-size: 16px;
+
+}
+
+
+/* ============================================================
+   10. DESPLAZAMIENTO DE LA TABLA
+   ============================================================ */
+
+.epne-programacion-tabla-scroll {
+
+    width: 100%;
+
+    max-height: 440px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #BFB4A4 #F3F1EA;
+
+}
+
+
+/* Evitar desplazamientos internos adicionales */
+
+.epne-programacion-tabla-scroll .cell,
+.epne-programacion-tabla-scroll .cell-output,
+.epne-programacion-tabla-scroll .cell-output-display {
+
+    overflow: visible !important;
+
+    max-height: none !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+}
+
+
+/* ============================================================
+   11. ESTILO GENERAL DE LA TABLA
+   ============================================================ */
+
+.epne-programacion-tabla {
+
+    width: 100% !important;
+
+    min-width: 540px;
+
+    table-layout: fixed;
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    color: #3E2C1E;
+
+    margin: 0 !important;
+
+}
+
+
+/* ============================================================
+   12. ENCABEZADOS
+   ============================================================ */
+
+.epne-programacion-tabla thead th {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 3;
+
+    background-color: #3E2C1E !important;
+
+    color: #FFFFFF !important;
+
+    padding: 13px 8px;
+
+    font-weight: 700;
+
+    font-size: 12px;
+
+    vertical-align: middle;
+
+    border: none !important;
+
+}
+
+
+/* ============================================================
+   13. FILAS Y CELDAS
+   ============================================================ */
+
+.epne-programacion-tabla tbody td {
+
+    padding: 13px 8px;
+
+    vertical-align: middle;
+
+    border-bottom: 1px solid #DDD6CB;
+
+    line-height: 1.45;
+
+}
+
+
+.epne-programacion-tabla tbody tr:nth-child(odd) td {
+
+    background-color: #F0F0F0;
+
+}
+
+
+.epne-programacion-tabla tbody tr:nth-child(even) td {
+
+    background-color: #F3F1EA;
+
+}
+
+
+.epne-programacion-tabla tbody tr:hover td {
+
+    background-color: #E9E2D5;
+
+}
+
+
+/* ============================================================
+   14. ANCHO DE LAS COLUMNAS
+   ============================================================ */
+
+
+/* Fecha de vencimiento */
+
+.epne-programacion-tabla th:nth-child(1),
+.epne-programacion-tabla td:nth-child(1) {
+
+    width: 17%;
+
+    text-align: center;
+
+}
+
+
+.epne-programacion-tabla tbody td:nth-child(1) {
+
+    white-space: nowrap;
+
+}
+
+
+/* Entidad */
+
+.epne-programacion-tabla th:nth-child(2),
+.epne-programacion-tabla td:nth-child(2) {
+
+    width: 10%;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+}
+
+
+/* Proyecto / Crédito */
+
+.epne-programacion-tabla th:nth-child(3),
+.epne-programacion-tabla td:nth-child(3) {
+
+    width: 34%;
+
+    text-align: left;
+
+    white-space: normal;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* Capital, intereses y total */
+
+.epne-programacion-tabla th:nth-child(n+4),
+.epne-programacion-tabla td:nth-child(n+4) {
+
+    width: 13%;
+
+    text-align: right;
+
+    white-space: nowrap;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* ============================================================
+   15. FILA TOTAL FIJA
+   ============================================================ */
+
+.epne-programacion-tabla tbody tr:last-child td {
+
+    position: sticky;
+
+    bottom: 0;
+
+    z-index: 2;
+
+    background-color: #3E2C1E !important;
+
+    color: #FFFFFF !important;
+
+    font-weight: 700;
+
+    border: none !important;
+
+}
+
+
+/* ============================================================
+   16. CONTENEDORES DE PLOTLY
+   ============================================================ */
+
+.epne-programacion-grafico .cell,
+.epne-programacion-grafico .cell-output,
+.epne-programacion-grafico .cell-output-display,
+.epne-programacion-grafico .plotly-graph-div {
+
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    min-width: 0 !important;
+
+    margin: 0;
+
+}
+
+
+.epne-programacion-grafico .cell-output,
+.epne-programacion-grafico .cell-output-display {
+
+    overflow: visible !important;
+
+    max-height: none !important;
+
+}
+
+
+/* ============================================================
+   17. PROTEGER COLORES DE LAS BARRAS
+   ============================================================ */
+
+.epne-programacion-grafico
+.barlayer
+.trace:nth-child(1)
+.point path {
+
+    fill: #8C6D3F !important;
+
+}
+
+
+.epne-programacion-grafico
+.barlayer
+.trace:nth-child(2)
+.point path {
+
+    fill: #3B1E6E !important;
+
+}
+
+
+/* ============================================================
+   18. DISEÑO RESPONSIVO
+   ============================================================ */
+
+@media (max-width: 1400px) {
+
+    .epne-programacion-card .cell-output-display p,
+    .epne-programacion-card .cell-output-markdown p {
+
+        font-size: 25px;
+
+    }
+
+    .epne-programacion-tabla {
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+@media (max-width: 1050px) {
+
+    .epne-programacion-cards {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    .epne-programacion-panel {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+    }
+
+    .epne-programacion-detalle {
+
+        border-left: none;
+
+        border-top: 1px solid #DDD6CB;
+
+        padding-left: 0;
+
+        padding-top: 16px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .epne-programacion-cards {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+    }
+
+    .epne-programacion-panel {
+
+        padding: 12px;
+
+    }
+
+}
+
+/* -----------------------------------------------------------------------------------*/
+
+/* ============================================================
+   ALTURA DE LA TABLA DETALLADA DE OPERACIONES
+   ============================================================ */
+
+form[class*="inputs-"]:has(
+    th:first-child
+) {
+
+    max-width: 100%;
+
+}
+
+form[class*="inputs-"]:has(
+    th:first-child
+) > div {
+
+    max-height: 650px !important;
+
+}
+
+form[class*="inputs-"] tbody td {
+
+    padding-top: 8px;
+
+    padding-bottom: 8px;
+
+    font-size: 13px;
+
+}
+
+form[class*="inputs-"] thead th {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 2;
+
+    background-color: #3E2C1E;
+
+    color: #FFFFFF;
+
+}
+
+
+/* ============================================================
+   PROGRAMACIÓN EPNE: FILTRO ENTIDAD Y COLUMNA ESTADO
+   Únicos ajustes al CSS original.
+   ============================================================ */
+
+/* Filtro alineado con el título, sin cambiar las pestañas. */
+.epne-programacion-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 4px;
+}
+
+.epne-programacion-encabezado h1 {
+    color: #3E2C1E;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.epne-programacion-filtro {
+    display: grid;
+    gap: 5px;
+    width: 270px;
+    max-width: 100%;
+    padding: 9px 12px;
+    background: #FFFFFF;
+    border: 1px solid #DDD6CB;
+    border-radius: 10px;
+    color: #3E2C1E;
+    font: 600 13px Arial, sans-serif;
+}
+
+.epne-programacion-filtro select {
+    width: 100%;
+    height: 36px;
+    padding: 5px 10px;
+    background: #FFFFFF;
+    border: 1px solid #DDD6CB;
+    border-radius: 6px;
+    color: #3E2C1E;
+}
+
+/* Anchos para las siete columnas de la tabla. */
+.epne-programacion-tabla {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+}
+/* Fecha */
+.epne-programacion-tabla th:nth-child(1),
+.epne-programacion-tabla td:nth-child(1) {
+    width: 13%;
+}
+
+/* Entidad */
+.epne-programacion-tabla th:nth-child(2),
+.epne-programacion-tabla td:nth-child(2) {
+    width: 9%;
+}
+
+/* Proyecto */
+.epne-programacion-tabla th:nth-child(3),
+.epne-programacion-tabla td:nth-child(3) {
+    width: 29%;
+}
+
+/* Capital */
+.epne-programacion-tabla th:nth-child(4),
+.epne-programacion-tabla td:nth-child(4) {
+    width: 10%;
+    text-align: right;
+}
+
+/* Intereses */
+.epne-programacion-tabla th:nth-child(5),
+.epne-programacion-tabla td:nth-child(5) {
+    width: 11%;
+    text-align: right;
+}
+
+/* Total */
+.epne-programacion-tabla th:nth-child(6),
+.epne-programacion-tabla td:nth-child(6) {
+    width: 10%;
+    text-align: right;
+}
+
+/* Estado */
+.epne-programacion-tabla th:nth-child(7),
+.epne-programacion-tabla td:nth-child(7) {
+    width: 18%;
+    text-align: center;
+}
+
+.epne-programacion-tabla th,
+.epne-programacion-tabla td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding: 8px 4px;
+}
+
+@media (max-width: 700px) {
+    .epne-programacion-encabezado h1 { font-size: 26px; }
+    .epne-programacion-filtro { width: 100%; }
+}
+
+/* Alinear las pestañas nativas junto al filtro Entidad en escritorio. */
+@media (min-width: 1400px) {
+    .epne-programacion-bloque {
+        position: relative;
+    }
+    .epne-programacion-bloque .epne-programacion-encabezado {
+        flex-wrap: nowrap;
+    }
+    .epne-programacion-bloque .epne-programacion-encabezado h1 {
+        max-width: calc(100% - 530px);
+    }
+    .epne-programacion-bloque .epne-programacion-filtro {
+        box-sizing: border-box;
+        flex: 0 0 270px;
+    }
+    .epne-programacion-bloque :is(.nav-tabs, [role="tablist"]) {
+        position: absolute;
+        top: 13px;
+        right: 282px;
+        z-index: 2;
+        display: flex;
+        width: max-content;
+        margin: 0;
+    }
+}
+.epne-programacion > .tab-content {
+    padding-top: 6px;
+}
+.epne-programacion-tabla thead th,
+.epne-programacion-tabla tbody td {
+    font-size: 13px;
+}
+
+/* Fecha de corte debajo del subtítulo del tablero de créditos. */
+.epne-cabecera-titulo .epne-fecha-corte {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Cámara superpuesta, sin espacio adicional en el gráfico. */
+.epne-imagen-contenedor { position: relative; min-width: 0; }
+.epne-descargar-imagen {
+  position: absolute;
+  top: 2px;
+  right: 3px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: rgba(255,255,255,.85);
+  color: #747474;
+  opacity: 0;
+  pointer-events: none;
+  cursor: pointer;
+}
+.epne-imagen-contenedor:hover .epne-descargar-imagen,
+.epne-descargar-imagen:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+@media (hover: none) {
+  .epne-descargar-imagen { opacity: 1; pointer-events: auto; }
+}

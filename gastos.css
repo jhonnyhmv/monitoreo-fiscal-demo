@@ -1,0 +1,147 @@
+.ingresos-cabecera, .ingresos-filtros {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ingresos-cabecera { justify-content: space-between; margin-bottom: 18px; }
+.ingresos-tarjeta {
+  padding: 16px; min-width: 0; background: white;
+  border: 1px solid var(--ing-borde); border-radius: 10px;
+}
+#gastos-spnf { --ing-borde: #e4dcd2; color: #3e2c1e; margin-bottom: 22px; }
+#gastos-spnf h1 { font-size: clamp(23px,2.2vw,30px); margin: 0; }
+#gastos-spnf h2 { font-size: 17px; margin: 0 0 8px; }
+#gastos-spnf .ingresos-cabecera { margin-bottom: 4px; }
+.gastos-columnas { display: grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: 8px; }
+.gastos-columnas .ingresos-tarjeta { padding: 9px 10px; }
+.gastos-nota { font-size: 12px; margin: 4px 0 7px; }
+.gastos-opciones { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 150px; max-height: 270px; overflow: auto; background: white; border: 1px solid var(--ing-borde); padding: 8px; }
+.gastos-opciones label { display: flex; align-items: center; gap: 6px; padding: 3px; font-size: 13px; }
+#gastos-spnf table { width: 100%; border-collapse: collapse; font-size: 12px; }
+#gastos-spnf th, #gastos-spnf td { border-bottom: 1px solid var(--ing-borde); padding: 6px 4px; }
+#gastos-spnf th:last-child, #gastos-spnf td:last-child { text-align: right; white-space: nowrap; }
+@media (max-width: 900px) { .gastos-columnas { grid-template-columns: minmax(0,1fr); } }
+
+#gastos-spnf {
+  margin-bottom: 24px;
+}
+
+#gastos-spnf th { background: #3e2c1e; color: white; text-align: left; }
+#gastos-spnf tbody tr:nth-child(odd) { background: #f6f3ed; }
+#gastos-spnf td:nth-child(3) { text-align: right; white-space: nowrap; }
+.gastos-ranking-actual, .gastos-ranking-anterior {
+  background: linear-gradient(90deg, var(--tono) var(--ancho), transparent 0);
+  color: #3e2c1e;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  padding: 1px 3px;
+}
+.gastos-ranking-actual { --tono: #d8c5a6; }
+.gastos-ranking-anterior { --tono: #f4ccc8; color: #a92b24; }
+
+/* Panel compartido, con divisor y encabezado de tabla como en Créditos al TGN. */
+#gastos-spnf .gastos-columnas { gap: 0; padding: 15px 16px; align-items: start; }
+#gastos-spnf .gastos-columnas > .ingresos-tarjeta { border: 0; padding: 0; border-radius: 0; }
+#gastos-spnf .gastos-columnas > section { border-left: 1px solid var(--ing-borde); padding-left: 15px; }
+#gastos-spnf .gastos-columnas h2 { font-size: 22px; }
+#gastos-spnf th, #gastos-spnf td { padding: 8px 6px; }
+#gastos-spnf tbody tr:nth-child(even) { background: #f4f1eb; }
+#gastos-spnf tbody tr:nth-child(odd) { background: #fff; }
+#gastos-spnf th:not(:first-child) { text-align: right; white-space: normal; }
+@media (max-width: 900px) {
+  #gastos-spnf .gastos-columnas > section { border-left: 0; padding-left: 0; }
+}
+
+/* SPNF NOMINAL: anchos y tamaños de letra de este bloque. */
+#gastos-spnf {
+  --gastos-letra-filtros: 13px;
+  --gastos-letra-tabla: 13px;
+  --gastos-letra-resumen: 12px;
+  --gastos-letra-titulo-cuadro: 23px;
+}
+#gastos-spnf .gastos-columnas { grid-template-columns: minmax(0,3fr) minmax(0,1fr); align-items: start; }
+#gastos-spnf .gastos-columnas h2 { font-size: var(--gastos-letra-titulo-cuadro); }
+#gastos-spnf table { font-size: var(--gastos-letra-tabla); margin-bottom: 0; }
+#gastos-spnf .ingresos-cabecera { align-items: center; }
+#gastos-spnf .ingresos-filtros { align-items: center; gap: 8px; }
+.gastos-filtro { background: white; border: 1px solid var(--ing-borde); border-radius: 9px; padding: 6px 8px; min-width: 145px; }
+.gastos-filtro > span { font-size: var(--gastos-letra-filtros); font-weight: 650; }
+.gastos-filtro details { position: relative; }
+.gastos-filtro summary, #gastos-limpiar {
+  font-size: var(--gastos-letra-filtros); cursor: pointer;
+  border: 1px solid #cfdbeb; border-radius: 6px; padding: 6px 8px;
+}
+.gastos-filtro summary { margin-top: 3px; }
+#gastos-limpiar { color: #173e73; background: #f7faff; font-weight: 650; }
+.gastos-resumen {
+  display: flex; align-items: center; gap: 6px; white-space: nowrap;
+  overflow-x: auto; font-size: var(--gastos-letra-resumen); margin-bottom: 6px;
+}
+.gastos-resumen label { flex-shrink: 0; }
+.gastos-resumen span:empty { display: none; }
+.gastos-resumen span + span::before { content: "·"; margin-right: 6px; }
+@media (max-width: 1250px) {
+  #gastos-spnf .gastos-columnas { grid-template-columns: minmax(0,3fr) minmax(320px,1fr); }
+}
+@media (max-width: 900px) {
+  #gastos-spnf .gastos-columnas { grid-template-columns: minmax(0,1fr); }
+}
+
+#gastos-exportar {
+  font-size: var(--gastos-letra-filtros);
+  padding: 6px 10px;
+  border: 1px solid #3e2c1e;
+  border-radius: 6px;
+  background: #3e2c1e;
+  color: white;
+  cursor: pointer;
+}
+#gastos-exportacion:empty, #gastos-aviso:empty { display: none; }
+
+/* BLOQUE 2 · Formato de filtros igual al bloque SPNF. */
+#gastos-spnf .gastos-vistas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+#gastos-spnf .gastos-vistas button[aria-pressed="true"] {
+  background: #3e2c1e;
+  color: white;
+}
+
+#gastos-grafico .modebar,
+#gastos-grafico .modebar-group {
+  background: #fff !important;
+}
+#gastos-grafico .modebar-btn path {
+  fill: #b9b9b9 !important;
+}
+#gastos-grafico .modebar-btn:is(:hover, .active) path {
+  fill: #747474 !important;
+}
+
+
+/* Permitir que el resumen de la tabla ocupe dos líneas si hace falta. */
+.gastos-resumen { flex-wrap: wrap; white-space: normal; overflow: visible; }
+
+/* Título y unidad en la cabecera. Fecha de actualización dentro del panel. */
+#gastos-spnf h1 { font-size: 24px; font-weight: 700; text-align: left; }
+#gastos-spnf #gastos-unidad { margin: 2px 0 0; font-size: 14px; font-weight: 400; text-align: left; }
+#gastos-spnf #gastos-corte { margin: 6px 0 0; font-size: 12px; color: #71675f; text-align: left; }
+#gastos-spnf #gastos-corte:empty { display: none; }
+
+/* Mantener el lienzo de Plotly dentro de su columna y separar el cuadro. */
+#gastos-spnf .gastos-columnas { gap: 12px; }
+#gastos-spnf .gastos-columnas > div.ingresos-tarjeta {
+  min-width: 0;
+  overflow: hidden;
+}
+#gastos-grafico { width: 100%; min-width: 0; }
+#gastos-spnf .gastos-columnas > section {
+  min-width: 0;
+  position: relative;
+  background: white;
+}

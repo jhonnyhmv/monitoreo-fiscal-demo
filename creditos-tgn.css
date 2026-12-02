@@ -1,0 +1,986 @@
+/* ============================================================
+   1. VARIABLES INSTITUCIONALES
+   ============================================================ */
+
+:root {
+
+    --tgn-fondo: #F3F1EA;
+    --tgn-blanco: #FFFFFF;
+    --tgn-marron: #3E2C1E;
+    --tgn-bronce: #8C6D3F;
+    --tgn-rojo: #C7342E;
+    --tgn-violeta: #3B1E6E;
+    --tgn-dorado: #F0B429;
+    --tgn-verde: #6E8B5A;
+    --tgn-plata: #A6A296;
+
+    --tgn-borde: #DDD7CC;
+    --tgn-secundario: #756B62;
+
+}
+
+
+/* ============================================================
+   2. CONFIGURACIÓN GENERAL
+   ============================================================ */
+
+body {
+
+    background: var(--tgn-fondo);
+
+}
+
+
+#title-block-header {
+
+    display: none !important;
+
+}
+
+
+#quarto-content main {
+
+    max-width: none !important;
+    min-width: 0;
+
+}
+
+
+/* ============================================================
+   3. CABECERA DE LA PÁGINA
+   ============================================================ */
+
+.tgn-cabecera {
+
+    margin: 0 0 16px;
+
+}
+
+
+.tgn-cabecera h1 {
+
+    color: var(--tgn-marron);
+
+    font-size: 30px;
+    font-weight: 750;
+
+    margin: 0 0 5px;
+
+    border: none;
+
+}
+
+
+.tgn-cabecera p {
+
+    color: var(--tgn-secundario);
+
+    font-size: 14px;
+
+    margin: 0;
+
+}
+
+
+/* ============================================================
+   4. PANEL PRINCIPAL
+   ============================================================ */
+
+.tgn-panel {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 18px;
+
+    background: var(--tgn-blanco);
+
+    border: 1px solid var(--tgn-borde);
+
+    border-radius: 12px;
+
+    padding: 16px;
+
+    margin-bottom: 16px;
+
+    box-shadow:
+        0 4px 14px rgba(62, 44, 30, 0.04);
+
+}
+
+
+/* ============================================================
+   5. CONTENEDOR DEL GRÁFICO
+   ============================================================ */
+
+.tgn-grafico {
+
+    width: 100%;
+
+    min-width: 0;
+
+}
+
+.tgn-grafico .cell-output-display {
+
+    overflow-x: hidden !important;
+
+}
+
+
+.tgn-grafico .cell,
+.tgn-grafico .cell-output,
+.tgn-grafico .cell-output-display,
+.tgn-grafico .plotly-graph-div,
+.tgn-grafico .js-plotly-plot,
+.tgn-grafico .plot-container {
+
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    min-width: 0 !important;
+
+    box-sizing: border-box;
+
+    margin: 0 !important;
+
+}
+
+
+/* ============================================================
+   6. COMPOSICIÓN DEL SALDO
+   ============================================================ */
+
+.tgn-composicion {
+
+    width: 100%;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    border-left: 1px solid var(--tgn-borde);
+
+    padding-left: 16px;
+
+}
+
+
+.tgn-composicion .cell-output-display {
+
+    width: 100%;
+
+    max-width: 100%;
+
+}
+
+
+/* ============================================================
+   7. TÍTULOS Y SUBTÍTULOS
+   ============================================================ */
+
+.tgn-panel h3 {
+
+    color: var(--tgn-marron);
+
+    font-size: 17px;
+
+    font-weight: 750;
+
+    margin: 0 0 5px;
+
+    border: none;
+
+}
+
+
+.tgn-subtitulo,
+.tgn-composicion p {
+
+    color: var(--tgn-secundario);
+
+    font-size: 12px;
+
+    margin: 0 0 14px;
+
+}
+
+
+/* ============================================================
+   8. TABLA
+   ============================================================ */
+
+.tgn-tabla-datos {
+
+    width: 100% !important;
+
+    table-layout: fixed;
+
+    border-collapse: collapse;
+
+    font-size: 13px;
+
+    color: var(--tgn-marron);
+
+    margin: 0 0 12px;
+
+}
+
+
+/* Encabezado */
+
+.tgn-tabla-datos thead th {
+
+    background: var(--tgn-marron);
+
+    color: var(--tgn-blanco);
+
+    font-weight: 700;
+
+    padding: 12px;
+
+}
+
+
+/* Celdas */
+
+.tgn-tabla-datos tbody td {
+
+    padding: 13px 12px;
+
+    border-bottom: 1px solid var(--tgn-borde);
+
+    vertical-align: middle;
+
+    line-height: 1.5;
+
+}
+
+
+/* Filas alternadas */
+
+.tgn-tabla-datos tbody tr:nth-child(even) {
+
+    background: var(--tgn-fondo);
+
+}
+
+
+/* Columna Concepto */
+
+.tgn-tabla-datos th:first-child,
+.tgn-tabla-datos td:first-child {
+
+    width: 78%;
+
+    text-align: left !important;
+
+    white-space: normal !important;
+
+    overflow-wrap: break-word;
+
+}
+
+
+/* Columna Saldo */
+
+.tgn-tabla-datos th:last-child,
+.tgn-tabla-datos td:last-child {
+
+    width: 22%;
+
+    text-align: right !important;
+
+    white-space: nowrap;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* Última fila: Total */
+
+.tgn-tabla-datos tbody tr:last-child {
+
+    background: var(--tgn-marron);
+
+    color: var(--tgn-blanco);
+
+    font-weight: 750;
+
+}
+
+
+/* ============================================================
+   9. ESPACIOS INTERNOS DE QUARTO
+   ============================================================ */
+
+.tgn-panel .cell {
+
+    margin-top: 0 !important;
+
+    margin-bottom: 0 !important;
+
+}
+
+
+.tgn-panel .cell-output {
+
+    margin-bottom: 0 !important;
+
+}
+
+
+/* ============================================================
+   10. DISEÑO RESPONSIVO
+   ============================================================ */
+
+@media (max-width: 1050px) {
+
+    .tgn-panel {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .tgn-composicion {
+
+        border-left: none;
+
+        border-top: 1px solid var(--tgn-borde);
+
+        padding-left: 0;
+
+        padding-top: 16px;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .tgn-panel {
+
+        padding: 10px;
+
+    }
+
+    .tgn-cabecera h1 {
+
+        font-size: 25px;
+
+    }
+
+    .tgn-tabla-datos {
+
+        font-size: 12px;
+
+    }
+
+}
+
+/* ----------------------------------------------------------------------*/
+
+/* ============================================================
+   PROGRAMACIÓN DE PAGOS DE DEUDA - TGN
+   ============================================================ */
+
+
+/* ============================================================
+   1. DISTRIBUCIÓN DE CARDS
+   ============================================================ */
+
+.programacion-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin: 16px 0;
+
+}
+
+
+/* ============================================================
+   2. ESTILO GENERAL DE CARDS
+   ============================================================ */
+
+.programacion-card {
+
+    background: var(--tgn-blanco);
+
+    border: 1px solid #DCE0E5;
+
+    border-left: 5px solid var(--tgn-dorado);
+
+    border-radius: 12px;
+
+    padding: 18px 20px;
+
+    min-width: 0;
+
+    min-height: 130px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+
+}
+
+
+/* Título */
+
+.programacion-card > p:first-child {
+
+    color: var(--tgn-marron);
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* Valor del indicador */
+
+.programacion-card .cell-output-display p,
+
+.programacion-card .cell-output-markdown p {
+
+    color: var(--tgn-marron);
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    margin: 0;
+
+}
+
+
+/* Descripción inferior */
+
+.programacion-card > p:last-child {
+
+    color: var(--tgn-secundario);
+
+    font-size: 12px;
+
+    margin: 20px 0 0;
+
+}
+
+
+.programacion-card .cell,
+.programacion-card .cell-output {
+
+    margin: 0 !important;
+
+}
+
+
+/* ============================================================
+   3. COLORES DE LOS CARDS
+   ============================================================ */
+
+.card-servicio {
+
+    border-left-color: var(--tgn-dorado);
+
+}
+
+.card-capital {
+
+    border-left-color: var(--tgn-bronce);
+
+}
+
+.card-intereses {
+
+    border-left-color: var(--tgn-violeta);
+
+}
+
+.card-vencimientos {
+
+    border-left-color: var(--tgn-verde);
+
+}
+
+
+/* ============================================================
+   4. DISTRIBUCIÓN DEL GRÁFICO Y LA TABLA
+   ============================================================ */
+
+.tgn-panel.programacion-panel {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 3fr);
+}
+
+/* ============================================================
+   5. DESPLAZAMIENTO DE LA TABLA
+   ============================================================ */
+
+.programacion-tabla-scroll {
+
+    width: 100%;
+
+    max-height: 440px;
+
+    overflow: auto;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #BFB4A4 #F3F1EA;
+
+}
+
+
+
+
+/* ============================================================
+   6. ESTILO GENERAL DE LA TABLA
+   ============================================================ */
+
+.programacion-tabla {
+
+    width: 100% !important;
+
+    min-width: 470px;
+
+    table-layout: fixed;
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    color: var(--tgn-marron);
+
+    margin: 0 !important;
+
+}
+
+
+/* ============================================================
+   7. ENCABEZADO
+   ============================================================ */
+
+.programacion-tabla thead th {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 3;
+
+    background: var(--tgn-marron) !important;
+
+    color: var(--tgn-blanco) !important;
+
+    padding: 13px 8px;
+
+    font-weight: 700;
+
+    vertical-align: middle;
+
+}
+
+
+/* ============================================================
+   8. CELDAS
+   ============================================================ */
+
+.programacion-tabla tbody td {
+
+    padding: 13px 8px;
+
+    vertical-align: middle;
+
+    border-bottom: 1px solid var(--tgn-borde);
+
+    line-height: 1.45;
+
+}
+
+
+.programacion-tabla tbody tr:nth-child(odd) td {
+
+    background: #F0F0F0;
+
+}
+
+
+.programacion-tabla tbody tr:nth-child(even) td {
+
+    background: var(--tgn-fondo);
+
+}
+
+
+/* ============================================================
+   9. ANCHO DE LAS COLUMNAS
+   ============================================================ */
+
+
+/* Fecha de vencimiento */
+
+.programacion-tabla th:nth-child(1),
+.programacion-tabla td:nth-child(1) {
+
+    width: 17%;
+
+    text-align: center;
+
+}
+
+
+/* Proyecto / Crédito */
+
+.programacion-tabla th:nth-child(2),
+.programacion-tabla td:nth-child(2) {
+
+    width: 38%;
+
+    text-align: left;
+
+    white-space: normal;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* Capital, intereses y total */
+
+.programacion-tabla th:nth-child(n+3),
+.programacion-tabla td:nth-child(n+3) {
+
+    width: 15%;
+
+    text-align: right;
+
+    white-space: nowrap;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* ============================================================
+   10. FILA TOTAL FIJA
+   ============================================================ */
+
+.programacion-tabla tbody tr:last-child td {
+
+    position: sticky;
+
+    bottom: 0;
+
+    z-index: 2;
+
+    background: var(--tgn-marron) !important;
+
+    color: var(--tgn-blanco) !important;
+
+    font-weight: 700;
+
+}
+
+
+/* ============================================================
+   11. DISEÑO RESPONSIVO
+   ============================================================ */
+
+@media (max-width: 1400px) {
+
+    .programacion-card .cell-output-display p,
+    .programacion-card .cell-output-markdown p {
+
+        font-size: 25px;
+
+    }
+
+}
+
+
+@media (max-width: 1050px) {
+
+    .programacion-cards {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .tgn-panel.programacion-panel {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .programacion-cards {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+}
+
+/* ============================================================
+   ELIMINAR BARRAS DE DESPLAZAMIENTO EN LOS CARDS
+   ============================================================ */
+
+.programacion-card .cell,
+.programacion-card .cell-output,
+.programacion-card .cell-output-display,
+.programacion-card .cell-output-markdown {
+
+    overflow: visible !important;
+
+    height: auto !important;
+
+    max-height: none !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+}
+
+
+/* Ocultar barras de desplazamiento */
+
+.programacion-card * {
+
+    scrollbar-width: none !important;
+
+}
+
+
+.programacion-card *::-webkit-scrollbar {
+
+    display: none !important;
+
+}
+
+
+/* ============================================================
+   FILTRO POR ENTIDAD Y NUEVA COLUMNA ESTADO
+   ============================================================ */
+
+.programacion-cabecera {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 14px;
+}
+
+.programacion-cabecera h1 {
+    margin: 0;
+    color: var(--tgn-marron);
+}
+
+.programacion-filtro-entidad {
+    flex: 0 0 275px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 9px;
+    border: 1px solid var(--tgn-borde);
+    border-radius: 9px;
+    background: var(--tgn-blanco);
+    color: var(--tgn-marron);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.programacion-filtro-entidad select {
+    width: 100%;
+    padding: 8px 10px;
+    background: var(--tgn-blanco);
+    border: 1px solid #D3DAE0;
+    border-radius: 6px;
+    color: var(--tgn-marron);
+    font-size: 13px;
+}
+
+/* Seis columnas: Fecha, Proyecto, Capital, Intereses, Total y Estado. */
+.programacion-tabla {
+    min-width: 680px;
+}
+
+.programacion-tabla th:nth-child(1),
+.programacion-tabla td:nth-child(1) {
+    width: 15%;
+}
+
+.programacion-tabla th:nth-child(2),
+.programacion-tabla td:nth-child(2) {
+    width: 37%;
+}
+
+.programacion-tabla th:nth-child(n+3),
+.programacion-tabla td:nth-child(n+3) {
+    width: 12%;
+}
+
+.programacion-tabla th:nth-child(6),
+.programacion-tabla td:nth-child(6) {
+    text-align: center;
+    white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+    .programacion-cabecera {
+        flex-wrap: wrap;
+    }
+
+    .programacion-filtro-entidad {
+        flex: 1 1 100%;
+    }
+}
+
+
+/* ============================================
+   AJUSTE DE TABLA DE VENCIMIENTOS
+   ============================================ */
+
+/* La tabla utiliza todo el ancho disponible */
+.programacion-tabla {
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* Permite que el texto ocupe varias líneas */
+.programacion-tabla th,
+.programacion-tabla td {
+    white-space: normal !important;
+    overflow-wrap: break-word;
+    padding: 10px 6px;
+    font-size: 12px;
+}
+
+/* Fecha */
+.programacion-tabla th:nth-child(1),
+.programacion-tabla td:nth-child(1) {
+    width: 13%;
+}
+
+/* Proyecto / Crédito */
+.programacion-tabla th:nth-child(2),
+.programacion-tabla td:nth-child(2) {
+    width: 39%;
+}
+
+/* Capital, Intereses y Total */
+.programacion-tabla th:nth-child(3),
+.programacion-tabla td:nth-child(3),
+.programacion-tabla th:nth-child(4),
+.programacion-tabla td:nth-child(4),
+.programacion-tabla th:nth-child(5),
+.programacion-tabla td:nth-child(5) {
+    width: 10%;
+}
+
+/* Estado */
+.programacion-tabla th:nth-child(6),
+.programacion-tabla td:nth-child(6) {
+    width: 18%;
+}
+
+
+/* ==========================================
+   EVITAR QUE INTERESES SE DIVIDA
+   ========================================== */
+
+/* Columna 4: Intereses */
+.programacion-tabla th:nth-child(4),
+.programacion-tabla td:nth-child(4) {
+    width: 12%;
+    white-space: nowrap !important;
+}
+
+/* Reducimos ligeramente Proyecto / Crédito */
+.programacion-tabla th:nth-child(2),
+.programacion-tabla td:nth-child(2) {
+    width: 37%;
+}
+
+
+/* Títulos del gráfico y de los cuadros de la derecha */
+.tgn-panel .tgn-grafico h3,
+.tgn-panel .tgn-composicion h3 {
+    font-size: 24px;
+}
+
+/* Unidades y fecha de corte debajo de los títulos */
+.tgn-panel .tgn-grafico .tgn-subtitulo,
+.tgn-panel .tgn-composicion > p,
+.tgn-panel .tgn-composicion .cell-output-markdown p {
+    font-size: 16px;
+}
+
+/* Composición del saldo y Detalle de vencimientos */
+.tgn-tabla-datos th,
+.tgn-tabla-datos td,
+.programacion-tabla th,
+.programacion-tabla td {
+    font-size: 13px;
+}
+
+
+/* Detalle de vencimientos: ajustar las columnas al ancho del cuadro */
+.programacion-tabla-scroll .programacion-tabla {
+    width: 100% !important;
+    min-width: 0;
+    table-layout: fixed;
+}
+
+.programacion-tabla-scroll .programacion-tabla :is(th, td) {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    padding-inline: 5px;
+}
+
+/* Composición del saldo: agrandar conceptos e importes en el mismo cuadro */
+.tgn-panel .tgn-composicion .tgn-tabla-datos :is(th, td) {
+    font-size: 14px;
+}
+
+/* Formato común de títulos, unidad y fecha de corte. */
+.tgn-panel :is(.tgn-grafico, .tgn-composicion) h3 {
+    font-size: 24px;
+    font-weight: 700;
+    text-align: left;
+}
+.tgn-panel :is(.tgn-grafico, .tgn-composicion) .tgn-subtitulo {
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+}
+.tgn-panel .tgn-fecha-corte {
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: #71675f;
+    text-align: left;
+}
+.tgn-panel .modebar-group { background: #fff !important; }

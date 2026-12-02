@@ -1,0 +1,2534 @@
+/* ===========================================================
+   1. VARIABLES: colores de la referencia institucional.
+   =========================================================== */
+/* ===================================================
+   1. IDENTIDAD VISUAL INSTITUCIONAL BCB
+   =================================================== */
+
+:root {
+
+    /* COLORES INSTITUCIONALES */
+
+    --bronce: #8C6D3F;
+    --rojo: #C7342E;
+    --violeta: #3B1E6E;
+    --dorado: #F0B429;
+    --verde: #6E8B5A;
+    --marron: #3E2C1E;
+    --plata: #A6A296;
+
+    /* FONDOS */
+
+    --fondo: #F3F1EA;
+    --blanco: #FFFFFF;
+
+    /* COLORES DE TEXTO */
+
+    --texto-principal: var(--marron);
+    --texto-secundario: #706960;
+    --texto-numerico: var(--marron);
+
+    /* BORDES */
+
+    --borde: #E5E0D8;
+
+    /* COMPATIBILIDAD CON EL CÓDIGO ACTUAL */
+
+    --azul: var(--texto-principal);
+    --gris: var(--texto-secundario);
+    --morado: var(--violeta);
+    --marron-oscuro: #2E1D10;
+
+    /* TIPOGRAFÍA */
+
+    --fuente: Arial, Helvetica, sans-serif;
+
+    /* TARJETAS Y PANELES */
+
+    --radio-tarjeta: 12px;
+    --sombra: 0 3px 12px rgba(62, 44, 30, 0.04);
+
+}
+/* ===========================================================
+   2. QUARTO: quitar márgenes y títulos automáticos.
+   =========================================================== */
+/* ===========================================================
+   2. CONFIGURACIÓN GENERAL DEL SITIO QUARTO
+   =========================================================== */
+
+
+/* 2.1. CUERPO GENERAL DE LA PÁGINA */
+
+body {
+
+    /* Fondo institucional */
+    background-color: var(--fondo);
+
+    /* Color general del texto */
+    color: var(--texto-principal);
+
+    /* Familia tipográfica */
+    font-family: var(--fuente);
+
+    /* Tamaño general de letra */
+    font-size: 14px;
+
+    /* Grosor de letra */
+    font-weight: 400;
+
+    /* Espaciado entre líneas */
+    line-height: 1.5;
+
+    /* Espaciado entre caracteres */
+    letter-spacing: 0px;
+
+    /* Márgenes exteriores */
+    margin: 0;
+
+    /* Espacios interiores */
+    padding: 0;
+}
+
+
+/* 2.2. CONTENEDOR GENERAL DE QUARTO */
+
+#quarto-content {
+
+    background-color: var(--fondo);
+
+    /* Espaciado interior */
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+
+    box-sizing: border-box;
+}
+
+
+/* 2.3. ANCHO DE LAS COLUMNAS */
+
+#quarto-content .page-columns {
+
+    max-width: 100% !important;
+}
+
+
+/* 2.4. CONTENIDO PRINCIPAL */
+
+#quarto-content main.content,
+#quarto-document-content {
+
+    width: 100% !important;
+
+    max-width: none !important;
+    min-width: 0 !important;
+
+    padding: 0 !important;
+
+    box-sizing: border-box;
+}
+
+
+/* 2.5. ENCABEZADO AUTOMÁTICO DE QUARTO */
+
+#title-block-header {
+
+    display: none !important;
+}
+
+
+/* 2.6. ESPACIOS DE LOS BLOQUES DE CÓDIGO */
+
+.cell,
+.cell-output,
+.cell-output-display {
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ===========================================================
+   3. CABECERA: franja marrón independiente.
+   =========================================================== */
+#quarto-header { background:#F7F4EE; box-shadow:0 1px 2px #0002; }
+.bcb-encabezado { display:grid; grid-template-columns:255px minmax(280px,1fr) minmax(240px,.75fr) 180px; gap:18px; align-items:center; min-height:96px; padding:12px 28px; color:#FFF; background:var(--marron); border-bottom:3px solid #B58A38; }
+.bcb-identidad { display:flex; gap:12px; align-items:center; border-right:1px solid #B9A48B; min-height:64px; }
+.bcb-sello { width:62px; height:62px; border:2px solid #E6D7C0; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:Georgia,serif; font-size:17px; letter-spacing:1px; flex-shrink:0; }
+.bcb-banco { font-size:16px; line-height:1.1; letter-spacing:.4px; }
+.bcb-titulo { font-size:31px; font-weight:800; letter-spacing:.2px; white-space:nowrap; }
+.bcb-subtitulo { font-size:17px; margin-top:3px; color:#F0E8DE; }
+.bcb-unidad { font-size:30px; line-height:1.5; text-align:right; color:#F7F0E8; }
+.bcb-actualizacion { display:flex; flex-direction:column; justify-content:center; align-self:stretch; padding:10px 18px; background:#F2EBE0; color:#392516; font-size:13px; }
+.bcb-actualizacion strong { font-size:19px; margin-top:4px; }
+
+/* Mover texto institucional al extremo derecho */
+.bcb-unidad {
+    transform: translateX(180px);
+}
+
+/* ===========================================================
+   4. NAVEGACIÓN: segunda franja clara, solo 3 páginas.
+   =========================================================== */
+#quarto-header .navbar { position:relative; min-height:54px; padding:0 22px!important; background:#F7F4EE!important; border:0!important; }
+#quarto-header .navbar>.container-fluid { display:flex; align-items:center; min-height:54px; max-width:none!important; }
+#quarto-header .navbar-brand { display:none!important; } /* El título está en la franja superior. */
+#quarto-header .navbar-collapse { background:transparent!important; flex-basis:auto!important; margin:0!important; padding:0!important; }
+#quarto-header .navbar-nav { display:flex; gap:8px; align-items:center; }
+#quarto-header .navbar .nav-link { display:block; color:#392516!important; padding:15px 26px!important; font-size:14px!important; font-weight:650; border-radius:5px; }
+#quarto-header .navbar .nav-link:hover { background:#EDE5D9!important; }
+#quarto-header .navbar .nav-link.active,#quarto-header .navbar .nav-link[aria-current="page"] { background:#91682B!important; color:#FFF!important; }
+
+/* ===========================================================
+   5. DISTRIBUCIÓN: tarjetas arriba, gráfico y tabla abajo.
+   =========================================================== */
+.cut-aplicacion { width:100%; margin:16px 0 24px; }
+.cut-dashboard { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(370px,.98fr); grid-template-areas:"mn me cuadro" "grafico grafico cuadro"; grid-template-rows:134px minmax(485px,auto); gap:16px; align-items:stretch; }
+.cut-area-card-mn { grid-area:mn; min-width:0; }
+.cut-area-card-me { grid-area:me; min-width:0; }
+.cut-area-grafico { grid-area:grafico; min-width:0; }
+.cut-area-cuadro { grid-area:cuadro; min-width:0; }
+.cut-card,.cut-area-grafico,.cut-area-cuadro { background:#FFF; border:1px solid var(--borde); border-radius:9px; box-shadow:0 3px 12px #3322110b; box-sizing:border-box; }
+/* ===========================================================
+   6. TARJETAS: cifras y variaciones ejecutivas.
+   =========================================================== */
+.cut-card {
+    height: 100%;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid #DFE5EB;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+
+    padding: 16px 20px;
+}
+
+.cut-card.cut-mn {
+    border-left: 5px solid var(--dorado);
+}
+
+.cut-card.cut-me {
+    border-left: 5px solid var(--morado);
+}
+.cut-card-titulo { color:#392516; font-size:17px; font-weight:700; margin-bottom:10px; }
+.cut-card-contenido { display:flex; justify-content:space-between; align-items:stretch; gap:10px; }
+.cut-card-izquierda { display:flex; flex-direction:column; justify-content:space-between; min-width:0; }
+.cut-card-saldo { font-size:29px; line-height:1.15; font-weight:800; color:var(--azul); white-space:nowrap; }
+.cut-card-fecha { font-size:12px; color:#675E59; margin-top:10px; }
+.cut-card-derecha { display:flex; flex-direction:column; align-items:flex-end; gap:5px; white-space:nowrap; font-size:15px; font-weight:700; }
+.cut-card-derecha .positivo { color:var(--verde); }
+.cut-card-derecha .negativo { color:var(--rojo); }
+.cut-card-derecha .neutro { color:var(--gris); }
+.cut-card-respecto { font-size:11px; font-weight:400; color:#675E59; margin-top:9px; }
+/* ===========================================================
+   7. GRÁFICO: título y botones en la misma fila.
+   =========================================================== */
+.cut-area-grafico { padding:16px 18px 10px; overflow:hidden; }
+.cut-grafico-cabecera { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+.cut-panel-titulo h3 { color:var(--azul); font-size:19px; font-weight:750; margin:0 0 6px; }
+.cut-panel-titulo p { font-size:13px; color:#4D5360; margin:0; }
+.cut-plot-wrap { width:100%; min-height:440px; }
+.cut-area-grafico .plotly-graph-div,.cut-area-grafico .js-plotly-plot { width:100%!important; }
+/* ===========================================================
+   8. FILTROS: alineación a la derecha.
+   =========================================================== */
+.cut-controles { display:flex; align-items:center; justify-content:flex-end; gap:4px; margin:0; padding:0; }
+.cut-controles-titulo { display:none; }
+.cut-controles-botones { display:flex; gap:4px; flex-wrap:wrap; }
+.cut-periodo { cursor:pointer; border:1px solid #D6D0C8; border-radius:5px; background:#FFF; color:var(--azul); padding:9px 12px; font-size:12px; }
+.cut-periodo:hover { background:#F5EFE6; }
+.cut-periodo.activo { background:#91682B; border-color:#91682B; color:#FFF; font-weight:700; }
+/* ===========================================================
+   9. TABLA: mismo panel lateral en ambas monedas.
+   =========================================================== */
+.cut-area-cuadro { padding:18px; overflow:hidden; }
+.cut-cuadro-titulo h3 { color:#392516; font-size:19px; font-weight:750; margin:0 0 5px; }
+.cut-cuadro-titulo p { color:#625C57; font-size:12px; margin:0 0 16px; }
+.cut-tabla-scroll { width:100%; overflow-x:auto; }
+.cut-tabla { width:100%; border-collapse:collapse; color:var(--azul); font-size:12px; }
+.cut-tabla thead th { background:#392516; color:#FFF; padding:13px 10px; text-align:right; font-weight:700; }
+.cut-tabla thead th:first-child { text-align:left; width:62%; }
+.cut-tabla tbody td { padding:11px 10px; border-bottom:1px solid #E8E5E0; vertical-align:middle; }
+.cut-tabla .numero { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.cut-tabla .grupo { background:#F0EEEA; font-weight:700; }
+.cut-tabla .seccion { background:#F8F6F3; font-weight:650; }
+.cut-tabla .detalle td:first-child { padding-left:18px; }
+.cut-tabla .total { background:#392516; color:#FFF; font-weight:750; }
+.cut-tabla tbody tr:hover:not(.total) { background:#F3F0EA; }
+.cut-nota-tabla { color:#3E4653; font-size:12px; line-height:1.6; margin:15px 5px; }
+/* ===========================================================
+   10. RESPONSIVE: adaptación a distintos monitores.
+   =========================================================== */
+@media(max-width:1200px) {
+  .bcb-encabezado { grid-template-columns:220px 1fr 180px; }
+  .bcb-unidad { display:none; }
+  .cut-dashboard { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-areas:"mn me" "grafico grafico" "cuadro cuadro"; grid-template-rows:auto; }
+}
+@media(max-width:760px) {
+  .bcb-encabezado { grid-template-columns:1fr auto; padding:12px 16px; gap:8px; }
+  .bcb-identidad { display:none; }
+  .bcb-titulo { font-size:21px; white-space:normal; }
+  .bcb-subtitulo { font-size:12px; }
+  .bcb-actualizacion { padding:7px; font-size:10px; }
+  .bcb-actualizacion strong { font-size:12px; }
+  #quarto-header .navbar { padding:0 12px!important; }
+  #quarto-header .navbar-collapse { flex-basis:100%!important; }
+  .cut-dashboard { grid-template-columns:minmax(0,1fr); grid-template-areas:"mn" "me" "grafico" "cuadro"; }
+  .cut-card-saldo { font-size:23px; }
+  .cut-tabla { min-width:420px; }
+}
+
+
+/* A partir de aca es Programa FMI */
+
+/* ============================================
+   ENCABEZADO EJECUTIVO - PROGRAMA FMI
+   ============================================ */
+
+.fmi-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-left: 4px solid #A47B32;
+    border-radius: 6px;
+    padding: 13px 16px;
+    margin: 16px 0;
+    box-shadow: 0 2px 6px rgba(57,37,22,0.03);
+}
+
+/* Título */
+.fmi-card h2 {
+    color: #392516;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0 0 7px;
+    padding: 0;
+    border: none;
+}
+
+/* Descripción */
+.fmi-card p {
+    color: #392516;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+    margin: 0;
+}
+
+
+/* ============================================================
+   MONITOR FISCAL - METODOLOGÍAS FMI
+   CONFIGURACIÓN GENERAL DE LOS DOS DIAGRAMAS
+   ============================================================ */
+
+
+/* ============================================================
+   1. CONTENEDOR PRINCIPAL
+   Controla la distribución de ambos diagramas
+   ============================================================ */
+
+.metodologias-fmi {
+
+    display: grid;              /* Distribución en columnas */
+
+    grid-template-columns:
+        minmax(0, 3fr)
+        minmax(0, 2fr);
+    /* 3fr = 60% izquierda, 2fr = 40% derecha
+       Para dividir por igual: 1fr 1fr
+       Para 70% y 30%: 7fr 3fr */
+
+    gap: 20px;
+    /* Separación horizontal entre los diagramas */
+
+    align-items: stretch;
+    /* Ambos contenedores ocupan la misma altura */
+
+    margin-top: 15px;
+    /* Separación respecto al elemento superior */
+
+    margin-bottom: 20px;
+    /* Separación respecto al elemento inferior */
+
+    margin-left: 0px;
+    /* Desplazar todo el conjunto desde la izquierda */
+
+    margin-right: 0px;
+    /* Separación respecto al borde derecho */
+
+    padding-top: 0px;
+    /* Espacio interior superior del conjunto */
+
+    padding-bottom: 0px;
+    /* Espacio interior inferior */
+
+    padding-left: 0px;
+    /* Espacio interior izquierdo */
+
+    padding-right: 0px;
+    /* Espacio interior derecho */
+
+    width: 100%;
+    /* Ancho total disponible */
+
+}
+
+
+/* ============================================================
+   2. RECUADROS DE LOS DIAGRAMAS
+   Fondo, bordes, sombra y espacio interior
+   ============================================================ */
+
+.metodologia-card {
+
+    background-color: #FFFFFF;
+    /* Fondo blanco */
+
+    border: none;
+    /* Sin borde exterior */
+
+    border-left: none;
+    /* Sin línea café a la izquierda */
+
+    border-radius: 0px;
+    /* 0 = esquinas rectas
+       8px = esquinas redondeadas */
+
+    box-shadow: none;
+    /* Sin sombra
+       Alternativa:
+       0 2px 6px rgba(0,0,0,0.08) */
+
+    padding-top: 18px;
+    /* Espacio desde el borde superior al contenido */
+
+    padding-bottom: 18px;
+    /* Espacio desde el contenido al borde inferior */
+
+    padding-left: 15px;
+    /* Espacio interior izquierdo */
+
+    padding-right: 15px;
+    /* Espacio interior derecho */
+
+    margin-top: 0px;
+    /* Desplazar ambos recuadros hacia abajo */
+
+    margin-bottom: 0px;
+    /* Separación inferior */
+
+    margin-left: 0px;
+    /* Separación exterior izquierda */
+
+    margin-right: 0px;
+    /* Separación exterior derecha */
+
+    min-width: 0;
+    /* Evita desbordamientos dentro del grid */
+
+    overflow: hidden;
+    /* Evita que el gráfico sobresalga del recuadro */
+
+}
+
+
+/* ============================================================
+   3. TÍTULOS DE LAS METODOLOGÍAS
+   ============================================================ */
+
+.metodologia-titulo {
+
+    font-size: 20px;
+    /* Tamaño de letra */
+
+    font-weight: 700;
+    /* 400 normal, 600 seminegrita, 700 negrita */
+
+    color: #15192D;
+    /* Color azul oscuro */
+
+    text-align: center;
+    /* left = izquierda
+       center = centro
+       right = derecha */
+
+    line-height: 1.3;
+    /* Separación entre líneas del título */
+
+    margin-top: 0px;
+    /* Separación superior del título */
+
+    margin-bottom: 16px;
+    /* Distancia entre el título y el gráfico */
+
+    margin-left: 0px;
+    /* Margen izquierdo del título */
+
+    margin-right: 0px;
+    /* Margen derecho del título */
+
+    padding-top: 0px;
+    /* Espacio interior superior */
+
+    padding-bottom: 0px;
+    /* Espacio interior inferior */
+
+    padding-left: 0px;
+    /* Espacio interior izquierdo */
+
+    padding-right: 0px;
+    /* Espacio interior derecho */
+
+}
+
+
+/* ============================================================
+   4. PRIMER DIAGRAMA - CÁLCULO DEL SALDO
+   ============================================================ */
+
+.metodologia-saldo {
+
+    margin-top: 0px;
+    /* Baja todo el primer recuadro */
+
+    margin-bottom: 0px;
+    /* Margen inferior */
+
+    margin-left: 0px;
+    /* Mueve el recuadro desde la izquierda */
+
+    margin-right: 0px;
+    /* Margen derecho */
+
+}
+
+/* Posición del gráfico Mermaid del saldo */
+
+.metodologia-saldo .cell {
+
+    margin-top: 0px;
+    /* Baja el gráfico sin mover el título */
+
+    margin-bottom: 0px;
+    /* Espacio debajo del gráfico */
+
+    margin-left: 0px;
+    /* Margen izquierdo */
+
+    margin-right: 0px;
+    /* Margen derecho */
+
+}
+
+
+/* ============================================================
+   5. SEGUNDO DIAGRAMA - VARIACIÓN ACUMULADA
+   ============================================================ */
+
+.metodologia-variacion {
+
+    display: flex;
+    /* Permite organizar título y gráfico */
+
+    flex-direction: column;
+    /* Título arriba y gráfico debajo */
+
+    margin-top: 0px;
+    /* Baja todo el segundo recuadro */
+
+    margin-bottom: 0px;
+    /* Margen inferior */
+
+    margin-left: 0px;
+    /* Desplaza el recuadro hacia la derecha */
+
+    margin-right: 0px;
+    /* Margen derecho */
+
+}
+
+
+/* ============================================================
+   6. POSICIÓN DEL GRÁFICO DE VARIACIÓN
+   ESTA ES LA PARTE QUE MÁS TE INTERESA MODIFICAR
+   ============================================================ */
+
+.metodologia-variacion .grafico-variacion {
+
+    margin-top: 160px;
+    /* BAJAR O SUBIR EL SEGUNDO GRÁFICO
+
+       0px   = inmediatamente debajo del título
+       50px  = baja un poco
+       100px = baja moderadamente
+       160px = posición actual
+       200px = baja más
+       250px = baja bastante */
+
+    margin-bottom: 0px;
+    /* Separación debajo del gráfico */
+
+    margin-left: 0px;
+    /* Margen izquierdo */
+
+    margin-right: 0px;
+    /* Margen derecho */
+
+    padding-top: 0px;
+    /* Espacio interior superior */
+
+    padding-bottom: 0px;
+    /* Espacio interior inferior */
+
+    padding-left: 0px;
+    /* Espacio interior izquierdo */
+
+    padding-right: 0px;
+    /* Espacio interior derecho */
+
+    width: 100%;
+    /* Ancho disponible */
+
+}
+
+
+/* ============================================================
+   7. CENTRADO DE LOS DIAGRAMAS MERMAID
+   ============================================================ */
+
+.metodologia-card .cell-output-display,
+.metodologia-card .mermaid {
+
+    text-align: center;
+    /* Centrado horizontal */
+
+    background-color: #FFFFFF;
+    /* Fondo blanco del área del gráfico */
+
+    margin-top: 0px;
+    /* Margen superior del contenedor interno */
+
+    margin-bottom: 0px;
+    /* Margen inferior */
+
+    padding-top: 0px;
+    /* Espacio interior superior */
+
+    padding-bottom: 0px;
+    /* Espacio interior inferior */
+
+}
+
+
+/* ============================================================
+   8. TAMAÑO DE LOS GRÁFICOS SVG
+   ============================================================ */
+
+.metodologia-card svg {
+
+    display: block;
+    /* Permite controlar los márgenes */
+
+    max-width: 100%;
+    /* Impide que sobresalga del recuadro */
+
+    height: auto;
+    /* Conserva las proporciones */
+
+    margin-top: 0px;
+    /* Margen superior */
+
+    margin-bottom: 0px;
+    /* Margen inferior */
+
+    margin-left: auto;
+    /* Centrado horizontal */
+
+    margin-right: auto;
+    /* Centrado horizontal */
+
+}
+
+
+/* ============================================================
+   9. AJUSTES INTERNOS DE QUARTO
+   ============================================================ */
+
+.metodologia-card .cell {
+
+    width: 100%;
+    /* El bloque ocupa todo el ancho disponible */
+
+}
+
+.grafico-variacion .cell,
+.grafico-variacion .cell-output-display {
+
+    margin-bottom: 0px;
+    /* Elimina espacios inferiores adicionales */
+
+}
+
+
+/* ============================================================
+   9.1. TEXTO Y ESPACIOS INTERNOS DE LOS NODOS MERMAID
+   ============================================================ */
+
+
+/* ================================================
+   CORRECCIÓN DE TEXTO EN DIAGRAMAS MERMAID
+   ================================================ */
+
+/* Texto dentro de los recuadros */
+.metodologia-card .nodeLabel {
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    padding: 3px 5px !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Párrafos dentro de los nodos */
+.metodologia-card .nodeLabel p {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.3 !important;
+    white-space: normal !important;
+}
+
+/* Contenido HTML generado por Mermaid */
+.metodologia-card .label foreignObject div {
+    line-height: 1.3 !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Grosor del borde de los nodos */
+.metodologia-card svg .node rect {
+
+    stroke-width: 1px;
+
+}
+
+/* ============================================================
+   10. DISEÑO RESPONSIVO
+   Adaptación a pantallas pequeñas
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    .metodologias-fmi {
+
+        grid-template-columns: 1fr;
+        /* Un diagrama debajo del otro */
+
+        gap: 25px;
+        /* Separación entre ambos */
+
+        margin-top: 15px;
+        /* Margen superior */
+
+        margin-bottom: 20px;
+        /* Margen inferior */
+
+    }
+
+    .metodologia-card {
+
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 12px;
+        padding-right: 12px;
+
+    }
+
+    .metodologia-titulo {
+
+        font-size: 17px;
+        /* Títulos más pequeños */
+
+        margin-bottom: 12px;
+        /* Separación respecto al gráfico */
+
+    }
+
+    .metodologia-variacion .grafico-variacion {
+
+        margin-top: 20px;
+        /* Evita dejar demasiado espacio en móviles */
+
+    }
+
+}
+
+
+/* ============================================================
+   MONITOR FISCAL - BCB
+   COMPOSICIÓN CONTABLE DE CRÉDITOS AL SPNF
+
+   GRÁFICO IZQUIERDO + TABLA DERECHA
+   ============================================================ */
+
+
+
+/* =====================================================
+   CONTENEDOR DE COMPOSICIÓN CONTABLE
+   Alineado con el contenido de las metodologías
+   ===================================================== */
+
+.fmi-comp-contenedor {
+
+    /* Ancho igual al contenido principal */
+    width: 100%;
+    max-width: 100%;
+
+    /* Evitar que el contenido se desborde */
+    box-sizing: border-box;
+
+    /* Márgenes laterales iguales al bloque inferior */
+    margin-left: auto;
+    margin-right: auto;
+
+    /* Separación después de las metodologías */
+    margin-top: 25px;
+
+    /* Separación inferior */
+    margin-bottom: 25px;
+
+    /* Sin espacios interiores adicionales */
+    padding: 0;
+
+    /* Fuente */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* ============================================================
+   2. TÍTULO GENERAL
+   ============================================================ */
+
+.fmi-comp-titulo {
+
+    font-size: 20px;         /* Tamaño del título */
+    font-weight: 700;        /* Negrita */
+    color: #15192D;          /* Azul oscuro */
+
+    text-align: left;        /* Alineación */
+
+    margin-top: 0px;
+    margin-bottom: 6px;
+
+    line-height: 1.3;
+}
+
+
+/* ============================================================
+   3. SUBTÍTULO GENERAL
+   ============================================================ */
+
+.fmi-comp-subtitulo {
+
+    font-size: 12px;
+    color: #64748B;
+
+    margin-top: 0px;
+    margin-bottom: 18px;
+
+    line-height: 1.5;
+}
+
+
+/* ============================================================
+   4. DISTRIBUCIÓN DE LAS DOS COLUMNAS
+   ============================================================ */
+
+.fmi-comp-columnas {
+
+    display: grid;
+
+    /* Ancho relativo de cada columna:
+       1fr 1fr     = 50% y 50%
+       1fr 1.08fr  = tabla ligeramente más ancha
+       1.2fr 1fr   = gráfico más ancho
+    */
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.08fr);
+
+    /* Espacio entre gráfico y tabla */
+    gap: 16px;
+
+    /* Alineación vertical */
+    align-items: start;
+
+    width: 100%;
+}
+
+
+/* ============================================================
+   5. PANELES BLANCOS
+   ============================================================ */
+
+.fmi-comp-panel {
+
+    /* Fondo */
+    background: #FFFFFF;
+
+    /* Borde */
+    border: 1px solid #E5E0D8;
+
+    /* Esquinas */
+    border-radius: 9px;
+
+    /* Sombra */
+    box-shadow: 0 3px 12px rgba(51, 34, 17, 0.04);
+
+    /* Espacios interiores */
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+
+    /* Márgenes exteriores */
+    margin: 0px;
+
+    min-width: 0;
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* ============================================================
+   6. TÍTULOS DE LOS PANELES
+   ============================================================ */
+
+.fmi-comp-panel-titulo {
+
+    /* Tamaño */
+    font-size: 16px;
+
+    /* Negrita */
+    font-weight: 700;
+
+    /* Color azul */
+    color: #244A76;
+
+    /* Espaciado */
+    margin-top: 0px;
+    margin-bottom: 5px;
+
+    line-height: 1.3;
+}
+
+
+/* ============================================================
+   7. SUBTÍTULOS DE LOS PANELES
+   ============================================================ */
+
+.fmi-comp-panel-subtitulo {
+
+    font-size: 12px;
+    font-weight: 400;
+    color: #718096;
+
+    margin-top: 0px;
+    margin-bottom: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* ============================================================
+   8. CONTENEDOR DEL GRÁFICO
+   ============================================================ */
+
+.fmi-comp-grafico {
+
+    width: 100%;
+
+    /* Espacio superior del gráfico */
+    margin-top: 0px;
+
+    /* Espacio inferior */
+    margin-bottom: 0px;
+
+    /* Sin relleno adicional */
+    padding: 0px;
+
+    /* Fondo */
+    background: #FFFFFF;
+
+    /* Evita desbordamientos */
+    overflow: hidden;
+}
+
+
+/* ============================================================
+   9. GRÁFICO PLOTLY
+   ============================================================ */
+
+.fmi-comp-grafico .plotly-graph-div,
+.fmi-comp-grafico .js-plotly-plot {
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 0px;
+    padding: 0px;
+}
+
+
+/* ============================================================
+   10. CONTENEDOR DE TABLA
+   ============================================================ */
+
+.fmi-comp-tabla-scroll {
+
+    width: 100%;
+
+    /* Permite desplazamiento horizontal si hace falta */
+    overflow-x: auto;
+
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+
+/* ============================================================
+   11. TABLA GENERAL
+   ============================================================ */
+
+.fmi-comp-tabla {
+
+    width: 100%;
+
+    /* Unir bordes */
+    border-collapse: collapse;
+
+    /* Tamaño de letra */
+    font-size: 11px;
+
+    /* Color del texto */
+    color: #15192D;
+
+    /* Fuente */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Sin márgenes */
+    margin: 0px;
+}
+
+
+/* ============================================================
+   12. ENCABEZADOS DE LA TABLA
+   ============================================================ */
+
+.fmi-comp-tabla thead th {
+
+    /* Fondo beige */
+    background: #F1E7D6;
+
+    /* Texto marrón */
+    color: #392516;
+
+    /* Tamaño */
+    font-size: 11px;
+
+    /* Negrita */
+    font-weight: 700;
+
+    /* Alineación */
+    text-align: left;
+
+    /* Espacios interiores */
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 7px;
+    padding-right: 7px;
+
+    /* Línea inferior */
+    border-bottom: 1px solid #D8CBB9;
+
+    /* Mantener encabezado visible al desplazar */
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+
+/* ============================================================
+   13. CELDAS DE LA TABLA
+   ============================================================ */
+
+.fmi-comp-tabla tbody td {
+
+    /* Espacio entre filas */
+    padding-top: 9px;
+    padding-bottom: 9px;
+
+    /* Espacios laterales */
+    padding-left: 7px;
+    padding-right: 7px;
+
+    /* Línea divisoria */
+    border-bottom: 1px solid #E5E0D8;
+
+    /* Alineación vertical */
+    vertical-align: middle;
+
+    /* Altura entre líneas */
+    line-height: 1.3;
+}
+
+
+/* ============================================================
+   14. CÓDIGO DE CUENTA MAYOR
+   ============================================================ */
+
+.fmi-comp-tabla .fmi-comp-codigo {
+
+    font-weight: 700;
+    color: #392516;
+
+    white-space: nowrap;
+}
+
+
+/* ============================================================
+   15. DESCRIPCIÓN DE LAS CUENTAS
+   ============================================================ */
+
+.fmi-comp-tabla .fmi-comp-descripcion {
+
+    color: #15192D;
+
+    /* Permitir varias líneas si es necesario */
+    white-space: normal;
+
+    /* Ajuste de separación */
+    line-height: 1.3;
+}
+
+
+/* ============================================================
+   16. COLUMNAS NUMÉRICAS
+   ============================================================ */
+
+.fmi-comp-tabla .fmi-comp-numero {
+
+    /* Alinear a la derecha */
+    text-align: right;
+
+    /* Evitar saltos de línea */
+    white-space: nowrap;
+
+    /* Números alineados */
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* ============================================================
+   17. EFECTO AL PASAR EL MOUSE
+   ============================================================ */
+
+.fmi-comp-tabla tbody tr:hover:not(.fmi-comp-total) {
+
+    background: #F7F4EE;
+}
+
+
+/* ============================================================
+   18. FILA TOTAL
+   ============================================================ */
+
+.fmi-comp-tabla .fmi-comp-total td {
+
+    /* Fondo dorado claro */
+    background: #EAD9B9;
+
+    /* Texto */
+    color: #392516;
+
+    /* Negrita */
+    font-weight: 700;
+
+    /* Línea superior */
+    border-top: 2px solid #A47B32;
+
+    /* Espacio */
+    padding-top: 11px;
+    padding-bottom: 11px;
+}
+
+
+/* ============================================================
+   19. NOTA METODOLÓGICA
+   ============================================================ */
+
+.fmi-comp-nota {
+
+    /* Separación respecto a los paneles */
+    margin-top: 14px;
+
+    /* Separación inferior */
+    margin-bottom: 0px;
+
+    /* Tamaño */
+    font-size: 11px;
+
+    /* Color */
+    color: #64748B;
+
+    /* Interlineado */
+    line-height: 1.6;
+
+    /* Márgenes laterales */
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+
+/* ============================================================
+   20. ADAPTACIÓN A PANTALLAS MEDIANAS
+   ============================================================ */
+
+@media (max-width: 1100px) {
+
+    .fmi-comp-columnas {
+
+        /* Gráfico arriba y tabla abajo */
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+}
+
+
+/* ============================================================
+   21. ADAPTACIÓN A CELULARES
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+    .fmi-comp-contenedor {
+        margin-top: 18px;
+    }
+
+    .fmi-comp-titulo {
+        font-size: 17px;
+    }
+
+    .fmi-comp-panel {
+        padding: 10px;
+    }
+
+    .fmi-comp-panel-titulo {
+        font-size: 14px;
+    }
+
+    .fmi-comp-panel-subtitulo {
+        font-size: 11px;
+    }
+
+    .fmi-comp-tabla {
+        font-size: 10px;
+    }
+
+    .fmi-comp-tabla thead th {
+        font-size: 10px;
+    }
+}
+
+
+/* Composición contable: mismo ancho que las metodologías */
+#quarto-content .fmi-comp-contenedor {
+    width: 100%;
+    max-width: 100%;
+    margin: 25px auto;
+    box-sizing: border-box;
+}
+
+
+
+
+/* Composición contable */
+.fmi-composicion {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* Gráfico izquierda y tabla derecha */
+.fmi-comp-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+/* Paneles */
+.fmi-comp-panel {
+    background: #FFFFFF;
+    padding: 16px;
+    border: 1px solid #E5E0D8;
+    border-radius: 8px;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+/* Tabla */
+.fmi-comp-panel table {
+    width: 100%;
+    font-size: 12px;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 1000px) {
+    .fmi-comp-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Composición de créditos SPNF */
+
+.creditos-columnas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+    width: 100%;
+    margin-top: 20px;
+    align-items: start;
+}
+
+.creditos-panel {
+    background: #FFFFFF;
+    border: 1px solid #DFE5EB;
+    border-radius: 10px;
+    padding: 18px;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.creditos-panel h3 {
+    color: #173A56;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    .creditos-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* ============================================
+   COMPOSICIÓN CONTABLE - CRÉDITOS SPNF
+   ============================================ */
+
+/* Contenedor de dos columnas */
+.creditos-columnas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+    width: 100%;
+    margin-top: 20px;
+    align-items: start;
+}
+
+/* Tarjetas */
+.creditos-panel {
+    background: #FFFFFF;
+    border: 1px solid #DFE5EB;
+    border-radius: 10px;
+    padding: 18px;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+/* Títulos de las tarjetas */
+.creditos-panel h3 {
+    color: #173A56;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 16px 0;
+}
+
+/* Gráfico adaptable */
+.creditos-panel svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tabla */
+.creditos-panel table {
+    width: 100%;
+    font-size: 12px;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 900px) {
+    .creditos-columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* ==================================================
+   COMPOSICIÓN CONTABLE - DISEÑO EJECUTIVO
+   ================================================== */
+
+
+
+/* =====================================================
+   CRÉDITOS SPNF - DISEÑO EJECUTIVO DOS COLUMNAS
+   ===================================================== */
+
+/* Dos tarjetas en una sola fila */
+.creditos-ejecutivo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+    width: 100%;
+    margin-top: 22px;
+    align-items: start;
+}
+
+/* Tarjetas */
+.creditos-panel-ejecutivo {
+    background: #FFFFFF;
+    border: 1px solid #DFE5EB;
+    border-radius: 12px;
+    padding: 18px;
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Títulos */
+.creditos-panel-ejecutivo h3 {
+    color: #173A56;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+    border: none;
+}
+
+/* Subtítulos */
+.creditos-subtitulo {
+    color: #64748B;
+    font-size: 11px;
+    margin-bottom: 18px;
+}
+
+/* =====================================================
+   GRÁFICO DE BARRAS
+   ===================================================== */
+
+.creditos-barras {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* Cada cuenta ocupa una fila */
+.creditos-barra-fila {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.6fr)
+        minmax(65px, 0.8fr)
+        minmax(145px, 0.9fr);
+    gap: 9px;
+    align-items: center;
+    min-height: 24px;
+}
+
+/* Descripción completa en varias líneas */
+.creditos-barra-nombre {
+    font-size: 11px;
+    color: #173A56;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+}
+
+/* Fondo de las barras */
+.creditos-barra-fondo {
+    background: #EDF1F5;
+    width: 100%;
+    height: 13px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+/* Barra */
+.creditos-barra-valor {
+    height: 100%;
+    border-radius: 2px;
+}
+
+/* Cuenta principal */
+.creditos-barra-valor.principal {
+    background: #1D5DA6;
+}
+
+/* Otras cuentas */
+.creditos-barra-valor.secundaria {
+    background: #B58A38;
+}
+
+/* Saldo y porcentaje */
+.creditos-barra-etiqueta {
+    text-align: right;
+    font-size: 11px;
+    color: #173A56;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Nota */
+.creditos-nota {
+    color: #64748B;
+    font-size: 11px;
+    margin-top: 16px;
+}
+
+/* =====================================================
+   TABLA COMPLETA
+   ===================================================== */
+
+.creditos-tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Tabla */
+.creditos-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    font-size: 11px;
+}
+
+/* Encabezados */
+.creditos-tabla th {
+    color: #173A56;
+    font-weight: 600;
+    text-align: left;
+    padding: 8px 6px;
+    border-bottom: 1px solid #CBD5E1;
+}
+
+/* Celdas */
+.creditos-tabla td {
+    color: #173A56;
+    padding: 7px 6px;
+    border-bottom: 1px solid #EDF1F5;
+    vertical-align: middle;
+}
+
+/* Código de cuenta */
+.creditos-tabla th:first-child,
+.creditos-tabla td:first-child {
+    width: 50px;
+    white-space: nowrap;
+}
+
+/* Descripción completa */
+.creditos-tabla th:nth-child(2),
+.creditos-tabla td:nth-child(2) {
+    width: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+}
+
+/* Columnas numéricas */
+.creditos-tabla th:nth-child(3),
+.creditos-tabla th:nth-child(4) {
+    text-align: right;
+}
+
+/* Valores numéricos */
+.creditos-numero {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Total */
+.creditos-tabla tfoot td {
+    background: #F1F3F5;
+    font-weight: 600;
+    border-top: 1px solid #CBD5E1;
+}
+
+/* =====================================================
+   PANTALLAS PEQUEÑAS
+   ===================================================== */
+
+@media (max-width: 1000px) {
+    .creditos-ejecutivo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .creditos-panel-ejecutivo {
+        padding: 14px;
+    }
+
+    .creditos-barra-fila {
+        grid-template-columns: minmax(0, 1fr) 140px;
+        gap: 5px 10px;
+    }
+
+    .creditos-barra-nombre {
+        grid-column: 1 / -1;
+    }
+
+    .creditos-barra-etiqueta {
+        font-size: 10px;
+    }
+}
+
+
+/* En pantallas pequeñas, una debajo de otra */
+@media (max-width: 900px) {
+    .creditos-ejecutivo {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Tarjetas */
+.creditos-panel-ejecutivo {
+    background: #FFFFFF;
+    border: 1px solid #DFE5EB;
+    border-radius: 12px;
+    padding: 20px 24px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Encabezados */
+.creditos-panel-ejecutivo h3 {
+    color: #173A56;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    border: none;
+}
+
+/* Subtítulos */
+.creditos-subtitulo {
+    color: #64748B;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* Contenedor de barras */
+.creditos-barras {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* Fila individual */
+.creditos-barra-fila {
+    display: grid;
+    grid-template-columns:
+        minmax(190px, 1.2fr)
+        minmax(200px, 2fr)
+        minmax(170px, 0.9fr);
+    gap: 14px;
+    align-items: center;
+    min-height: 21px;
+}
+
+/* Nombre de la cuenta */
+.creditos-barra-nombre {
+    font-size: 12px;
+    color: #173A56;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Fondo gris de las barras */
+.creditos-barra-fondo {
+    background: #EDF1F5;
+    width: 100%;
+    height: 15px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+/* Barra de valor */
+.creditos-barra-valor {
+    height: 100%;
+    border-radius: 2px;
+}
+
+/* Primera barra */
+.creditos-barra-valor.principal {
+    background: #1D5DA6;
+}
+
+/* Barras restantes */
+.creditos-barra-valor.secundaria {
+    background: #B58A38;
+}
+
+/* Montos y porcentajes */
+.creditos-barra-etiqueta {
+    text-align: right;
+    font-size: 12px;
+    color: #173A56;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+/* Nota inferior */
+.creditos-nota {
+    color: #64748B;
+    font-size: 11px;
+    margin-top: 16px;
+}
+
+/* Tabla */
+.creditos-panel-ejecutivo table {
+    width: 100%;
+    font-size: 12px;
+    border-collapse: collapse;
+}
+
+/* Encabezados tabla */
+.creditos-panel-ejecutivo th {
+    color: #173A56;
+    font-weight: 600;
+}
+
+/* Filas tabla */
+.creditos-panel-ejecutivo td {
+    border-bottom: 1px solid #EDF1F5;
+}
+
+/* Diseño adaptable */
+@media (max-width: 900px) {
+    .creditos-barra-fila {
+        grid-template-columns: minmax(100px, 1fr) minmax(100px, 1fr);
+        gap: 6px 12px;
+    }
+
+    .creditos-barra-nombre {
+        grid-column: 1 / -1;
+    }
+
+    .creditos-barra-etiqueta {
+        font-size: 11px;
+    }
+
+    .creditos-panel-ejecutivo {
+        padding: 16px;
+    }
+}
+
+
+
+/* ================================================
+   AJUSTE PUNTUAL - CRÉDITOS BCB AL SPNF
+   No modifica otras secciones
+   ================================================ */
+
+/* Dos columnas de igual altura */
+.creditos-ejecutivo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: stretch;
+}
+
+/* Tarjetas de igual altura */
+.creditos-ejecutivo > .creditos-panel-ejecutivo {
+    height: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Mostrar nombres completos */
+.creditos-ejecutivo .creditos-barra-nombre {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+}
+
+/* Permitir que las filas crezcan */
+.creditos-ejecutivo .creditos-barra-fila {
+    height: auto;
+    min-height: 24px;
+    align-items: center;
+}
+
+/* Colores del indicador superior */
+.creditos-ejecutivo .creditos-panel-ejecutivo h3,
+.creditos-ejecutivo .creditos-barra-nombre,
+.creditos-ejecutivo .creditos-barra-etiqueta {
+    color: #392516;
+}
+
+.creditos-ejecutivo .creditos-barra-valor.principal {
+    background: #392516;
+}
+
+.creditos-ejecutivo .creditos-barra-valor.secundaria {
+    background: #A47B32;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 1000px) {
+    .creditos-ejecutivo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+
+/* =====================================================
+   UNIFICACIÓN DE COLORES - CRÉDITOS BCB AL SPNF
+   Solo colores. No modifica tamaños ni distribución.
+   ===================================================== */
+
+/* Títulos de ambas tarjetas */
+.creditos-ejecutivo .creditos-panel-ejecutivo h3 {
+    color: #392516;
+}
+
+/* Subtítulos */
+.creditos-ejecutivo .creditos-subtitulo {
+    color: #64748B;
+}
+
+/* Nombres y códigos de las cuentas del gráfico */
+.creditos-ejecutivo .creditos-barra-nombre,
+.creditos-ejecutivo .creditos-barra-nombre strong {
+    color: #392516;
+}
+
+/* Montos y porcentajes del gráfico */
+.creditos-ejecutivo .creditos-barra-etiqueta {
+    color: #392516;
+}
+
+/* Barra principal */
+.creditos-ejecutivo .creditos-barra-valor.principal {
+    background-color: #392516;
+}
+
+/* Barras secundarias */
+.creditos-ejecutivo .creditos-barra-valor.secundaria {
+    background-color: #A47B32;
+}
+
+/* Fondo de las barras */
+.creditos-ejecutivo .creditos-barra-fondo {
+    background-color: #F0EBE3;
+}
+
+/* Encabezados de la tabla */
+.creditos-ejecutivo .creditos-tabla th {
+    color: #392516;
+    border-bottom-color: #C9B38E;
+}
+
+/* Descripciones, códigos y números de la tabla */
+.creditos-ejecutivo .creditos-tabla td {
+    color: #392516;
+    border-bottom-color: #EAE3D8;
+}
+
+/* Fila TOTAL */
+.creditos-ejecutivo .creditos-tabla tfoot td {
+    color: #392516;
+    background-color: #F3EBDD;
+    border-top-color: #A47B32;
+}
+
+/* Resaltado de fila al pasar el mouse */
+.creditos-ejecutivo .creditos-tabla tbody tr:hover {
+    background-color: #F7F4EE;
+}
+
+/* Nota inferior del gráfico */
+.creditos-ejecutivo .creditos-nota {
+    color: #64748B;
+}
+
+
+/* ================================================
+   AJUSTE DEL DIAGRAMA DE CRÉDITOS DEL SPNF
+   ================================================ */
+
+/* Más ancho para el diagrama izquierdo */
+.metodologias-fmi {
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 1fr);
+    gap: 16px;
+}
+
+/* Reducir espacios dentro de los nodos */
+.metodologia-saldo .nodeLabel {
+    font-size: 15px !important;
+    line-height: 1.15 !important;
+    padding: 0 !important;
+}
+
+/* Eliminar márgenes de los párrafos */
+.metodologia-saldo .nodeLabel p {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.15 !important;
+}
+
+/* Controlar los espacios del contenido HTML */
+.metodologia-saldo .label foreignObject div {
+    line-height: 1.15 !important;
+    padding: 0 !important;
+}
+
+/* Aprovechar el ancho del panel */
+.metodologia-saldo .mermaid,
+.metodologia-saldo .cell-output-display {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Centrar y escalar el SVG */
+.metodologia-saldo svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 900px) {
+    .metodologias-fmi {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CÁLCULO DE LA VARIACIÓN ACUMULADA */
+.metodologia-variacion .nodeLabel,
+.metodologia-variacion .nodeLabel p {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+}
+
+
+
+
+/* =====================================================
+   METODOLOGÍA DE DEPÓSITOS DEL SPNF
+   ===================================================== */
+
+/* Distribución de los dos paneles */
+.depositos-metodologias {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 16px;
+    align-items: stretch;
+    margin-top: 18px;
+}
+
+/* Paneles */
+.depositos-metodologias > .metodologia-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 18px 14px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Títulos */
+.depositos-metodologias .metodologia-titulo {
+    font-size: 19px;
+    font-weight: 700;
+    text-align: center;
+    color: #171C2E;
+    margin-bottom: 18px;
+}
+
+/* ================================================
+   GRÁFICO IZQUIERDO - SALDO DE DEPÓSITOS
+   ================================================ */
+
+.depositos-saldo .nodeLabel,
+.depositos-saldo .nodeLabel p {
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ================================================
+   GRÁFICO DERECHO - EVALUACIÓN DEL PISO
+   ================================================ */
+
+.depositos-evaluacion-panel .nodeLabel,
+.depositos-evaluacion-panel .nodeLabel p {
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Diagramas */
+.depositos-metodologias .mermaid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Ajustar SVG al ancho disponible */
+.depositos-metodologias .mermaid svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ================================================
+   NOTA DE EVALUACIÓN
+   ================================================ */
+
+.depositos-nota-evaluacion {
+    margin-top: 24px;
+    padding: 16px 18px;
+    border: 1px solid #E7C994;
+    border-radius: 10px;
+    background: #F8F5F0;
+    color: #392516;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.depositos-nota-evaluacion p {
+    margin: 0 0 10px;
+}
+
+/* Fórmulas */
+.depositos-nota-evaluacion .math.display {
+    text-align: center;
+    margin: 12px 0;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 1050px) {
+    .depositos-metodologias {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================================
+   DEPÓSITOS DEL SPNF - ESTILOS INDEPENDIENTES
+   ===================================================== */
+
+/* Dos paneles horizontales */
+.depositos-metodologias {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important;
+    gap: 18px !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    margin-top: 18px !important;
+}
+
+/* Tarjetas blancas */
+.depositos-metodologias > .metodologia-card {
+    background: #FFFFFF !important;
+    border-radius: 12px !important;
+    padding: 18px 14px !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+/* Títulos de los gráficos */
+.depositos-metodologias .metodologia-titulo {
+    text-align: center !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    color: #171C2E !important;
+    margin-bottom: 18px !important;
+}
+
+/* Texto del gráfico izquierdo */
+.depositos-metodologias .depositos-saldo .nodeLabel,
+.depositos-metodologias .depositos-saldo .nodeLabel p {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Texto del gráfico derecho */
+.depositos-metodologias .depositos-evaluacion-panel .nodeLabel,
+.depositos-metodologias .depositos-evaluacion-panel .nodeLabel p {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Diagramas Mermaid */
+.depositos-metodologias .mermaid {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+.depositos-metodologias .mermaid svg {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+}
+
+/* =====================================================
+   NOTA INFERIOR DEL SEGUNDO PANEL
+   ===================================================== */
+
+.depositos-metodologias .depositos-nota-evaluacion {
+    margin-top: 24px !important;
+    padding: 0 0 20px !important;
+    background: #F8F5F0 !important;
+    border: 1px solid #E7C994 !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    color: #392516 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+}
+
+/* Título superior de la nota */
+.depositos-metodologias .depositos-criterio-titulo {
+    display: block;
+    background: #F3E8D5;
+    color: #392516;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 15px;
+    margin: 0 0 16px;
+}
+
+/* Texto explicativo */
+.depositos-metodologias .depositos-nota-evaluacion > p {
+    padding: 0 18px !important;
+    margin: 12px 0 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+}
+
+/* Fórmulas */
+.depositos-metodologias .depositos-nota-evaluacion .math.display {
+    text-align: center !important;
+    margin: 18px 0 !important;
+    font-size: 18px !important;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 1050px) {
+    .depositos-metodologias {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+
+
+/* =====================================================
+   DEPÓSITOS DEL SPNF EN EL BCB
+   AJUSTE FINAL DE LOS DOS PANELES
+   NO AFECTA A CRÉDITOS
+   ===================================================== */
+
+
+/* =====================================================
+   1. CONTENEDOR PRINCIPAL
+   ===================================================== */
+
+.depositos-metodologias {
+    display: grid !important;
+
+    /* Distribución horizontal */
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 1fr) !important;
+
+    /* Separación entre paneles */
+    gap: 16px !important;
+
+    /* Igualar altura de ambos paneles */
+    align-items: stretch !important;
+
+    width: 100% !important;
+    margin-top: 18px !important;
+}
+
+
+/* =====================================================
+   2. TARJETAS DE IGUAL ALTURA
+   ===================================================== */
+
+.depositos-metodologias > .metodologia-card {
+
+    background: #FFFFFF !important;
+
+    border-radius: 12px !important;
+
+    /* Reducir espacios interiores */
+    padding: 14px 12px 16px !important;
+
+    /* Altura determinada por el contenido mayor */
+    height: auto !important;
+    min-height: 0 !important;
+
+    /* Distribución vertical */
+    display: flex !important;
+    flex-direction: column !important;
+
+    /* Centrado horizontal */
+    align-items: center !important;
+
+    box-sizing: border-box !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+}
+
+
+/* =====================================================
+   3. TÍTULOS DE AMBOS PANELES
+   ===================================================== */
+
+.depositos-metodologias .metodologia-titulo {
+
+    width: 100% !important;
+
+    text-align: center !important;
+
+    font-size: 19px !important;
+    font-weight: 700 !important;
+
+    color: #171C2E !important;
+
+    margin: 0 0 12px !important;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   4. PANEL IZQUIERDO
+   CÁLCULO DEL SALDO SEGÚN EL TMU
+   ===================================================== */
+
+.depositos-metodologias .depositos-saldo {
+
+    /* Centrar el diagrama verticalmente */
+    justify-content: center !important;
+}
+
+/* Contenedores generados por Quarto */
+.depositos-metodologias .depositos-saldo .cell,
+.depositos-metodologias .depositos-saldo .cell-output,
+.depositos-metodologias .depositos-saldo .cell-output-display {
+
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+
+/* =====================================================
+   5. PANEL DERECHO
+   EVALUACIÓN DEL PISO DE DEPÓSITOS
+   ===================================================== */
+
+.depositos-metodologias .depositos-evaluacion-panel {
+
+    /* Centrar el contenido verticalmente */
+    justify-content: center !important;
+}
+
+/* Diagrama superior del panel derecho */
+.depositos-metodologias .grafico-variacion {
+
+    width: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 8px auto 12px !important;
+}
+
+
+/* =====================================================
+   6. DIAGRAMAS MERMAID
+   ===================================================== */
+
+.depositos-metodologias .mermaid {
+
+    display: flex !important;
+
+    justify-content: center !important;
+    align-items: center !important;
+
+    width: 100% !important;
+
+    margin: 0 auto !important;
+}
+
+/* Ajustar diagramas al espacio disponible */
+.depositos-metodologias .mermaid svg {
+
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* =====================================================
+   7. NOTA DE EVALUACIÓN
+   ===================================================== */
+
+.depositos-metodologias .depositos-nota-evaluacion {
+
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    margin: 12px auto 0 !important;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   8. TAMAÑO DE LETRA DE LOS DIAGRAMAS
+   ===================================================== */
+
+/* Gráfico izquierdo */
+.depositos-metodologias .depositos-saldo .nodeLabel,
+.depositos-metodologias .depositos-saldo .nodeLabel p {
+
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+}
+
+/* Gráfico derecho */
+.depositos-metodologias .depositos-evaluacion-panel .nodeLabel,
+.depositos-metodologias .depositos-evaluacion-panel .nodeLabel p {
+
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+}
+
+
+/* =====================================================
+   9. ADAPTACIÓN A PANTALLAS PEQUEÑAS
+   ===================================================== */
+
+@media (max-width: 1050px) {
+
+    .depositos-metodologias {
+
+        grid-template-columns: 1fr !important;
+
+        align-items: start !important;
+    }
+
+    .depositos-metodologias > .metodologia-card {
+
+        height: auto !important;
+    }
+}
+
+/* CUT: dimensiones del contenedor, sin forzar el ancho interno de Plotly. */
+.cell:has(.cut-aplicacion), .cell-output:has(.cut-aplicacion),
+.cell-output-display:has(.cut-aplicacion), .cut-aplicacion, .cut-dashboard,
+.cut-area-grafico, .cut-area-cuadro, .cut-plot-wrap {
+  min-width:0; max-width:100%; box-sizing:border-box;
+}
+.cut-aplicacion,.cut-dashboard,.cut-plot-wrap { width:100%; }
+.cut-plot-wrap { display:block; contain:inline-size; }
+.cut-plot-wrap > div { min-width:0; max-width:100%; }
+.cut-area-grafico .plotly-graph-div,.cut-area-grafico .js-plotly-plot {
+  width: revert !important;
+}
+@media (min-width:1201px) {
+ .cut-dashboard { grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr); }
+}
+
+
+/* =====================================================
+   CUT - TABLA COMPACTA
+   ===================================================== */
+
+.cut-tabla th {
+    padding: 8px 10px !important;
+    line-height: 1.2 !important;
+}
+
+.cut-tabla td {
+    padding: 6px 10px !important;
+    line-height: 1.2 !important;
+    font-size: 12px;
+}
+
+/* Mantener fondo blanco en las filas normales */
+
+.cut-tabla tbody tr {
+    background-color: #FFFFFF;
+}
+
+/* Filas de agrupación */
+
+.cut-tabla tbody tr.grupo {
+    background-color: #F3F1EA;
+}
+
+/* Filas de ingresos y gastos */
+
+.cut-tabla tbody tr.seccion {
+    background-color: #F8F7F5;
+}
+
+/* Fila de total */
+
+.cut-tabla tbody tr.total {
+    background-color: #3E2C1E;
+    color: #FFFFFF;
+}
+
+
+/* Mostrar las notas de la tabla en líneas separadas */
+
+.cut-nota-tabla {
+    white-space: pre-line;
+}
+
+
+/* ==========================================
+   NOTA AL PIE - CUT MN
+   ========================================== */
+
+.cut-nota-pie {
+    background: #FFFFFF;
+    border: 1px solid #E5DED3;
+    border-left: 4px solid #987843;
+    border-radius: 8px;
+
+    padding: 8px 16px;
+    margin: -30px 2px 20px;
+}
+
+.cut-nota-pie strong {
+    display: block;
+    color: #3E2C1E;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.cut-nota-pie p {
+    color: #5B5148;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.cut-nota-pie ul {
+    margin: 3px 0 0 0;
+    padding-left: 20px;
+}
+
+.cut-nota-pie li {
+    color: #5B5148;
+    font-size: 13px;
+    line-height: 1.3;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.cut-nota-pie li::marker {
+    color: #987843;
+}
+
+.cut-nota-pie.cut-nota-mn {
+  margin-inline: 0;
+}
+
+
+ /* comdigo para que grafico cardas y cuadro de cut esten alienados */
+
+.cut-aplicacion.cut-nueva {
+  padding-inline: clamp(12px, 2.1vw, 40px) !important;
+}
+
+/* CUT MN: etiquetas encima de los filtros */
+.cut-nueva .cut-controles > label.cut-frecuencia {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+}
+
+.cut-nueva .cut-controles {
+  align-items: flex-end;
+  gap: 6px;
+}
+
+/* Título y filtros en la misma fila cuando hay ancho suficiente */
+@media (min-width: 1600px) {
+  .cut-nueva .cut-grafico-cabecera {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+
+  .cut-nueva .cut-panel-titulo {
+    min-width: 0;
+  }
+
+  .cut-nueva .cut-grafico-cabecera .cut-controles {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+  }
+}

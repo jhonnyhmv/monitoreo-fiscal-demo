@@ -1,0 +1,1482 @@
+/* ============================================================
+   1. VARIABLES
+   ============================================================ */
+
+:root {
+
+    --balance-fondo: #F3F1EA;
+
+    --balance-blanco: #FFFFFF;
+
+    --balance-marron: #3E2C1E;
+
+    --balance-gris: #71675F;
+
+    --balance-borde: #DDD6CB;
+
+    --balance-bronce: #8C6D3F;
+
+    --balance-violeta: #3B1E6E;
+
+    --balance-verde: #6E8B5A;
+
+}
+
+
+/* ============================================================
+   2. FONDO GENERAL
+   ============================================================ */
+
+body {
+
+    background-color: var(--balance-fondo);
+
+}
+
+
+/* ============================================================
+   3. CONTENEDOR DE LAS PESTAÑAS
+   ============================================================ */
+
+.balance-pestanas > .nav-tabs {
+
+    display: flex;
+
+    gap: 8px;
+
+    border-bottom: none;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ============================================================
+   4. BOTONES DE LAS PESTAÑAS
+   ============================================================ */
+
+.balance-pestanas > .nav-tabs .nav-link {
+
+    background-color: var(--balance-blanco);
+
+    color: var(--balance-marron);
+
+    border: 1px solid var(--balance-borde);
+
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    padding: 10px 22px;
+
+    transition: all 0.2s ease;
+
+}
+
+
+/* Pestaña activa */
+
+.balance-pestanas > .nav-tabs .nav-link.active {
+
+    background-color: var(--balance-marron);
+
+    color: var(--balance-blanco);
+
+    border-color: var(--balance-marron);
+
+    font-weight: 600;
+
+}
+
+
+/* Al pasar el cursor */
+
+.balance-pestanas > .nav-tabs .nav-link:not(.active):hover {
+
+    background-color: #E9E3D9;
+
+    color: var(--balance-marron);
+
+    border-color: var(--balance-bronce);
+
+}
+
+
+/* ============================================================
+   5. CONTENIDO DE LAS PESTAÑAS
+   ============================================================ */
+
+.balance-pestanas > .tab-content {
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 0;
+
+    border: none;
+
+    box-sizing: border-box;
+
+}
+
+
+.balance-pestanas .tab-pane {
+
+    width: 100%;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ============================================================
+   6. PANEL DEL GRÁFICO
+   ============================================================ */
+
+.balance-panel {
+
+    width: 100%;
+
+    min-width: 0;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+
+    background-color: var(--balance-blanco);
+
+    border: 1px solid var(--balance-borde);
+
+    border-radius: 12px;
+
+    padding: 18px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ============================================================
+   7. TÍTULO DEL GRÁFICO
+   ============================================================ */
+
+.balance-titulo {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    color: var(--balance-marron);
+
+    margin-bottom: 5px;
+
+}
+
+
+.balance-titulo p {
+
+    margin: 0;
+
+}
+
+
+/* ============================================================
+   8. SUBTÍTULO DEL GRÁFICO
+   ============================================================ */
+
+.balance-subtitulo {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    color: var(--balance-gris);
+
+    margin-bottom: 8px;
+
+}
+
+
+.balance-subtitulo p {
+
+    margin: 0;
+
+}
+
+
+/* ============================================================
+   9. AJUSTE DEL ANCHO DEL GRÁFICO
+   ============================================================ */
+
+.balance-panel .cell,
+
+.balance-panel .cell-output,
+
+.balance-panel .cell-output-display,
+
+.balance-panel .plotly-graph-div,
+
+.balance-panel .js-plotly-plot,
+
+.balance-panel .plot-container {
+
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    min-width: 0 !important;
+
+    box-sizing: border-box;
+
+    margin: 0 !important;
+
+}
+
+
+/* ============================================================
+   10. ELIMINAR DESPLAZAMIENTO HORIZONTAL
+   ============================================================ */
+
+.balance-panel .cell-output,
+
+.balance-panel .cell-output-display {
+
+    overflow-x: hidden !important;
+
+}
+
+
+/* ============================================================
+   11. AJUSTE PARA PANTALLAS PEQUEÑAS
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .balance-panel {
+
+        padding: 10px;
+
+    }
+
+    .balance-titulo {
+
+        font-size: 16px;
+
+    }
+
+    .balance-subtitulo {
+
+        font-size: 12px;
+
+    }
+
+    .balance-pestanas > .nav-tabs .nav-link {
+
+        font-size: 13px;
+
+        padding: 8px 12px;
+
+    }
+
+}
+
+
+/* -------------------------------------------------------- */
+
+/* ============================================================
+   12. PANEL DE BALANCE MENSUAL
+   ============================================================ */
+
+.balance-mensual-panel {
+
+    margin-top: 20px;
+
+    padding: 18px;
+
+    min-width: 0;
+
+}
+
+
+/* ============================================================
+   13. CONTENEDOR DE FILTROS
+   ============================================================ */
+
+.balance-filtros {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 24px;
+
+    padding: 15px 0;
+
+    margin-bottom: 12px;
+
+}
+
+
+.balance-filtro {
+
+    display: flex;
+
+    align-items: center;
+
+    min-width: 0;
+
+}
+
+
+.balance-filtro form {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    width: auto !important;
+
+    margin: 0 !important;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+/* ============================================================
+   14. TÍTULOS DE LOS FILTROS
+   ============================================================ */
+
+.balance-filtro form > label,
+
+.balance-filtro-label {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.6px;
+
+    color: #71675F;
+
+    white-space: nowrap;
+
+}
+
+
+/* ============================================================
+   15. BOTONES DE MEDIDA Y RESULTADO
+   ============================================================ */
+
+.balance-filtro fieldset {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 4px;
+
+    margin: 0;
+
+    border: 1px solid #DDD6CB;
+
+    border-radius: 8px;
+
+    background-color: #F3F1EA;
+
+}
+
+
+.balance-filtro fieldset input[type="radio"] {
+
+    position: absolute;
+
+    width: 1px;
+
+    height: 1px;
+
+    opacity: 0;
+
+}
+
+
+.balance-filtro fieldset label {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 9px 15px;
+
+    border-radius: 5px;
+
+    color: #71675F;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition: all 0.2s ease;
+
+}
+
+
+.balance-filtro fieldset label:has(input:checked),
+
+.balance-filtro fieldset input:checked + label {
+
+    background-color: #3E2C1E;
+
+    color: #FFFFFF;
+
+}
+
+
+.balance-filtro fieldset label:has(input:focus-visible),
+
+.balance-filtro fieldset input:focus-visible + label {
+
+    outline: 2px solid #8C6D3F;
+
+}
+
+
+/* ============================================================
+   16. SELECTOR DE GESTIONES
+   ============================================================ */
+
+.balance-selector-gestiones {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.balance-desplegable {
+
+    position: relative;
+
+    min-width: 180px;
+
+}
+
+
+.balance-desplegable summary {
+
+    padding: 11px 15px;
+
+    background-color: #F3F1EA;
+
+    border: 1px solid #DDD6CB;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #3E2C1E;
+
+    cursor: pointer;
+
+}
+
+
+/* ============================================================
+   17. LISTA DESPLEGABLE
+   ============================================================ */
+
+.balance-lista-gestiones {
+
+    position: absolute;
+
+    top: calc(100% + 5px);
+
+    left: 0;
+
+    width: 200px;
+
+    max-height: 280px;
+
+    overflow-y: auto;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid #DDD6CB;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 5px 15px rgba(62, 44, 30, 0.10);
+
+    z-index: 100;
+
+}
+
+
+.balance-lista-gestiones form,
+
+.balance-lista-gestiones form > div {
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+
+    gap: 8px;
+
+}
+
+
+.balance-lista-gestiones label {
+
+    font-size: 14px;
+
+    color: #3E2C1E;
+
+    cursor: pointer;
+
+}
+
+
+.balance-lista-gestiones input[type="checkbox"] {
+
+    accent-color: #3E2C1E;
+
+    cursor: pointer;
+
+}
+
+
+/* ============================================================
+   18. SUBTÍTULO DEL GRÁFICO
+   ============================================================ */
+
+.balance-mensual-subtitulo {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    color: #71675F;
+
+    margin-top: 5px;
+
+    margin-bottom: 8px;
+
+}
+
+
+/* ============================================================
+   19. CONTENEDOR DEL GRÁFICO MENSUAL
+   ============================================================ */
+
+.balance-mensual-grafico {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+.balance-mensual-grafico svg {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+/* ============================================================
+   20. LEYENDA DEL GRÁFICO MENSUAL
+   ============================================================ */
+
+.balance-leyenda-mensual {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+
+    margin-top: 12px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.balance-leyenda-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+}
+
+
+.balance-leyenda-linea {
+
+    display: inline-block;
+
+    width: 25px;
+
+    border-radius: 2px;
+
+}
+
+
+/* ============================================================
+   21. AJUSTE PARA PANTALLAS PEQUEÑAS
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .balance-filtros {
+
+        gap: 12px;
+
+    }
+
+    .balance-mensual-panel {
+
+        padding: 10px;
+
+    }
+
+    .balance-leyenda-mensual {
+
+        gap: 12px;
+
+    }
+
+}
+
+
+/* ============================================================
+   22. CORRECCIÓN DEL DESPLAZAMIENTO DE LOS FILTROS
+   ============================================================ */
+
+.balance-mensual-panel .cell,
+.balance-mensual-panel .cell-output,
+.balance-mensual-panel .cell-output-display,
+.balance-mensual-panel .observablehq,
+.balance-filtros,
+.balance-filtro {
+
+    overflow: visible !important;
+
+    max-height: none !important;
+
+}
+
+
+.balance-filtros {
+
+    position: relative;
+
+    z-index: 20;
+
+}
+
+
+.balance-lista-gestiones {
+
+    z-index: 1000;
+
+    max-height: 280px;
+
+    overflow-y: auto;
+
+}
+
+/* ============================================================
+   23. BOTONES EJECUTIVOS DE LOS FILTROS
+   ============================================================ */
+
+.balance-filtro form > div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 4px;
+
+    background-color: #F3F1EA;
+
+    border: 1px solid #DDD6CB;
+
+    border-radius: 8px;
+
+    width: auto !important;
+
+}
+
+
+.balance-filtro input[type="radio"] {
+
+    position: absolute;
+
+    opacity: 0;
+
+    width: 1px;
+
+    height: 1px;
+
+}
+
+
+.balance-filtro label:has(input[type="radio"]) {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 16px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #71675F;
+
+    cursor: pointer;
+
+    margin: 0;
+
+}
+
+
+.balance-filtro label:has(input[type="radio"]:checked) {
+
+    background-color: #3E2C1E;
+
+    color: #FFFFFF;
+
+}
+
+/* ============================================================
+   24. AJUSTE COMPACTO DE LOS FILTROS
+   ============================================================ */
+
+.balance-filtros {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 8px 0;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* ETIQUETAS DE LOS FILTROS */
+
+.balance-filtro form > label,
+.balance-filtro-label {
+
+    width: auto !important;
+
+    min-width: 0 !important;
+
+    flex: 0 0 auto !important;
+
+    margin: 0 !important;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    letter-spacing: 0;
+
+    color: #71675F;
+
+}
+
+
+/* ALINEACIÓN DE LOS FILTROS */
+
+.balance-filtro form,
+.balance-selector-gestiones {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 0 !important;
+
+}
+
+
+/* CONTENEDOR DE LOS BOTONES */
+
+.balance-filtro form > div {
+
+    padding: 4px;
+
+    gap: 2px;
+
+    border-radius: 8px;
+
+}
+
+
+/* TAMAÑO DE LOS BOTONES */
+
+.balance-filtro label:has(input[type="radio"]) {
+
+    padding: 8px 10px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    line-height: 16px;
+
+}
+
+
+/* LISTA DESPLEGABLE */
+
+.balance-desplegable {
+
+    min-width: 140px;
+
+}
+
+
+.balance-desplegable summary {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 10px;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    line-height: 16px;
+
+    list-style: none;
+
+}
+
+
+.balance-desplegable summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.balance-desplegable summary::after {
+
+    content: "";
+
+    width: 6px;
+
+    height: 6px;
+
+    border-right: 1.5px solid #3E2C1E;
+
+    border-bottom: 1.5px solid #3E2C1E;
+
+    transform: rotate(45deg);
+
+    margin-left: 12px;
+
+}
+
+
+.balance-desplegable[open] summary::after {
+
+    transform: rotate(225deg);
+
+}
+
+/* ============================================================
+   25. SOLO EL GRÁFICO MENSUAL: ESTILO DEL BOCETO BCB
+   No altera las pestañas ni los gráficos anuales existentes.
+   ============================================================ */
+
+.balance-mensual-panel {
+    --bcb-azul: var(--balance-marron);
+    --bcb-azul-medio: var(--balance-marron);
+    --bcb-borde: var(--balance-borde);
+    --bcb-meta: #F0B429;
+    position: relative;
+    padding: 18px;
+    border-color: var(--bcb-borde);
+    border-radius: 12px;
+    background: #FFFFFF;
+}
+
+/* Título y subtítulo dentro del panel blanco, como los gráficos anuales. */
+.balance-mensual-panel > .balance-titulo {
+    background: transparent;
+    color: var(--balance-marron);
+    font-size: 18px;
+    font-weight: 700;
+    padding: 0;
+    margin: 0 0 5px;
+    border-radius: 0;
+}
+.balance-mensual-panel > .balance-titulo p { margin: 0; }
+.balance-mensual-descripcion {
+    background: transparent;
+    color: var(--balance-gris);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    padding: 0;
+    margin: 0 0 13px;
+}
+.balance-mensual-descripcion p { margin: 0; }
+
+/* Tres filtros alineados, todos a la misma altura. */
+.balance-mensual-panel .balance-filtros {
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
+    align-items: center;
+    justify-content: start;
+    padding: 0;
+    margin: 0 0 14px;
+    gap: 24px;
+    background: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.balance-mensual-panel .balance-filtro,
+.balance-mensual-panel .balance-filtro form,
+.balance-mensual-panel .balance-selector-gestiones {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    width: auto;
+}
+.balance-mensual-panel .balance-filtro form > div,
+.balance-mensual-panel .balance-filtro fieldset,
+.balance-mensual-panel .balance-desplegable summary {
+    box-sizing: border-box;
+    min-height: 40px;
+}
+.balance-mensual-panel .balance-desplegable summary {
+    display: flex;
+    align-items: center;
+}
+.balance-mensual-panel .balance-filtro form > label,
+.balance-mensual-panel .balance-filtro-label {
+    color: var(--bcb-azul);
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+.balance-mensual-panel .balance-filtro form > div,
+.balance-mensual-panel .balance-filtro fieldset,
+.balance-mensual-panel .balance-desplegable summary {
+    border: 1px solid var(--balance-borde);
+    background: #FFFFFF;
+}
+.balance-mensual-panel .balance-filtro label:has(input[type="radio"]:checked) {
+    background-color: var(--bcb-azul-medio);
+    color: #FFFFFF;
+}
+.balance-mensual-panel .balance-desplegable summary { color: var(--bcb-azul); }
+.balance-mensual-panel .balance-lista-gestiones input[type="checkbox"] {
+    accent-color: var(--bcb-azul-medio);
+}
+.balance-mensual-panel .balance-mensual-subtitulo {
+    color: var(--bcb-azul);
+    font-size: 17px;
+    font-weight: 700;
+    margin: 12px 0 8px;
+}
+
+/* Gráfico y cuadro comparativo en columnas independientes. */
+.balance-mensual-visual {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 242px;
+    gap: 20px;
+    align-items: start;
+    min-width: 0;
+}
+.balance-mensual-resumen {
+    min-width: 0;
+    padding-top: 3px;
+}
+.balance-mensual-visual .cell,
+.balance-mensual-visual .cell-output,
+.balance-mensual-visual .cell-output-display,
+.balance-mensual-visual .observablehq {
+    position: static !important;
+}
+.balance-mensual-visual .balance-mensual-grafico {
+    width: 100%;
+    min-width: 0;
+}
+.balance-cuadro-comparativo {
+    box-sizing: border-box;
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid var(--balance-borde);
+    border-radius: 11px;
+    box-shadow: 0 5px 18px rgba(62, 44, 30, 0.12);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    color: var(--bcb-azul);
+}
+.balance-cuadro-cabecera {
+    background: var(--bcb-azul);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 11px 14px;
+    text-align: center;
+    text-transform: capitalize;
+}
+.balance-cuadro-cuerpo { padding: 13px 15px; }
+.balance-cuadro-fila,
+.balance-cuadro-diferencia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+.balance-cuadro-anio { display: inline-flex; align-items: center; gap: 9px; }
+.balance-cuadro-color {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 2px;
+    flex: 0 0 11px;
+}
+.balance-cuadro-fila strong,
+.balance-cuadro-diferencia strong { font-size: 13px; white-space: nowrap; }
+.balance-cuadro-diferencia {
+    padding-top: 9px;
+    margin-top: 8px;
+    border-top: 1px solid var(--balance-borde);
+}
+.balance-cuadro-sin-diferencia { color: #64748B; font-size: 12px; }
+
+.balance-mensual-panel .balance-leyenda-mensual {
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+.balance-leyenda-meta { color: var(--balance-bronce); }
+.balance-meta-linea {
+    width: 10px;
+    height: 10px !important;
+    border: 2px solid var(--bcb-meta);
+    transform: rotate(45deg);
+    background: #FFFFFF !important;
+}
+.balance-nota-meta {
+    border-top: 1px solid var(--bcb-borde);
+    color: var(--balance-gris);
+    font-size: 12px;
+    margin-top: 13px;
+    padding-top: 10px;
+    line-height: 1.5;
+}
+.balance-nota-meta p { margin: 0; }
+
+/* Escritorio: controles arriba a la derecha, junto al título. */
+@media (min-width: 1280px) {
+    /* Permite posicionar el filtro respecto al panel aun con envolturas Quarto. */
+    .balance-mensual-panel .cell:has(.balance-filtros),
+    .balance-mensual-panel .cell-output:has(.balance-filtros),
+    .balance-mensual-panel .cell-output-display:has(.balance-filtros),
+    .balance-mensual-panel .observablehq:has(.balance-filtros) {
+        position: static !important;
+    }
+    .balance-mensual-panel .balance-filtros {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 22px;
+        margin: 0;
+        z-index: 25;
+    }
+}
+
+/* En pantallas pequeñas los filtros vuelven debajo del título. */
+@media (max-width: 1279px) {
+    .balance-mensual-panel .balance-filtros {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+}
+
+/* En pantalla pequeña el cuadro se coloca después del gráfico. */
+@media (max-width: 850px) {
+    .balance-mensual-panel { padding: 12px; }
+    .balance-mensual-panel > .balance-titulo { margin: 0 0 5px; font-size: 17px; }
+    .balance-mensual-descripcion { margin: 0 0 12px; }
+    .balance-mensual-panel .balance-filtros {
+        gap: 10px;
+        padding: 0;
+    }
+    .balance-mensual-visual { grid-template-columns: minmax(0, 1fr); }
+    .balance-cuadro-comparativo {
+        width: 100%;
+        max-width: 360px;
+        margin: 4px auto 12px;
+    }
+}
+
+/* ==========================================
+   NOTA AL PIE - CUT MN
+   ========================================== */
+
+.cut-nota-pie {
+    background: #FFFFFF;
+    border: 1px solid #E5DED3;
+    border-left: 4px solid #987843;
+    border-radius: 8px;
+
+    padding: 8px 16px;
+    margin: -10px 2px 20px;
+}
+
+.cut-nota-pie strong {
+    display: block;
+    color: #3E2C1E;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.cut-nota-pie p {
+    color: #5B5148;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.cut-nota-pie ul {
+    margin: 3px 0 0 0;
+    padding-left: 20px;
+}
+
+.cut-nota-pie li {
+    color: #5B5148;
+    font-size: 13px;
+    line-height: 1.3;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.cut-nota-pie li::marker {
+    color: #987843;
+}
+
+
+
+.balance-panel .balance-titulo {
+  font-size: 24px;
+}
+
+/* Ingresos y gastos del SPNF */
+#flujos-spnf .ingresos-cabecera, #flujos-spnf .ingresos-filtros {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#flujos-spnf .ingresos-cabecera { justify-content: space-between; margin-bottom: 18px; }
+#flujos-spnf .ingresos-tarjeta {
+  padding: 16px; min-width: 0; background: white;
+  border: 1px solid var(--ing-borde); border-radius: 10px;
+}
+#flujos-spnf { --ing-borde: #e4dcd2; color: #3e2c1e; margin-bottom: 22px; }
+#flujos-spnf h1 { font-size: clamp(23px,2.2vw,30px); margin: 0; }
+#flujos-spnf h2 { font-size: 17px; margin: 0 0 8px; }
+#flujos-spnf .ingresos-cabecera { margin-bottom: 4px; }
+#flujos-spnf .flujos-columnas { display: grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: 8px; }
+#flujos-spnf .flujos-columnas .ingresos-tarjeta { padding: 9px 10px; }
+#flujos-spnf .flujos-nota { font-size: 12px; margin: 4px 0 7px; }
+#flujos-spnf .flujos-opciones { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 150px; max-height: 270px; overflow: auto; background: white; border: 1px solid var(--ing-borde); padding: 8px; }
+#flujos-spnf .flujos-opciones label { display: flex; align-items: center; gap: 6px; padding: 3px; font-size: 13px; }
+#flujos-spnf table { width: 100%; border-collapse: collapse; font-size: 12px; }
+#flujos-spnf th, #flujos-spnf td { border-bottom: 1px solid var(--ing-borde); padding: 6px 4px; }
+#flujos-spnf th:last-child, #flujos-spnf td:last-child { text-align: right; white-space: nowrap; }
+@media (max-width: 900px) { .flujos-columnas { grid-template-columns: minmax(0,1fr); } }
+
+#flujos-spnf {
+  margin-bottom: 24px;
+}
+
+#flujos-spnf th { background: #3e2c1e; color: white; text-align: left; }
+#flujos-spnf tbody tr:nth-child(odd) { background: #f6f3ed; }
+#flujos-spnf td:nth-child(3) { text-align: right; white-space: nowrap; }
+#flujos-spnf .flujos-ranking-actual, #flujos-spnf .flujos-ranking-anterior {
+  background: linear-gradient(90deg, var(--tono) var(--ancho), transparent 0);
+  color: #3e2c1e;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  padding: 1px 3px;
+}
+#flujos-spnf .flujos-ranking-actual { --tono: #d8c5a6; }
+#flujos-spnf .flujos-ranking-anterior { --tono: #f4ccc8; color: #a92b24; }
+
+/* Panel compartido, con divisor y encabezado de tabla como en Créditos al TGN. */
+#flujos-spnf .flujos-columnas { gap: 0; padding: 15px 16px; align-items: start; }
+#flujos-spnf .flujos-columnas > .ingresos-tarjeta { border: 0; padding: 0; border-radius: 0; }
+#flujos-spnf .flujos-columnas > section { border-left: 1px solid var(--ing-borde); padding-left: 15px; }
+#flujos-spnf .flujos-columnas h2 { font-size: 22px; }
+#flujos-spnf th, #flujos-spnf td { padding: 8px 6px; }
+#flujos-spnf tbody tr:nth-child(even) { background: #f4f1eb; }
+#flujos-spnf tbody tr:nth-child(odd) { background: #fff; }
+#flujos-spnf th:not(:first-child) { text-align: right; white-space: normal; }
+@media (max-width: 900px) {
+  #flujos-spnf .flujos-columnas > section { border-left: 0; padding-left: 0; }
+}
+
+/* SPNF NOMINAL: anchos y tamaños de letra de este bloque. */
+#flujos-spnf {
+  --flujos-letra-filtros: 13px;
+  --flujos-letra-tabla: 13px;
+  --flujos-letra-resumen: 12px;
+  --flujos-letra-titulo-cuadro: 23px;
+}
+#flujos-spnf .flujos-columnas { grid-template-columns: minmax(0,3fr) minmax(0,1fr); align-items: start; }
+#flujos-spnf .flujos-columnas h2 { font-size: var(--flujos-letra-titulo-cuadro); }
+#flujos-spnf table { font-size: var(--flujos-letra-tabla); margin-bottom: 0; }
+#flujos-spnf .ingresos-cabecera { align-items: center; }
+#flujos-spnf .ingresos-filtros { align-items: center; gap: 8px; }
+#flujos-spnf .flujos-filtro { background: white; border: 1px solid var(--ing-borde); border-radius: 9px; padding: 6px 8px; min-width: 145px; }
+#flujos-spnf .flujos-filtro > span { font-size: var(--flujos-letra-filtros); font-weight: 650; }
+#flujos-spnf .flujos-filtro details { position: relative; }
+#flujos-spnf .flujos-filtro summary, #flujos-limpiar {
+  font-size: var(--flujos-letra-filtros); cursor: pointer;
+  border: 1px solid #cfdbeb; border-radius: 6px; padding: 6px 8px;
+}
+#flujos-spnf .flujos-filtro summary { margin-top: 3px; }
+#flujos-limpiar { color: #173e73; background: #f7faff; font-weight: 650; }
+#flujos-spnf .flujos-resumen {
+  display: flex; align-items: center; gap: 6px; white-space: nowrap;
+  overflow-x: auto; font-size: var(--flujos-letra-resumen); margin-bottom: 6px;
+}
+#flujos-spnf .flujos-resumen label { flex-shrink: 0; }
+#flujos-spnf .flujos-resumen span:empty { display: none; }
+#flujos-spnf .flujos-resumen span + span::before { content: "·"; margin-right: 6px; }
+@media (max-width: 1250px) {
+  #flujos-spnf .flujos-columnas { grid-template-columns: minmax(0,3fr) minmax(320px,1fr); }
+}
+@media (max-width: 900px) {
+  #flujos-spnf .flujos-columnas { grid-template-columns: minmax(0,1fr); }
+}
+
+#flujos-exportar {
+  font-size: var(--flujos-letra-filtros);
+  padding: 6px 10px;
+  border: 1px solid #3e2c1e;
+  border-radius: 6px;
+  background: #3e2c1e;
+  color: white;
+  cursor: pointer;
+}
+#flujos-exportacion:empty, #flujos-aviso:empty { display: none; }
+
+/* BLOQUE 2 · Formato de filtros igual al bloque SPNF. */
+#flujos-spnf .flujos-vistas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+#flujos-spnf .flujos-vistas button[aria-pressed="true"] {
+  background: #3e2c1e;
+  color: white;
+}
+
+#flujos-grafico .modebar,
+#flujos-grafico .modebar-group {
+  background: #fff !important;
+}
+#flujos-grafico .modebar-btn path {
+  fill: #b9b9b9 !important;
+}
+#flujos-grafico .modebar-btn:is(:hover, .active) path {
+  fill: #747474 !important;
+}
+
+
+/* Permitir que el resumen de la tabla ocupe dos líneas si hace falta. */
+#flujos-spnf .flujos-resumen { flex-wrap: wrap; white-space: normal; overflow: visible; }
+
+/* Barra clara al pasar el cursor por cualquiera de los gráficos de Balance Fiscal. */
+:is(.balance-panel, #flujos-spnf) .js-plotly-plot .modebar {
+  opacity: 0 !important;
+  visibility: hidden;
+  pointer-events: none;
+}
+:is(.balance-panel, #flujos-spnf) .js-plotly-plot:hover .modebar {
+  opacity: 1 !important;
+  visibility: visible;
+  pointer-events: auto;
+}
+:is(.balance-panel, #flujos-spnf) .modebar-group {
+  background: #fff !important;
+}
+:is(.balance-panel, #flujos-spnf) .modebar-btn path {
+  fill: #b9b9b9 !important;
+}
+:is(.balance-panel, #flujos-spnf) .modebar-btn:is(:hover, .active) path {
+  fill: #747474 !important;
+}
+
+/* Mismo botón para las descargas de las tres vistas. */
+.balance-panel a.balance-excel, #flujos-exportar {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #3e2c1e;
+  border-radius: 6px;
+  background: #3e2c1e;
+  color: #fff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+/* Descarga y herramientas del gráfico mensual de Observable Plot. */
+.balance-filtros button.balance-excel {
+  padding: 6px 10px;
+  border: 1px solid #3e2c1e;
+  border-radius: 6px;
+  background: #3e2c1e;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+.balance-mensual-trazado { position: relative; }
+.balance-mensual-herramientas {
+  position: absolute;
+  z-index: 3;
+  top: 2px;
+  right: 8px;
+  display: flex;
+  gap: 3px;
+  padding: 2px;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.balance-mensual-trazado:hover .balance-mensual-herramientas,
+.balance-mensual-trazado:focus-within .balance-mensual-herramientas {
+  opacity: 1;
+  pointer-events: auto;
+}
+.balance-mensual-herramientas button {
+  border: 0;
+  background: #fff;
+  color: #686868;
+  min-width: 24px;
+  cursor: pointer;
+}
+.balance-mensual-herramientas button:hover { background: #f3f1ea; }
+
+/* Formato de los encabezados y pies de los gráficos fiscales. */
+.balance-panel .balance-titulo,
+.balance-mensual-panel .balance-titulo,
+.balance-mensual-panel .balance-titulo-mensual,
+#flujos-spnf h1 {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: left;
+  line-height: 1.2;
+}
+.balance-panel .balance-subtitulo,
+.balance-mensual-panel .balance-subtitulo,
+#flujos-spnf #flujos-unidad {
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+}
+.balance-fuente {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 6px 0 10px;
+  font-size: 12px;
+  color: #71675f;
+  text-align: left;
+}
+
+.balance-fecha-corte { margin: 6px 0 10px; font-size: 12px; color: #71675f; }
