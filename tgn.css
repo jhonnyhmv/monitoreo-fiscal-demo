@@ -1,0 +1,39 @@
+/* Estilos locales: título y controles como en Ingresos del SPNF. */
+#tgn {color:#3e2c1e;background:#f3f1ea;padding:12px;font:inherit}
+#tgn .barra,#tgn .acciones,#tgn article header {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#tgn h1,#tgn h2 {color:#3e2c1e;margin:0;border:0;font-weight:750;line-height:1.2}
+#tgn h1 {font-size:clamp(24px,2vw,32px)}
+#tgn h2 {font-size:clamp(21px,1.6vw,27px)}
+#tgn .barra p {margin:3px 0;font-size:16px}
+#tgn .acciones {gap:8px}
+#tgn .acciones label {display:grid;gap:2px;background:white;padding:4px 8px;border:1px solid #ddd5c8;border-radius:6px;font-size:14px}
+#tgn select,#tgn .acciones button {font:inherit;font-size:15px;border:1px solid #d7cfc3;border-radius:5px;background:white;color:#3e2c1e;padding:5px 9px;cursor:pointer}
+#tgn #limpiar {color:#234764;background:#f8fafb}
+#tgn #exportar {background:#3e2c1e;color:white}
+/* Dos paneles iguales. El selector se alinea a la derecha del título. */
+#tgn .mapas {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+#tgn article {min-width:0;border:1px solid #ded7cc;border-radius:9px;background:white;overflow:hidden}
+#tgn article header {padding:9px 12px;border-bottom:1px solid #ded7cc}
+#tgn article select {max-width:min(100%,270px);text-overflow:ellipsis}
+#tgn .tabla {overflow-x:auto;padding:4px}
+#tgn table {width:100%;min-width:555px;table-layout:fixed;border-collapse:separate;border-spacing:1px;margin:0;font-variant-numeric:tabular-nums}
+#tgn th,#tgn td {padding:0;text-align:center;border:0;background:white;color:#3e2c1e;font-size:16px;line-height:1.15}
+#tgn th:first-child {width:56px}
+#tgn thead th,#tgn tfoot td,#tgn tfoot th {padding:5px 0}
+#tgn tfoot td,#tgn tfoot th {border-top:1px solid #ddd3c5;font-size:15px;font-weight:bold}
+/* Altura de los días y cinco tonos comunes a ambos mapas. */
+#tgn td button {display:block;width:100%;height:21px;padding:0;border:0;cursor:pointer}
+#tgn .tono0 {background:#ebdfc7}
+#tgn .tono1 {background:#ccb27e}
+#tgn .tono2 {background:#a27b46}
+#tgn .tono3 {background:#795433}
+#tgn .tono4 {background:#3e2c1e}
+#tgn .ausente {background:#efeeeb;color:#79736e}
+#tgn td button:hover,#tgn td button:focus-visible,#tgn .elegido {box-shadow:inset 0 0 0 2px #302116,inset 0 0 0 4px white}
+#tgn .leyenda,#tgn .detalle {font-size:16px;margin:9px 0}
+#tgn .rampa {display:inline-block;width:120px;height:13px;background:linear-gradient(to right,#ebdfc7 20%,#ccb27e 20% 40%,#a27b46 40% 60%,#795433 60% 80%,#3e2c1e 80%)}
+@media(max-width:1190px){#tgn .mapas{grid-template-columns:1fr}}
+
+/* Título dentro del panel, independiente del título automático de Quarto. */
+#tgn .barra .tgn-titulo {display:block;color:#3e2c1e;font-size:clamp(25px,2vw,32px);font-weight:750;line-height:1.2}
+#tgn article .leyenda {margin:5px 12px 10px;font-size:15px}
