@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Variables FMI – MONITOREO FISCAL</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d7edc0a9dcce765e0cbe60d360908c20.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="header.js" defer=""></script>
+
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="variables-fmi.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">MONITOREO FISCAL</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">CUT MN</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cut-me.html"> 
+<span class="menu-text">CUT ME</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-balance-fiscal-spnf" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Balance Fiscal SPNF</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-balance-fiscal-spnf">    
+        <li>
+    <a class="dropdown-item" href="./balance-fiscal.html">
+ <span class="dropdown-text">Balance Fiscal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ingresos.html">
+ <span class="dropdown-text">Ingresos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./gastos.html">
+ <span class="dropdown-text">Gastos</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-financiamiento-spnf" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Financiamiento SPNF</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-financiamiento-spnf">    
+        <li>
+    <a class="dropdown-item" href="./creditos-TGN.html">
+ <span class="dropdown-text">Créditos del BCB al TGN</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./creditos-epne.html">
+ <span class="dropdown-text">Créditos del BCB a EPNE</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./deuda-privados.html">
+ <span class="dropdown-text">Créditos del Sector Privado al TGN</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./tgn.html"> 
+<span class="menu-text">FC TGN</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-programa-fmi" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Programa FMI</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-programa-fmi">    
+        <li>
+    <a class="dropdown-item" href="./variables-fmi.html">
+ <span class="dropdown-text">Criterios cuantitativos de desempeño</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Variables FMI</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section class="vfmi"><header class="vfmi-header"><div><h1>Seguimiento de variables FMI</h1><p>Programa SAF · Primera revisión preliminar · Gestión 2026 · Millones de bolivianos</p></div><a class="vfmi-export" download="variables-fmi.xlsx" href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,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">Exportar Excel</a></header><div class="vfmi-grid"><article class="vfmi-panel"><div class="vfmi-panel-head"><h2 class="anchored">Depósitos del SPNF en el BCB</h2><span>QPC · PISO</span></div><p class="vfmi-sub">Corte base: 11/2026 · Último dato de seguimiento</p><div class="vfmi-kpis"><div><small>Indicador</small><strong>40.661</strong></div><div><small>Piso</small><strong>25.000</strong></div><div><small>Margen</small><strong class="favorable">15.661</strong></div></div><iframe id="vfmi-depositos" title="Depósitos del SPNF en el BCB" loading="lazy"></iframe><p class="vfmi-note">Promedio de 20 días hábiles según la base; piso de seguimiento registrado en el Excel.</p></article><article class="vfmi-panel"><div class="vfmi-panel-head"><h2 class="anchored">Créditos del BCB al SPNF</h2><span>QPC · TECHO CONTINUO</span></div><p class="vfmi-sub">Corte base: 11/2026 · Último dato de seguimiento</p><div class="vfmi-kpis"><div><small>Indicador</small><strong>-2.623</strong></div><div><small>Techo</small><strong>0</strong></div><div><small>Margen</small><strong class="favorable">2.623</strong></div></div><iframe id="vfmi-creditos" title="Créditos del BCB al SPNF" loading="lazy"></iframe><p class="vfmi-note">Variación del saldo ajustado respecto a diciembre de 2025; el cierre mensual no certifica el cumplimiento continuo.</p></article><article class="vfmi-panel"><div class="vfmi-panel-head"><h2 class="anchored">Balance primario del SPNF</h2><span>QPC · PISO</span></div><p class="vfmi-sub">Corte base: 10/2026 · Evaluación sep-26</p><div class="vfmi-kpis"><div><small>Indicador</small><strong>-3.236</strong></div><div><small>Piso</small><strong>-12.000</strong></div><div><small>Margen</small><strong class="favorable">8.764</strong></div></div><iframe id="vfmi-primario" title="Balance primario del SPNF" loading="lazy"></iframe><p class="vfmi-note">Acumulado desde enero: resultado global más intereses internos y externos. Evaluación FMI separada; falta conciliación a caja modificada.</p></article><article class="vfmi-panel"><div class="vfmi-panel-head"><h2 class="anchored">Balance global del SPNF</h2><span>IT · PISO</span></div><p class="vfmi-sub">Corte base: 10/2026 · Evaluación sep-26</p><div class="vfmi-kpis"><div><small>Indicador</small><strong>-12.432</strong></div><div><small>Piso</small><strong>-21.200</strong></div><div><small>Margen</small><strong class="favorable">8.768</strong></div></div><iframe id="vfmi-global" title="Balance global del SPNF" loading="lazy"></iframe><p class="vfmi-note">Acumulado desde enero según base SPNF. Los puntos de evaluación FMI provienen de la tabla preliminar.</p></article></div><p class="vfmi-footer">Fuentes: bases de seguimiento BCB y SPNF; Tabla 1 preliminar y TMU de la primera revisión. Uso interno. Los márgenes son comparaciones cuantitativas, no certificaciones oficiales.</p></section>
+<script type="application/json" id="vfmi-data">{"depositos": "\u003chtml>\n\u003chead>\u003cmeta charset=\"utf-8\" />\u003cstyle>html,body{margin:0;width:100%;overflow:hidden}\u003c/style>\u003c/head>\n\u003cbody>\n    \u003cdiv>                        \u003cscript type=\"text/javascript\">window.PlotlyConfig = {MathJaxConfig: 'local'};\u003c/script>\n        \u003cscript charset=\"utf-8\" src=\"recursos-variables-fmi/plotly.min.js\">\u003c/script>                \u003cdiv id=\"26d45501-6c22-428a-9b93-d4277e5e75fa\" class=\"plotly-graph-div\" style=\"height:520px; width:100%;\">\u003c/div>            \u003cscript type=\"text/javascript\">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById(\"26d45501-6c22-428a-9b93-d4277e5e75fa\")) {                    Plotly.newPlot(                        \"26d45501-6c22-428a-9b93-d4277e5e75fa\",                        [{\"customdata\":[\"01\\u002f12\\u002f2025\",\"01\\u002f01\\u002f2026\",\"01\\u002f02\\u002f2026\",\"01\\u002f03\\u002f2026\",\"01\\u002f04\\u002f2026\",\"31\\u002f05\\u002f2026\",\"30\\u002f06\\u002f2026\",\"31\\u002f07\\u002f2026\",\"31\\u002f08\\u002f2026\",\"30\\u002f09\\u002f2026\",\"31\\u002f10\\u002f2026\",\"30\\u002f11\\u002f2026\"],\"hovertemplate\":\"\\u003cb\\u003eSaldo observado\\u003c\\u002fb\\u003e\\u003cbr\\u003e%{customdata} \\u00b7 %{y:,.1f} millones de bolivianos\\u003cextra\\u003e\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#8C6D3F\",\"dash\":\"solid\",\"width\":2.5},\"marker\":{\"size\":6},\"mode\":\"lines+markers\",\"name\":\"Saldo observado\",\"x\":[0,1,2,3,4,5,6,7,8,9,10,11],\"y\":{\"dtype\":\"f8\",\"bdata\":\"1YQn8\\u002fea4kBGyoEkFSLjQLrYizOWheJAavY4utAI4UC3OgjTWmnhQAUT4p7jxeRA\\u002fLf1pzLQ5kAfAe3YdxzoQFYjP8vvhudACTFNhzir5UCo52HxMHznQI7TQq9NHOZA\"},\"type\":\"scatter\"},{\"customdata\":[\"01\\u002f12\\u002f2025\",\"01\\u002f01\\u002f2026\",\"01\\u002f02\\u002f2026\",\"01\\u002f03\\u002f2026\",\"01\\u002f04\\u002f2026\",\"31\\u002f05\\u002f2026\",\"30\\u002f06\\u002f2026\",\"31\\u002f07\\u002f2026\",\"31\\u002f08\\u002f2026\",\"30\\u002f09\\u002f2026\",\"31\\u002f10\\u002f2026\",\"30\\u002f11\\u002f2026\"],\"hovertemplate\":\"\\u003cb\\u003eSaldo ajustado FMI\\u003c\\u002fb\\u003e\\u003cbr\\u003e%{customdata} \\u00b7 %{y:,.1f} millones de bolivianos\\u003cextra\\u003e\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#6E8B5A\",\"dash\":\"solid\",\"width\":2.5},\"marker\":{\"size\":6},\"mode\":\"lines+markers\",\"name\":\"Saldo ajustado FMI\",\"x\":[0,1,2,3,4,5,6,7,8,9,10,11],\"y\":{\"dtype\":\"f8\",\"bdata\":\"yXcn8\\u002fea4kBdvoEkFSLjQNvJizOWheJAf+I4utAI4UCNLQjTWmnhQHIU4p7jxeRAQ9K5YTYx5EBlyeFIPt3jQKNebYx\\u002f7uNAAQTh9mzk4kDMi2ORISjkQHYrHj8URuNA\"},\"type\":\"scatter\"},{\"customdata\":[\"01\\u002f12\\u002f2025\",\"01\\u002f01\\u002f2026\",\"01\\u002f02\\u002f2026\",\"01\\u002f03\\u002f2026\",\"01\\u002f04\\u002f2026\",\"31\\u002f05\\u002f2026\",\"30\\u002f06\\u002f2026\",\"31\\u002f07\\u002f2026\",\"31\\u002f08\\u002f2026\",\"30\\u002f09\\u002f2026\",\"31\\u002f10\\u002f2026\",\"30\\u002f11\\u002f2026\"],\"hovertemplate\":\"\\u003cb\\u003ePromedio m\\u00f3vil de 20 d\\u00edas h\\u00e1biles\\u003c\\u002fb\\u003e\\u003cbr\\u003e%{customdata} \\u00b7 %{y:,.1f} millones de bolivianos\\u003cextra\\u003e\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#3B1E6E\",\"dash\":\"solid\",\"width\":3.5},\"marker\":{\"size\":8},\"mode\":\"lines+markers\",\"name\":\"Promedio m\\u00f3vil de 20 d\\u00edas h\\u00e1biles\",\"x\":[0,1,2,3,4,5,6,7,8,9,10,11],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4f7Y1+ZfQ9ORAzTCTWbpK5EAsAHv+ETHkQGmSJh\\u002f0zuNAUgVY8S3T4kDaLKFCsqnjQCHdDS+R2uNA\"},\"type\":\"scatter\"},{\"customdata\":[\"01\\u002f12\\u002f2025\",\"01\\u002f01\\u002f2026\",\"01\\u002f02\\u002f2026\",\"01\\u002f03\\u002f2026\",\"01\\u002f04\\u002f2026\",\"31\\u002f05\\u002f2026\",\"30\\u002f06\\u002f2026\",\"31\\u002f07\\u002f2026\",\"31\\u002f08\\u002f2026\",\"30\\u002f09\\u002f2026\",\"31\\u002f10\\u002f2026\",\"30\\u002f11\\u002f2026\"],\"hovertemplate\":\"\\u003cb\\u003ePiso FMI\\u003c\\u002fb\\u003e\\u003cbr\\u003e%{customdata} \\u00b7 %{y:,.1f} millones de bolivianos\\u003cextra\\u003e\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#C7342E\",\"dash\":\"dash\",\"width\":2.5},\"marker\":{\"size\":6},\"mode\":\"lines+markers\",\"name\":\"Piso FMI\",\"x\":[0,1,2,3,4,5,6,7,8,9,10,11],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAathAAAAAAABq2EAAAAAAAGrYQAAAAAAAathAAAAAAABq2EAAAAAAAGrYQAAAAAAAathA\"},\"type\":\"scatter\"}],                        {\"template\":{\"data\":{\"histogram2dcontour\":[{\"type\":\"histogram2dcontour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"choropleth\":[{\"type\":\"choropleth\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"histogram2d\":[{\"type\":\"histogram2d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"heatmap\":[{\"type\":\"heatmap\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"contourcarpet\":[{\"type\":\"contourcarpet\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"contour\":[{\"type\":\"contour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"surface\":[{\"type\":\"surface\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"mesh3d\":[{\"type\":\"mesh3d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"parcoords\":[{\"type\":\"parcoords\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolargl\":[{\"type\":\"scatterpolargl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"scattergeo\":[{\"type\":\"scattergeo\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolar\":[{\"type\":\"scatterpolar\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"scattergl\":[{\"type\":\"scattergl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatter3d\":[{\"type\":\"scatter3d\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermap\":[{\"type\":\"scattermap\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermapbox\":[{\"type\":\"scattermapbox\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterternary\":[{\"type\":\"scatterternary\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattercarpet\":[{\"type\":\"scattercarpet\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}],\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}]},\"layout\":{\"autotypenumbers\":\"strict\",\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"hovermode\":\"closest\",\"hoverlabel\":{\"align\":\"left\"},\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"#E5ECF6\",\"polar\":{\"bgcolor\":\"#E5ECF6\",\"angularaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"radialaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"ternary\":{\"bgcolor\":\"#E5ECF6\",\"aaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"caxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]]},\"xaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"yaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"yaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"zaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"geo\":{\"bgcolor\":\"white\",\"landcolor\":\"#E5ECF6\",\"subunitcolor\":\"white\",\"showland\":true,\"showlakes\":true,\"lakecolor\":\"white\"},\"title\":{\"x\":0.05},\"mapbox\":{\"style\":\"light\"},\"margin\":{\"b\":0,\"l\":0,\"r\":0,\"t\":30}}},\"margin\":{\"l\":85,\"r\":110,\"t\":25,\"b\":115},\"font\":{\"family\":\"Arial\",\"size\":16,\"color\":\"#3E2C1E\"},\"legend\":{\"font\":{\"size\":15},\"orientation\":\"h\",\"x\":0,\"y\":-0.2,\"xanchor\":\"left\",\"yanchor\":\"top\"},\"autosize\":true,\"paper_bgcolor\":\"#FFFFFF\",\"plot_bgcolor\":\"#FFFFFF\",\"hovermode\":\"closest\",\"separators\":\",.\",\"height\":520,\"xaxis\":{\"tickfont\":{\"size\":15},\"type\":\"linear\",\"range\":[-0.25,11.25],\"tickmode\":\"array\",\"tickvals\":[0,1,2,3,4,5,6,7,8,9,10,11],\"ticktext\":[\"Dic\",\"Ene\",\"Feb\",\"Mar\",\"Abr\",\"May\",\"Jun\",\"Jul\",\"Ago\",\"Sep\",\"Oct\",\"Nov\"],\"ticks\":\"outside\",\"ticklen\":4,\"showgrid\":false,\"showline\":true,\"linewidth\":1,\"linecolor\":\"#3E2C1E\"},\"annotations\":[{\"font\":{\"size\":16},\"showarrow\":false,\"text\":\"2025\",\"x\":0.0,\"y\":0,\"yanchor\":\"top\",\"yref\":\"paper\",\"yshift\":-34},{\"font\":{\"size\":16},\"showarrow\":false,\"text\":\"2026\",\"x\":6.0,\"y\":0,\"yanchor\":\"top\",\"yref\":\"paper\",\"yshift\":-34},{\"bgcolor\":\"#8C6D3F\",\"borderpad\":3,\"font\":{\"color\":\"white\",\"size\":16},\"showarrow\":false,\"text\":\"45.282\",\"x\":1.016,\"xanchor\":\"left\",\"xref\":\"paper\",\"y\":0.98,\"yanchor\":\"middle\",\"yref\":\"paper\"},{\"bgcolor\":\"#3B1E6E\",\"borderpad\":3,\"font\":{\"color\":\"white\",\"size\":16},\"showarrow\":false,\"text\":\"40.661\",\"x\":1.016,\"xanchor\":\"left\",\"xref\":\"paper\",\"y\":0.88,\"yanchor\":\"middle\",\"yref\":\"paper\"},{\"bgcolor\":\"#6E8B5A\",\"borderpad\":3,\"font\":{\"color\":\"white\",\"size\":16},\"showarrow\":false,\"text\":\"39.473\",\"x\":1.016,\"xanchor\":\"left\",\"xref\":\"paper\",\"y\":0.78,\"yanchor\":\"middle\",\"yref\":\"paper\"},{\"bgcolor\":\"#C7342E\",\"borderpad\":3,\"font\":{\"color\":\"white\",\"size\":16},\"showarrow\":false,\"text\":\"25.000\",\"x\":1.016,\"xanchor\":\"left\",\"xref\":\"paper\",\"y\":0.5,\"yanchor\":\"middle\",\"yref\":\"paper\"}],\"yaxis\":{\"tickfont\":{\"size\":15},\"range\":[0,50000],\"tick0\":0,\"dtick\":10000,\"tickformat\":\",.0f\",\"showline\":true,\"linewidth\":1,\"linecolor\":\"#3E2C1E\",\"gridcolor\":\"#E4DCD2\",\"zeroline\":false},\"shapes\":[{\"line\":{\"color\":\"#8C6D3F\",\"width\":1},\"type\":\"line\",\"x0\":1,\"x1\":1.016,\"xref\":\"paper\",\"y0\":0.9056485528833998,\"y1\":0.98,\"yref\":\"paper\"},{\"line\":{\"color\":\"#3B1E6E\",\"width\":1},\"type\":\"line\",\"x0\":1,\"x1\":1.016,\"xref\":\"paper\",\"y0\":0.813210739878309,\"y1\":0.88,\"yref\":\"paper\"},{\"line\":{\"color\":\"#6E8B5A\",\"width\":1},\"type\":\"line\",\"x0\":1,\"x1\":1.016,\"xref\":\"paper\",\"y0\":0.789452654096315,\"y1\":0.78,\"yref\":\"paper\"},{\"line\":{\"color\":\"#C7342E\",\"width\":1},\"type\":\"line\",\"x0\":1,\"x1\":1.016,\"xref\":\"paper\",\"y0\":0.5,\"y1\":0.5,\"yref\":\"paper\"}]},                        {\"responsive\": true, \"displaylogo\": false, \"displayModeBar\": \"hover\"}                    )                };            \u003c/script>        \u003c/div>\n\u003c/body>\n\u003c/html>", "creditos": "\u003chtml>\n\u003chead>\u003cmeta charset=\"utf-8\" />\u003cstyle>html,body{margin:0;width:100%;overflow:hidden}\u003c/style>\u003c/head>\n\u003cbody>\n    \u003cdiv>                        \u003cscript type=\"text/javascript\">window.PlotlyConfig = {MathJaxConfig: 'local'};\u003c/script>\n        \u003cscript charset=\"utf-8\" src=\"recursos-variables-fmi/plotly.min.js\">\u003c/script>                \u003cdiv id=\"44b9a756-4139-4b5b-aed6-adbbd4d2e0bc\" class=\"plotly-graph-div\" style=\"height:560px; width:100%;\">\u003c/div>            \u003cscript type=\"text/javascript\">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById(\"44b9a756-4139-4b5b-aed6-adbbd4d2e0bc\")) {                    Plotly.newPlot(                        \"44b9a756-4139-4b5b-aed6-adbbd4d2e0bc\",                        [{\"customdata\":[\"Dic 25\",\"Ene 26\",\"Feb 26\",\"Mar 26\",\"Abr 26\",\"May 26\",\"Jun 26\",\"Jul 26\",\"Ago 26\",\"Sep 26\",\"Oct 26\",\"Nov 26\"],\"hovertemplate\":\"%{customdata} \\u00b7 %{y:,.2f}\\u003cextra\\u003e%{fullData.name}\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#8C6D3F\",\"width\":3},\"marker\":{\"size\":7},\"mode\":\"lines+markers\",\"name\":\"Cr\\u00e9dito observado\",\"x\":[\"2025-12-01T00:00:00.000000\",\"2026-01-01T00:00:00.000000\",\"2026-02-01T00:00:00.000000\",\"2026-03-01T00:00:00.000000\",\"2026-04-01T00:00:00.000000\",\"2026-05-01T00:00:00.000000\",\"2026-06-01T00:00:00.000000\",\"2026-07-01T00:00:00.000000\",\"2026-08-01T00:00:00.000000\",\"2026-09-01T00:00:00.000000\",\"2026-10-01T00:00:00.000000\",\"2026-11-01T00:00:00.000000\"],\"y\":{\"dtype\":\"f8\",\"bdata\":\"hbiLK98RCEGU73xzcP4HQb+aHDnhCQhBZTOHpDtVCEH0afSukFMIQWEA+oBmUAhBG1oiXyV+CEGRRVCjhYIIQcKVeZzxcQhB\\u002fUutgm9iCEGgwH2VGE4IQQev2UGuawhB\"},\"type\":\"scatter\",\"xaxis\":\"x\",\"yaxis\":\"y\"},{\"customdata\":[\"Dic 25\",\"Ene 26\",\"Feb 26\",\"Mar 26\",\"Abr 26\",\"May 26\",\"Jun 26\",\"Jul 26\",\"Ago 26\",\"Sep 26\",\"Oct 26\",\"Nov 26\"],\"hovertemplate\":\"%{customdata} \\u00b7 %{y:,.2f}\\u003cextra\\u003e%{fullData.name}\\u003c\\u002fextra\\u003e\",\"line\":{\"color\":\"#6E8B5A\",\"width\":3},\"marker\":{\"size\":7},\"mode\":\"lines+markers\",\"name\":\"Cr\\u00e9dito ajustado FMI\",\"x\":[\"2025-12-01T00:00:00.000000\",\"2026-01-01T00:00:00.000000\",\"2026-02-01T00:00:00.000000\",\"2026-03-01T00:00:00.000000\",\"2026-04-01T00:00:00.000000\",\"2026-05-01T00:00:00.000000\",\"2026-06-01T00:00:00.000000\",\"2026-07-01T00:00:00.000000\",\"2026-08-01T00:00:00.000000\",\"2026-09-01T00:00:00.000000\",\"2026-10-01T00:00:00.000000\",\"2026-11-01T00:00:00.000000\"],\"y\":{\"dtype\":\"f8\",\"bdata\":\"oFSvHMyvB0E\\u002fmDjS8qIHQfaE4pT6uQdBByuM5MyvB0GFDdICwKAHQZX+gkfjkQdBs+pQYZ+OB0HWvE38f40HQWox7+HfhwdBWPcrE42BB0EuWg+rLWUHQZ3\\u002fDC\\u002fRXQdB\"},\"type\":\"scatter\",\"xaxis\":\"x\",\"yaxis\":\"y\"},{\"customdata\":[\"Dic 25\",\"Ene 26\",\"Feb 26\",\"Mar 26\",\"Abr 26\",\"May 26\",\"Jun 26\",\"Jul 26\",\"Ago 26\",\"Sep 26\",\"Oct 26\",\"Nov 26\"],\"hovertemplate\":\"%{customdata} \\u00b7 %{y:,.2f}\\u003cextra\\u003eVariaci\\u00f3n acumulada\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#3B1E6E\"},\"name\":\"Variaci\\u00f3n acumulada\",\"x\":[\"2025-12-01T00:00:00.000000\",\"2026-01-01T00:00:00.000000\",\"2026-02-01T00:00:00.000000\",\"2026-03-01T00:00:00.000000\",\"2026-04-01T00:00:00.000000\",\"2026-05-01T00:00:00.000000\",\"2026-06-01T00:00:00.000000\",\"2026-07-01T00:00:00.000000\",\"2026-08-01T00:00:00.000000\",\"2026-09-01T00:00:00.000000\",\"2026-10-01T00:00:00.000000\",\"2026-11-01T00:00:00.000000\"],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAAAAAAwnjtlLJ5wACsYGbwXHRAAADgzJr7uD8ANo66Mxh+wAALVizV6I3AgPY0r12WkMAA5cswECaRwACbEWAd9pPAAKSuwYQfl8CAnP5nnKeiwMBAlWi7fqTA\"},\"type\":\"bar\",\"xaxis\":\"x2\",\"yaxis\":\"y2\"}],                        {\"template\":{\"data\":{\"histogram2dcontour\":[{\"type\":\"histogram2dcontour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"choropleth\":[{\"type\":\"choropleth\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"histogram2d\":[{\"type\":\"histogram2d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"heatmap\":[{\"type\":\"heatmap\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"contourcarpet\":[{\"type\":\"contourcarpet\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"contour\":[{\"type\":\"contour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"surface\":[{\"type\":\"surface\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"mesh3d\":[{\"type\":\"mesh3d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"parcoords\":[{\"type\":\"parcoords\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolargl\":[{\"type\":\"scatterpolargl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"scattergeo\":[{\"type\":\"scattergeo\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolar\":[{\"type\":\"scatterpolar\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"scattergl\":[{\"type\":\"scattergl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatter3d\":[{\"type\":\"scatter3d\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermap\":[{\"type\":\"scattermap\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermapbox\":[{\"type\":\"scattermapbox\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterternary\":[{\"type\":\"scatterternary\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattercarpet\":[{\"type\":\"scattercarpet\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}],\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}]},\"layout\":{\"autotypenumbers\":\"strict\",\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"hovermode\":\"closest\",\"hoverlabel\":{\"align\":\"left\"},\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"#E5ECF6\",\"polar\":{\"bgcolor\":\"#E5ECF6\",\"angularaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"radialaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"ternary\":{\"bgcolor\":\"#E5ECF6\",\"aaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"caxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]]},\"xaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"yaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"yaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"zaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"geo\":{\"bgcolor\":\"white\",\"landcolor\":\"#E5ECF6\",\"subunitcolor\":\"white\",\"showland\":true,\"showlakes\":true,\"lakecolor\":\"white\"},\"title\":{\"x\":0.05},\"mapbox\":{\"style\":\"light\"},\"margin\":{\"b\":0,\"l\":0,\"r\":0,\"t\":30}}},\"xaxis\":{\"anchor\":\"y\",\"domain\":[0.0,1.0],\"matches\":\"x2\",\"showticklabels\":false,\"tickvals\":[\"2025-12-01T00:00:00.000000\",\"2026-01-01T00:00:00.000000\",\"2026-02-01T00:00:00.000000\",\"2026-03-01T00:00:00.000000\",\"2026-04-01T00:00:00.000000\",\"2026-05-01T00:00:00.000000\",\"2026-06-01T00:00:00.000000\",\"2026-07-01T00:00:00.000000\",\"2026-08-01T00:00:00.000000\",\"2026-09-01T00:00:00.000000\",\"2026-10-01T00:00:00.000000\",\"2026-11-01T00:00:00.000000\"],\"ticktext\":[\"Dic 25\",\"Ene 26\",\"Feb 26\",\"Mar 26\",\"Abr 26\",\"May 26\",\"Jun 26\",\"Jul 26\",\"Ago 26\",\"Sep 26\",\"Oct 26\",\"Nov 26\"],\"ticks\":\"outside\",\"showgrid\":false,\"showline\":true,\"linecolor\":\"#3E2C1E\",\"automargin\":true,\"tickfont\":{\"size\":15},\"tickangle\":0},\"yaxis\":{\"anchor\":\"x\",\"domain\":[0.585,1.0],\"autorange\":true,\"rangemode\":\"normal\",\"tickformat\":\",.0f\",\"gridcolor\":\"#E5E0D8\",\"showline\":true,\"linecolor\":\"#3E2C1E\",\"automargin\":true,\"zeroline\":false},\"xaxis2\":{\"anchor\":\"y2\",\"domain\":[0.0,1.0],\"tickvals\":[\"2025-12-01T00:00:00.000000\",\"2026-01-01T00:00:00.000000\",\"2026-02-01T00:00:00.000000\",\"2026-03-01T00:00:00.000000\",\"2026-04-01T00:00:00.000000\",\"2026-05-01T00:00:00.000000\",\"2026-06-01T00:00:00.000000\",\"2026-07-01T00:00:00.000000\",\"2026-08-01T00:00:00.000000\",\"2026-09-01T00:00:00.000000\",\"2026-10-01T00:00:00.000000\",\"2026-11-01T00:00:00.000000\"],\"ticktext\":[\"Dic 25\",\"Ene 26\",\"Feb 26\",\"Mar 26\",\"Abr 26\",\"May 26\",\"Jun 26\",\"Jul 26\",\"Ago 26\",\"Sep 26\",\"Oct 26\",\"Nov 26\"],\"ticks\":\"outside\",\"showgrid\":false,\"showline\":true,\"linecolor\":\"#3E2C1E\",\"automargin\":true,\"tickfont\":{\"size\":15},\"tickangle\":0},\"yaxis2\":{\"anchor\":\"x2\",\"domain\":[0.0,0.415],\"range\":[-3095.5719180905357,798.0145771953319],\"tickformat\":\",.0f\",\"gridcolor\":\"#E5E0D8\",\"showline\":true,\"linecolor\":\"#3E2C1E\",\"automargin\":true,\"zeroline\":false},\"annotations\":[{\"font\":{\"size\":16},\"showarrow\":false,\"text\":\"Saldo de cr\\u00e9dito\",\"x\":0.5,\"xanchor\":\"center\",\"xref\":\"paper\",\"y\":1.0,\"yanchor\":\"bottom\",\"yref\":\"paper\"},{\"font\":{\"size\":16},\"showarrow\":false,\"text\":\"Variaci\\u00f3n respecto a diciembre de 2025 \\u00b7 Cumple al \\u00faltimo corte\",\"x\":0.5,\"xanchor\":\"center\",\"xref\":\"paper\",\"y\":0.415,\"yanchor\":\"bottom\",\"yref\":\"paper\"},{\"showarrow\":false,\"text\":\"Tope: 0\",\"x\":0,\"xanchor\":\"left\",\"xref\":\"x2 domain\",\"y\":0,\"yanchor\":\"bottom\",\"yref\":\"y2\",\"font\":{\"size\":16}},{\"bgcolor\":\"#3B1E6E\",\"font\":{\"color\":\"white\",\"size\":16},\"showarrow\":false,\"text\":\"-2.623\",\"x\":\"2026-11-01T00:00:00\",\"xref\":\"x2\",\"y\":-2623.366032280115,\"yanchor\":\"top\",\"yref\":\"y2\"}],\"shapes\":[{\"line\":{\"color\":\"#C7342E\",\"dash\":\"dash\"},\"type\":\"line\",\"x0\":0,\"x1\":1,\"xref\":\"x2 domain\",\"y0\":0,\"y1\":0,\"yref\":\"y2\"}],\"font\":{\"size\":16,\"color\":\"#3E2C1E\"},\"margin\":{\"l\":85,\"r\":35,\"t\":45,\"b\":95},\"legend\":{\"orientation\":\"h\",\"y\":-0.16,\"font\":{\"size\":15}},\"height\":560,\"autosize\":true,\"separators\":\",.\",\"plot_bgcolor\":\"white\",\"hovermode\":\"x unified\"},                        {\"responsive\": true, \"displaylogo\": false, \"displayModeBar\": \"hover\"}                    )                };            \u003c/script>        \u003c/div>\n\u003c/body>\n\u003c/html>", "primario": "\u003chtml>\n\u003chead>\u003cmeta charset=\"utf-8\" />\u003cstyle>html,body{margin:0;width:100%;overflow:hidden}\u003c/style>\u003c/head>\n\u003cbody>\n    \u003cdiv>                        \u003cscript type=\"text/javascript\">window.PlotlyConfig = {MathJaxConfig: 'local'};\u003c/script>\n        \u003cscript charset=\"utf-8\" src=\"recursos-variables-fmi/plotly.min.js\">\u003c/script>                \u003cdiv id=\"8ae259a8-7345-48e3-b486-751a5e5522b6\" class=\"plotly-graph-div\" style=\"height:520px; width:100%;\">\u003c/div>            \u003cscript type=\"text/javascript\">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById(\"8ae259a8-7345-48e3-b486-751a5e5522b6\")) {                    Plotly.newPlot(                        \"8ae259a8-7345-48e3-b486-751a5e5522b6\",                        [{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003eBase SPNF\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#8C6D3F\"},\"name\":\"Acumulado base SPNF\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"7gH37UySsEDGmOzhiwGxQGhZd3zMQ6xAxhvr1x0ss0Cclgib\\u002f1SxQAjqVCqJBKBAFah2mdkUskBuSL7oY7+wQCm1UcP6Q6dA760oBheVo0AAAAAAAAD4fwAAAAAAAPh\\u002f\"},\"type\":\"bar\"},{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003ePiso FMI\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#C7342E\",\"size\":11,\"symbol\":\"diamond\"},\"mode\":\"markers+text\",\"name\":\"Piso FMI (trimestral)\",\"text\":[\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"-12.000\",\"\",\"\",\"-32.951\"],\"textfont\":{\"color\":\"#C7342E\",\"size\":15},\"textposition\":\"bottom center\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAcMfAAAAAAAAA+H8AAAAAAAD4fwAAAADgFuDA\"},\"type\":\"scatter\"},{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003eEvaluaci\\u00f3n FMI\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#3B1E6E\",\"size\":11,\"symbol\":\"circle\"},\"mode\":\"markers\",\"name\":\"Efectivo tabla FMI\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAVJ9AAAAAAAAA+H8AAAAAAAD4fwAAAAAASKnAAAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002f\"},\"type\":\"scatter\"}],                        {\"template\":{\"data\":{\"histogram2dcontour\":[{\"type\":\"histogram2dcontour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"choropleth\":[{\"type\":\"choropleth\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"histogram2d\":[{\"type\":\"histogram2d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"heatmap\":[{\"type\":\"heatmap\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"contourcarpet\":[{\"type\":\"contourcarpet\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"contour\":[{\"type\":\"contour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"surface\":[{\"type\":\"surface\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"mesh3d\":[{\"type\":\"mesh3d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"parcoords\":[{\"type\":\"parcoords\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolargl\":[{\"type\":\"scatterpolargl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"scattergeo\":[{\"type\":\"scattergeo\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolar\":[{\"type\":\"scatterpolar\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"scattergl\":[{\"type\":\"scattergl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatter3d\":[{\"type\":\"scatter3d\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermap\":[{\"type\":\"scattermap\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermapbox\":[{\"type\":\"scattermapbox\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterternary\":[{\"type\":\"scatterternary\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattercarpet\":[{\"type\":\"scattercarpet\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}],\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}]},\"layout\":{\"autotypenumbers\":\"strict\",\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"hovermode\":\"closest\",\"hoverlabel\":{\"align\":\"left\"},\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"#E5ECF6\",\"polar\":{\"bgcolor\":\"#E5ECF6\",\"angularaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"radialaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"ternary\":{\"bgcolor\":\"#E5ECF6\",\"aaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"caxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]]},\"xaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"yaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"yaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"zaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"geo\":{\"bgcolor\":\"white\",\"landcolor\":\"#E5ECF6\",\"subunitcolor\":\"white\",\"showland\":true,\"showlakes\":true,\"lakecolor\":\"white\"},\"title\":{\"x\":0.05},\"mapbox\":{\"style\":\"light\"},\"margin\":{\"b\":0,\"l\":0,\"r\":0,\"t\":30}}},\"font\":{\"family\":\"Arial\",\"size\":16,\"color\":\"#3E2C1E\"},\"margin\":{\"l\":85,\"r\":35,\"t\":30,\"b\":100},\"legend\":{\"font\":{\"size\":15},\"orientation\":\"h\",\"x\":0,\"y\":-0.2},\"height\":520,\"autosize\":true,\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"white\",\"separators\":\",.\",\"hovermode\":\"x unified\",\"xaxis\":{\"tickvals\":[1,2,3,4,5,6,7,8,9,10,11,12],\"ticktext\":[\"Ene\",\"Feb\",\"Mar\",\"Abr\",\"May\",\"Jun\",\"Jul\",\"Ago\",\"Sep\",\"Oct\",\"Nov\",\"Dic\"],\"range\":[0.4,12.6],\"showgrid\":false,\"showline\":true,\"linecolor\":\"#3E2C1E\"},\"yaxis\":{\"tickformat\":\",.0f\",\"gridcolor\":\"#E5E0D8\",\"zeroline\":true,\"zerolinecolor\":\"#A6A296\",\"automargin\":true}},                        {\"responsive\": true, \"displaylogo\": false, \"displayModeBar\": \"hover\"}                    )                };            \u003c/script>        \u003c/div>\n\u003c/body>\n\u003c/html>", "global": "\u003chtml>\n\u003chead>\u003cmeta charset=\"utf-8\" />\u003cstyle>html,body{margin:0;width:100%;overflow:hidden}\u003c/style>\u003c/head>\n\u003cbody>\n    \u003cdiv>                        \u003cscript type=\"text/javascript\">window.PlotlyConfig = {MathJaxConfig: 'local'};\u003c/script>\n        \u003cscript charset=\"utf-8\" src=\"recursos-variables-fmi/plotly.min.js\">\u003c/script>                \u003cdiv id=\"9752de8a-7a7f-4e8a-bc43-2ea9c0d778b6\" class=\"plotly-graph-div\" style=\"height:520px; width:100%;\">\u003c/div>            \u003cscript type=\"text/javascript\">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById(\"9752de8a-7a7f-4e8a-bc43-2ea9c0d778b6\")) {                    Plotly.newPlot(                        \"9752de8a-7a7f-4e8a-bc43-2ea9c0d778b6\",                        [{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003eBase SPNF\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#8C6D3F\"},\"name\":\"Acumulado base SPNF\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"oFep\\u002fhcGqUDgJhHUEBurQEiRiSlAfKFADCT2QjTuoUAA\\u002fLYXzZmKQLABwi94JqfAeDSNnNvxm8DEjCUPjmSrwMhQHKCoVbnARii5lo4zwMAAAAAAAAD4fwAAAAAAAPh\\u002f\"},\"type\":\"bar\"},{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003ePiso FMI\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#C7342E\",\"size\":11,\"symbol\":\"diamond\"},\"mode\":\"markers+text\",\"name\":\"Piso FMI (trimestral)\",\"text\":[\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"-21.200\",\"\",\"\",\"-46.800\"],\"textfont\":{\"color\":\"#C7342E\",\"size\":15},\"textposition\":\"bottom center\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAtNTAAAAAAAAA+H8AAAAAAAD4fwAAAAAA2ubA\"},\"type\":\"scatter\"},{\"hovertemplate\":\"%{y:,.0f}\\u003cextra\\u003eEvaluaci\\u00f3n FMI\\u003c\\u002fextra\\u003e\",\"marker\":{\"color\":\"#3B1E6E\",\"size\":11,\"symbol\":\"circle\"},\"mode\":\"markers\",\"name\":\"Efectivo tabla FMI\",\"x\":[1,2,3,4,5,6,7,8,9,10,11,12],\"y\":{\"dtype\":\"f8\",\"bdata\":\"AAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002fAAAAAAAA+H8AAAAAAAD4fwAAAAAAgKfAAAAAAAAA+H8AAAAAAAD4fwAAAAAASMjAAAAAAAAA+H8AAAAAAAD4fwAAAAAAAPh\\u002f\"},\"type\":\"scatter\"}],                        {\"template\":{\"data\":{\"histogram2dcontour\":[{\"type\":\"histogram2dcontour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"choropleth\":[{\"type\":\"choropleth\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"histogram2d\":[{\"type\":\"histogram2d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"heatmap\":[{\"type\":\"heatmap\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"contourcarpet\":[{\"type\":\"contourcarpet\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"contour\":[{\"type\":\"contour\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"surface\":[{\"type\":\"surface\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"},\"colorscale\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]]}],\"mesh3d\":[{\"type\":\"mesh3d\",\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}],\"scatter\":[{\"fillpattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2},\"type\":\"scatter\"}],\"parcoords\":[{\"type\":\"parcoords\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolargl\":[{\"type\":\"scatterpolargl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"bar\":[{\"error_x\":{\"color\":\"#2a3f5f\"},\"error_y\":{\"color\":\"#2a3f5f\"},\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"bar\"}],\"scattergeo\":[{\"type\":\"scattergeo\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterpolar\":[{\"type\":\"scatterpolar\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"histogram\":[{\"marker\":{\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"histogram\"}],\"scattergl\":[{\"type\":\"scattergl\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatter3d\":[{\"type\":\"scatter3d\",\"line\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermap\":[{\"type\":\"scattermap\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattermapbox\":[{\"type\":\"scattermapbox\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scatterternary\":[{\"type\":\"scatterternary\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"scattercarpet\":[{\"type\":\"scattercarpet\",\"marker\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}}}],\"carpet\":[{\"aaxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"baxis\":{\"endlinecolor\":\"#2a3f5f\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"minorgridcolor\":\"white\",\"startlinecolor\":\"#2a3f5f\"},\"type\":\"carpet\"}],\"table\":[{\"cells\":{\"fill\":{\"color\":\"#EBF0F8\"},\"line\":{\"color\":\"white\"}},\"header\":{\"fill\":{\"color\":\"#C8D4E3\"},\"line\":{\"color\":\"white\"}},\"type\":\"table\"}],\"barpolar\":[{\"marker\":{\"line\":{\"color\":\"#E5ECF6\",\"width\":0.5},\"pattern\":{\"fillmode\":\"overlay\",\"size\":10,\"solidity\":0.2}},\"type\":\"barpolar\"}],\"pie\":[{\"automargin\":true,\"type\":\"pie\"}]},\"layout\":{\"autotypenumbers\":\"strict\",\"colorway\":[\"#636efa\",\"#EF553B\",\"#00cc96\",\"#ab63fa\",\"#FFA15A\",\"#19d3f3\",\"#FF6692\",\"#B6E880\",\"#FF97FF\",\"#FECB52\"],\"font\":{\"color\":\"#2a3f5f\"},\"hovermode\":\"closest\",\"hoverlabel\":{\"align\":\"left\"},\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"#E5ECF6\",\"polar\":{\"bgcolor\":\"#E5ECF6\",\"angularaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"radialaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"ternary\":{\"bgcolor\":\"#E5ECF6\",\"aaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"baxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"},\"caxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\"}},\"coloraxis\":{\"colorbar\":{\"outlinewidth\":0,\"ticks\":\"\"}},\"colorscale\":{\"sequential\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"sequentialminus\":[[0.0,\"#0d0887\"],[0.1111111111111111,\"#46039f\"],[0.2222222222222222,\"#7201a8\"],[0.3333333333333333,\"#9c179e\"],[0.4444444444444444,\"#bd3786\"],[0.5555555555555556,\"#d8576b\"],[0.6666666666666666,\"#ed7953\"],[0.7777777777777778,\"#fb9f3a\"],[0.8888888888888888,\"#fdca26\"],[1.0,\"#f0f921\"]],\"diverging\":[[0,\"#8e0152\"],[0.1,\"#c51b7d\"],[0.2,\"#de77ae\"],[0.3,\"#f1b6da\"],[0.4,\"#fde0ef\"],[0.5,\"#f7f7f7\"],[0.6,\"#e6f5d0\"],[0.7,\"#b8e186\"],[0.8,\"#7fbc41\"],[0.9,\"#4d9221\"],[1,\"#276419\"]]},\"xaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"yaxis\":{\"gridcolor\":\"white\",\"linecolor\":\"white\",\"ticks\":\"\",\"title\":{\"standoff\":15},\"zerolinecolor\":\"white\",\"automargin\":true,\"zerolinewidth\":2},\"scene\":{\"xaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"yaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2},\"zaxis\":{\"backgroundcolor\":\"#E5ECF6\",\"gridcolor\":\"white\",\"linecolor\":\"white\",\"showbackground\":true,\"ticks\":\"\",\"zerolinecolor\":\"white\",\"gridwidth\":2}},\"shapedefaults\":{\"line\":{\"color\":\"#2a3f5f\"}},\"annotationdefaults\":{\"arrowcolor\":\"#2a3f5f\",\"arrowhead\":0,\"arrowwidth\":1},\"geo\":{\"bgcolor\":\"white\",\"landcolor\":\"#E5ECF6\",\"subunitcolor\":\"white\",\"showland\":true,\"showlakes\":true,\"lakecolor\":\"white\"},\"title\":{\"x\":0.05},\"mapbox\":{\"style\":\"light\"},\"margin\":{\"b\":0,\"l\":0,\"r\":0,\"t\":30}}},\"font\":{\"family\":\"Arial\",\"size\":16,\"color\":\"#3E2C1E\"},\"margin\":{\"l\":85,\"r\":35,\"t\":30,\"b\":100},\"legend\":{\"font\":{\"size\":15},\"orientation\":\"h\",\"x\":0,\"y\":-0.2},\"height\":520,\"autosize\":true,\"paper_bgcolor\":\"white\",\"plot_bgcolor\":\"white\",\"separators\":\",.\",\"hovermode\":\"x unified\",\"xaxis\":{\"tickvals\":[1,2,3,4,5,6,7,8,9,10,11,12],\"ticktext\":[\"Ene\",\"Feb\",\"Mar\",\"Abr\",\"May\",\"Jun\",\"Jul\",\"Ago\",\"Sep\",\"Oct\",\"Nov\",\"Dic\"],\"range\":[0.4,12.6],\"showgrid\":false,\"showline\":true,\"linecolor\":\"#3E2C1E\"},\"yaxis\":{\"tickformat\":\",.0f\",\"gridcolor\":\"#E5E0D8\",\"zeroline\":true,\"zerolinecolor\":\"#A6A296\",\"automargin\":true}},                        {\"responsive\": true, \"displaylogo\": false, \"displayModeBar\": \"hover\"}                    )                };            \u003c/script>        \u003c/div>\n\u003c/body>\n\u003c/html>"}</script>
+<script>const vfmiData=JSON.parse(document.getElementById("vfmi-data").textContent);for(const [k,v] of Object.entries(vfmiData)){document.getElementById("vfmi-"+k).srcdoc=v;}</script>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

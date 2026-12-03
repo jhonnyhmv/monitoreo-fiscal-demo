@@ -1,885 +1,915 @@
-﻿fecha,anio,mes,entidad,proyecto,desembolso,amortizacion,intereses
-2010-10-07,2010,10,YPFB,Crédito Extraordinario,34.9258,0.0,0.0
-2010-12-30,2010,12,YPFB,Crédito Extraordinario,224.993,0.0,0.0
-2011-03-21,2011,3,YPFB,Crédito Extraordinario,84.0,0.0,0.0
-2011-04-05,2011,4,YPFB,Crédito Extraordinario,0.0,0.0,0.80961033
-2011-04-21,2011,4,YPFB,Crédito Extraordinario,26.985594,0.0,0.0
-2011-05-06,2011,5,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,64.570189,0.0,0.0
-2011-05-12,2011,5,YPFB,Crédito Extraordinario,68.32026,0.0,0.0
-2011-06-10,2011,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,40.023103,0.0,0.0
-2011-06-10,2011,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),3.612429,0.0,0.0
-2011-06-15,2011,6,YPFB,Crédito Extraordinario,132.96826012,0.0,0.0
-2011-06-24,2011,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,7.35943,0.0,0.0
-2011-07-19,2011,7,YPFB,Crédito Extraordinario,7.378558,0.0,0.0
-2011-08-05,2011,8,YPFB,Crédito Extraordinario,49.14628317,0.0,0.0
-2011-08-31,2011,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,375.50016,0.0,0.0
-2011-09-08,2011,9,YPFB,Crédito Extraordinario,34.6603003,0.0,0.0
-2011-10-06,2011,10,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,348.089462,0.0,0.0
-2011-10-06,2011,10,ENDE,Proyecto Planta Termoeléctrica del Sur,108.564997,0.0,0.0
-2011-10-07,2011,10,YPFB,Crédito Extraordinario,0.0,0.0,2.72630482
-2011-10-18,2011,10,YPFB,Crédito Extraordinario,46.16248795,0.0,0.0
-2011-11-09,2011,11,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,32.423104,0.0,0.0
-2011-11-11,2011,11,YPFB,Crédito Extraordinario,42.86344333,0.0,0.0
-2011-11-17,2011,11,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,304.893085,0.0,0.0
-2011-11-30,2011,11,YPFB,Crédito Extraordinario,791.6826,0.0,0.0
-2011-12-09,2011,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,0.16187122
-2011-12-09,2011,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.01461027
-2011-12-16,2011,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,97.4088249,0.0,0.0
-2011-12-16,2011,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),21.0,0.0,0.0
-2011-12-19,2011,12,YPFB,Crédito Extraordinario,54.02418005,0.0,0.0
-2011-12-19,2011,12,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,50.723,0.0,0.0
-2011-12-29,2011,12,YPFB,Crédito Extraordinario,183.26643378,0.0,0.0
-2012-02-24,2012,2,YPFB,Crédito Extraordinario,22.02478634,0.0,0.0
-2012-03-02,2012,3,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,35.0,0.0,0.0
-2012-03-28,2012,3,YPFB,Crédito Extraordinario,413.96,0.0,0.0
-2012-03-30,2012,3,YPFB,Crédito Extraordinario,14.92226854,0.0,0.0
-2012-04-04,2012,4,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,336.98206,0.0,0.0
-2012-04-09,2012,4,YPFB,Crédito Extraordinario,0.0,0.0,7.4865724500000015
-2012-04-27,2012,4,YPFB,Crédito Extraordinario,18.55852869,0.0,0.0
-2012-05-18,2012,5,YPFB,Crédito Extraordinario,37.41579281,0.0,0.0
-2012-06-01,2012,6,YPFB,Crédito Extraordinario,191.57234926,0.0,0.0
-2012-06-12,2012,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,0.5467914
-2012-06-12,2012,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.09737082
-2012-06-25,2012,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.06584237
-2012-07-02,2012,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,0.88446965
-2012-07-17,2012,7,YPFB,Crédito Extraordinario,61.73078557,0.0,0.0
-2012-08-03,2012,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,112.124761,0.0,0.0
-2012-08-22,2012,8,YPFB,Crédito Extraordinario,44.3191161,0.0,0.0
-2012-08-22,2012,8,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,18.398576,0.0,0.0
-2012-08-31,2012,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,10.47720687
-2012-09-03,2012,9,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,714.71861933,0.0,0.0
-2012-09-25,2012,9,YPFB,Crédito Extraordinario,53.5394328,0.0,0.0
-2012-09-28,2012,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,39.721052,0.0,0.0
-2012-10-05,2012,10,YPFB,Crédito Extraordinario,48.41391513,0.0,0.0
-2012-10-05,2012,10,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,109.393881,0.0,0.0
-2012-10-08,2012,10,YPFB,Crédito Extraordinario,0.0,0.0,12.41597174
-2012-10-08,2012,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,1.15893134
-2012-10-11,2012,10,ENDE,Proyecto Planta Termoeléctrica del Sur,271.412491,0.0,0.0
-2012-10-22,2012,10,YPFB,Crédito Extraordinario,99.00882071,0.0,0.0
-2012-10-22,2012,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,1121.15757119,0.0,0.0
-2012-11-05,2012,11,YPFB,Crédito Extraordinario,22.576336379999997,0.0,0.0
-2012-12-03,2012,12,YPFB,Crédito Extraordinario,39.836648909999994,0.0,0.0
-2012-12-05,2012,12,YPFB,Crédito Extraordinario,165.70698486,0.0,0.0
-2012-12-06,2012,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),10.737571,0.0,0.0
-2012-12-10,2012,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,0.7193342
-2012-12-10,2012,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.10104499
-2012-12-11,2012,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,318.7103996,0.0,0.0
-2012-12-14,2012,12,YPFB,Crédito Extraordinario,32.85239045,0.0,0.0
-2012-12-14,2012,12,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,25.392283,0.0,0.0
-2012-12-21,2012,12,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,11.039146,0.0,0.0
-2012-12-27,2012,12,YPFB,Crédito Extraordinario,303.53926855,0.0,0.0
-2012-12-28,2012,12,ENDE,Proyecto Planta Termoeléctrica del Sur,48.54864462,0.0,0.0
-2012-12-28,2012,12,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,6.55557,0.0,0.0
-2013-01-11,2013,1,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,1.27304867,0.0,0.0
-2013-02-21,2013,2,ENDE,Proyecto Planta Termoeléctrica del Sur,114.29885138,0.0,0.0
-2013-02-28,2013,2,YPFB,Crédito Extraordinario,26.58398736,0.0,0.0
-2013-03-04,2013,3,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,28.19512885,0.0,0.0
-2013-03-12,2013,3,YPFB,Crédito Extraordinario,52.73927594,0.0,0.0
-2013-04-05,2013,4,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,87.670128,0.0,0.0
-2013-04-08,2013,4,YPFB,Crédito Extraordinario,0.0,0.0,15.965298409999999
-2013-04-16,2013,4,YPFB,Crédito Extraordinario,26.87158557,0.0,0.0
-2013-04-22,2013,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,5.47819305
-2013-04-24,2013,4,YPFB,Crédito Extraordinario,6.25563028,0.0,0.0
-2013-04-30,2013,4,YPFB,Crédito Extraordinario,234.0145205,0.0,0.0
-2013-05-15,2013,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,28.0414096,0.0,0.0
-2013-05-21,2013,5,YPFB,Crédito Extraordinario,112.75917915,0.0,0.0
-2013-05-28,2013,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,27.71967292,0.0,0.0
-2013-05-28,2013,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,19.47385,0.0,0.0
-2013-05-28,2013,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,23.590454,0.0,0.0
-2013-05-31,2013,5,YPFB,Crédito Extraordinario,50.97107171,0.0,0.0
-2013-06-07,2013,6,YPFB,Crédito Extraordinario,175.08984447,0.0,0.0
-2013-06-07,2013,6,ENDE,Proyecto Planta Termoeléctrica del Sur,48.977983,0.0,0.0
-2013-06-10,2013,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,2.28019732
-2013-06-10,2013,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.14297111
-2013-06-14,2013,6,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,38.147185,0.0,0.0
-2013-06-17,2013,6,YPFB,Crédito Extraordinario,199.0841341,0.0,0.0
-2013-06-24,2013,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.25320529
-2013-07-01,2013,7,YPFB,Crédito Extraordinario,2.08346407,0.0,0.0
-2013-07-01,2013,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,1.00529256
-2013-07-10,2013,7,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,71.51940152,0.0,0.0
-2013-07-17,2013,7,YPFB,Crédito Extraordinario,155.79856843,0.0,0.0
-2013-07-31,2013,7,ENDE,Proyecto de Generación Termoeléctrica Warnes,312.359002,0.0,0.0
-2013-08-14,2013,8,YPFB,Crédito Extraordinario,15.09223519,0.0,0.0
-2013-08-19,2013,8,YPFB,Crédito Extraordinario,109.21338253,0.0,0.0
-2013-08-21,2013,8,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.41204127,0.0,0.0
-2013-08-27,2013,8,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,41.054888,0.0,0.0
-2013-09-02,2013,9,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,13.05305029
-2013-09-06,2013,9,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.26721439,0.0,0.0
-2013-09-19,2013,9,YPFB,Crédito Extraordinario,1.6449741,0.0,0.0
-2013-09-24,2013,9,YPFB,Crédito Extraordinario,135.1877024,0.0,0.0
-2013-09-30,2013,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,1.28481536
-2013-10-07,2013,10,YPFB,Crédito Extraordinario,0.0,0.0,20.95500323
-2013-10-07,2013,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,5.33451374
-2013-10-15,2013,10,YPFB,Crédito Extraordinario,14.25040615,0.0,0.0
-2013-10-22,2013,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,6.249621820000001
-2013-10-24,2013,10,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,235.5137915,0.0,0.0
-2013-10-28,2013,10,YPFB,Crédito Extraordinario,59.94116632,0.0,0.0
-2013-10-28,2013,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,25.881077,0.0,0.0
-2013-10-28,2013,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,71.10410479,0.0,0.0
-2013-10-28,2013,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.54730476,0.0,0.0
-2013-11-07,2013,11,ENDE,Proyecto Planta Termoeléctrica del Sur,172.135033,0.0,0.0
-2013-11-07,2013,11,ENDE,Proyecto de Generación Termoeléctrica Warnes,37.676785,0.0,0.0
-2013-11-07,2013,11,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,47.180908,0.0,0.0
-2013-11-11,2013,11,YPFB,Crédito Extraordinario,2.42656943,0.0,0.0
-2013-11-11,2013,11,YPFB,Crédito Extraordinario,1.411612,0.0,0.0
-2013-11-20,2013,11,YPFB,Crédito Extraordinario,74.33009249,0.0,0.0
-2013-11-20,2013,11,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,38.250226,0.0,0.0
-2013-12-05,2013,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,2.21590956,0.0,0.0
-2013-12-05,2013,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,213.37289588,0.0,0.0
-2013-12-10,2013,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,2.54582832
-2013-12-10,2013,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.14375666
-2013-12-11,2013,12,YPFB,Crédito Extraordinario,1.53100886,0.0,0.0
-2013-12-19,2013,12,YPFB,Proyectos de Refinación,756.091,0.0,0.0
-2013-12-20,2013,12,YPFB,Crédito Extraordinario,39.68473833,0.0,0.0
-2013-12-24,2013,12,YPFB,Crédito Extraordinario,1.70624733,0.0,0.0
-2013-12-26,2013,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,38.37908555,0.0,0.0
-2013-12-26,2013,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.48984965,0.0,0.0
-2013-12-26,2013,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,125.89646842,0.0,0.0
-2013-12-26,2013,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,69.36013755,0.0,0.0
-2013-12-26,2013,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,47.77621293,0.0,0.0
-2013-12-26,2013,12,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,23.590453,0.0,0.0
-2014-02-04,2014,2,ENDE,Proyecto de Generación Termoeléctrica Warnes,195.174014,0.0,0.0
-2014-02-04,2014,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",106.907061,0.0,0.0
-2014-02-10,2014,2,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,5.795753,0.0,0.0
-2014-02-14,2014,2,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,39.58192099,0.0,0.0
-2014-02-28,2014,2,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,16.76577,0.0,0.0
-2014-03-18,2014,3,YPFB,Proyectos de Refinación,293.909,0.0,0.0
-2014-04-01,2014,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,162.44084362,0.0,0.0
-2014-04-07,2014,4,YPFB,Crédito Extraordinario,0.0,0.0,24.298828719999992
-2014-04-10,2014,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,60.68353759,0.0,0.0
-2014-04-10,2014,4,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,83.84692193,0.0,0.0
-2014-04-22,2014,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,9.15287599
-2014-04-28,2014,4,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,47.80536169,0.0,0.0
-2014-04-28,2014,4,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,53.57735999,0.0,0.0
-2014-05-02,2014,5,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.364661,0.0,0.0
-2014-05-06,2014,5,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.28637077,0.0,0.0
-2014-05-06,2014,5,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,67.14333262,0.0,0.0
-2014-05-07,2014,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,185.30577137,0.0,0.0
-2014-05-21,2014,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,49.597005,0.0,0.0
-2014-05-28,2014,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,3.08817723
-2014-05-28,2014,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.51355107
-2014-06-02,2014,6,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.60094018,0.0,0.0
-2014-06-09,2014,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.29715964,0.0,0.0
-2014-06-09,2014,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,76.49081871,0.0,0.0
-2014-06-09,2014,6,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,7.9832,0.0,0.0
-2014-06-10,2014,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,3.2398022300000004
-2014-06-10,2014,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.14297111
-2014-06-20,2014,6,YPFB,Proyectos de Refinación,0.0,0.0,3.8486489800000006
-2014-06-23,2014,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,100.91236216,0.0,0.0
-2014-06-23,2014,6,ENDE,Proyecto de Generación Termoeléctrica Warnes,182.94009,0.0,0.0
-2014-06-24,2014,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.32831235999999997
-2014-06-24,2014,6,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,49.064086,0.0,0.0
-2014-06-24,2014,6,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,57.825452,0.0,0.0
-2014-06-26,2014,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,1.03857903
-2014-06-30,2014,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,1.00529256
-2014-07-02,2014,7,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,44.87032935,0.0,0.0
-2014-07-10,2014,7,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.26119673,0.0,0.0
-2014-07-10,2014,7,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,69.40292725,0.0,0.0
-2014-07-25,2014,7,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.60489685,0.0,0.0
-2014-07-28,2014,7,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.30075593,0.0,0.0
-2014-07-30,2014,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,8.405459,0.0,0.0
-2014-08-05,2014,8,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,179.35615027,0.0,0.0
-2014-08-12,2014,8,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,84.71603508,0.0,0.0
-2014-08-12,2014,8,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,4.98808389,0.0,0.0
-2014-08-12,2014,8,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",115.0,0.0,0.0
-2014-08-25,2014,8,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.46834308,0.0,0.0
-2014-09-01,2014,9,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,167.06236269,0.0,0.0
-2014-09-01,2014,9,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,13.130814149999999
-2014-09-04,2014,9,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,62.07893421,0.0,0.0
-2014-09-10,2014,9,YPFB,Crédito Extraordinario,12.35371471,0.0,0.0
-2014-09-29,2014,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,3.0863782300000007
-2014-10-06,2014,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,7.97209725
-2014-10-07,2014,10,YPFB,Crédito Extraordinario,0.0,0.0,24.66356423999999
-2014-10-13,2014,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,57.61831344,0.0,0.0
-2014-10-13,2014,10,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.11729916,0.0,0.0
-2014-10-13,2014,10,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,44.92674147,0.0,0.0
-2014-10-22,2014,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,12.742824250000002
-2014-10-29,2014,10,YPFB,Crédito Extraordinario,1.62967409,0.0,0.0
-2014-11-04,2014,11,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,10.0,0.0,0.0
-2014-11-06,2014,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,200.3572464,0.0,0.0
-2014-11-19,2014,11,ENDE,Proyecto Hidroeléctrico Miguillas,64.075135,0.0,0.0
-2014-11-21,2014,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.72029471,0.0,0.0
-2014-11-27,2014,11,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,2.12182428,0.0,0.0
-2014-11-27,2014,11,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,34.32247795,0.0,0.0
-2014-11-27,2014,11,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,12.1759845,0.0,0.0
-2014-12-02,2014,12,YPFB,Crédito Extraordinario,7.71206843,0.0,0.0
-2014-12-10,2014,12,ENDE,Proyecto de Generación Termoeléctrica Warnes,65.691674,0.0,0.0
-2014-12-10,2014,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,3.2576033399999997
-2014-12-10,2014,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.14375666
-2014-12-11,2014,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,208.63211951,0.0,0.0
-2014-12-15,2014,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,71.67082961,0.0,0.0
-2014-12-15,2014,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.73948324,0.0,0.0
-2014-12-19,2014,12,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2014-12-23,2014,12,YPFB,Crédito Extraordinario,4.58402067,0.0,0.0
-2014-12-23,2014,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,67.97125114,0.0,0.0
-2014-12-23,2014,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,134.70589591,0.0,0.0
-2014-12-23,2014,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,56.64538902,0.0,0.0
-2014-12-23,2014,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,49.648127,0.0,0.0
-2014-12-26,2014,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,3.7069397699999995
-2014-12-29,2014,12,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,4.78536139,0.0,0.0
-2014-12-29,2014,12,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,50.0,0.0,0.0
-2015-02-04,2015,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,0.0,2.04121489
-2015-03-06,2015,3,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,133.36136374,0.0,0.0
-2015-03-19,2015,3,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,2.26406378,0.0,0.0
-2015-03-19,2015,3,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,45.16874351,0.0,0.0
-2015-03-30,2015,3,ENDE,Proyecto Hidroeléctrico Miguillas,370.189495,0.0,0.0
-2015-04-07,2015,4,YPFB,Crédito Extraordinario,0.0,0.0,24.629636169999994
-2015-04-09,2015,4,ENDE,Proyecto de Generación Termoeléctrica Warnes,64.517578,0.0,0.0
-2015-04-14,2015,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,160.89031223,0.0,0.0
-2015-04-14,2015,4,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,40.05502746,0.0,0.0
-2015-04-22,2015,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,16.77526581
-2015-04-24,2015,4,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,35.0,0.0,0.0
-2015-05-13,2015,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,139.41248358,0.0,0.0
-2015-05-13,2015,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,139.32339106,0.0,0.0
-2015-05-20,2015,5,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.54341669,0.0,0.0
-2015-05-20,2015,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,28.83428054,0.0,0.0
-2015-05-21,2015,5,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,8.35199687,0.0,0.0
-2015-05-28,2015,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,33.876235109999996,0.0,0.0
-2015-05-28,2015,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,6.66752933
-2015-05-28,2015,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.81321536
-2015-05-29,2015,5,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,19.1905761,0.0,0.0
-2015-06-03,2015,6,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,66.696,0.0,0.0
-2015-06-09,2015,6,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,105.74825946,0.0,0.0
-2015-06-11,2015,6,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,19.89491786,0.0,0.0
-2015-06-19,2015,6,YPFB,Proyectos de Refinación,0.0,0.0,4.459
-2015-06-23,2015,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),1262.557138,0.0,0.0
-2015-06-24,2015,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.32831235999999997
-2015-06-24,2015,6,ENDE,Proyecto de Generación Termoeléctrica Warnes,166.167007,0.0,0.0
-2015-06-26,2015,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.34681997
-2015-06-30,2015,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,1.10814971
-2015-07-15,2015,7,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.06755088,0.0,0.0
-2015-07-15,2015,7,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,56.21205964,0.0,0.0
-2015-07-20,2015,7,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,111.57118436,0.0,0.0
-2015-07-23,2015,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,4.279,0.0,0.0
-2015-07-23,2015,7,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",158.571858,0.0,0.0
-2015-08-11,2015,8,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,38.26433464,0.0,0.0
-2015-08-19,2015,8,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,110.48148145,0.0,0.0
-2015-08-20,2015,8,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,49.441,0.0,0.0
-2015-08-31,2015,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,13.13081415
-2015-09-10,2015,9,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.95690884,0.0,0.0
-2015-09-25,2015,9,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,5.9878714,0.0,0.0
-2015-09-28,2015,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,3.26497253
-2015-09-28,2015,9,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,40.0,0.0,0.0
-2015-10-06,2015,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,85.22258916,0.0,0.0
-2015-10-06,2015,10,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,24.28763889,0.0,0.0
-2015-10-06,2015,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,8.13275661
-2015-10-07,2015,10,YPFB,Crédito Extraordinario,0.0,0.0,24.7878863
-2015-10-20,2015,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,86.27230945,0.0,20.41529448
-2015-10-20,2015,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,78.86646521,0.0,0.0
-2015-10-20,2015,10,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,14.21409932,0.0,0.0
-2015-10-20,2015,10,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,5.19573194,0.0,0.0
-2015-10-30,2015,10,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.06755088,0.0,0.0
-2015-11-09,2015,11,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,57.16393548,0.0,0.0
-2015-11-13,2015,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,104.00474877,0.0,0.0
-2015-11-13,2015,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.28674601
-2015-11-16,2015,11,ENDE,Proyecto Hidroeléctrico Miguillas,167.671792,0.0,0.0
-2015-11-19,2015,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,4.0215101
-2015-11-30,2015,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,93.00760529,0.0,0.0
-2015-12-16,2015,12,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.00332581,0.0,0.0
-2015-12-18,2015,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,124.97597216,0.0,0.0
-2015-12-21,2015,12,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2015-12-22,2015,12,ENDE,Línea de transmisión San José - Santibáñez,70.098428,0.0,0.0
-2015-12-23,2015,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,76.45897017,0.0,0.0
-2015-12-28,2015,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.64832463
-2016-02-04,2016,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,0.0,3.86040112
-2016-03-14,2016,3,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,57.727466,0.0,0.0
-2016-03-16,2016,3,ENDE,Línea de transmisión Warnes - Las Brechas,93.96696,0.0,0.0
-2016-03-16,2016,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,54.2604,0.0,0.0
-2016-03-22,2016,3,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,75.26382271,0.0,0.0
-2016-03-31,2016,3,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,3.73720228,0.0,0.0
-2016-03-31,2016,3,YPFB,Planta de propileno y polipropileno - Tarija,0.0,0.0,0.0
-2016-04-07,2016,4,YPFB,Crédito Extraordinario,0.0,174.15376787,24.787886259999986
-2016-04-07,2016,4,ENDE,Línea de transmisión Anillo energético del Sur,140.03182542,0.0,0.0
-2016-04-07,2016,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,22.05709869,0.0,0.0
-2016-04-07,2016,4,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.0
-2016-04-21,2016,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,77.38536837000001,0.0,0.0
-2016-04-22,2016,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,24.36121063
-2016-04-27,2016,4,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",120.0,0.0,0.0
-2016-05-05,2016,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,1503.303268,0.0,0.0
-2016-05-06,2016,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,426.517677,0.0,0.0
-2016-05-09,2016,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,1426.184639,0.0,0.0
-2016-05-13,2016,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,63.63003633,0.0,0.0
-2016-05-13,2016,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.75145138
-2016-05-30,2016,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,8.91596854
-2016-05-30,2016,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.81544335
-2016-06-07,2016,6,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,3.02424451,0.0,0.0
-2016-06-20,2016,6,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2016-06-24,2016,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.32921186
-2016-06-27,2016,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.6628552
-2016-06-30,2016,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,1.35775633
-2016-07-05,2016,7,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,44.9228856,0.0,0.0
-2016-07-06,2016,7,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.05699901,0.0,0.0
-2016-07-27,2016,7,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,73.84972742,0.0,0.0
-2016-07-27,2016,7,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,5.02251195,0.0,0.0
-2016-08-02,2016,8,ENDE,Proyecto Hidroeléctrico Miguillas,188.252602,0.0,0.0
-2016-08-10,2016,8,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",136.35,0.0,0.0
-2016-08-29,2016,8,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.7619464,0.0,0.0
-2016-08-31,2016,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,13.16678898
-2016-09-22,2016,9,ENDE,Línea de transmisión Warnes - Las Brechas,169.771101,0.0,0.0
-2016-09-22,2016,9,ENDE,Línea de transmisión La Bélgica - Los Troncos,114.56717329,0.0,0.0
-2016-09-28,2016,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,3.27391766
-2016-09-30,2016,9,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,30.0,0.0,0.0
-2016-10-04,2016,10,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),361.452357,0.0,0.0
-2016-10-06,2016,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,8.15503814
-2016-10-07,2016,10,YPFB,Crédito Extraordinario,0.0,174.15376787,23.9026046
-2016-10-24,2016,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,26.36953116
-2016-10-28,2016,10,ENDE,Ciclos combinados planta termoeléctrica Warnes,987.12337,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.99377168,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,12.08144758,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.12387893,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.52071913,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,5.06688,0.0,0.0
-2016-11-10,2016,11,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,59.69865598,0.0,0.0
-2016-11-10,2016,11,ENDE,Línea de transmisión San José - Santibáñez,67.707157,0.0,0.0
-2016-11-14,2016,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.82033736
-2016-11-21,2016,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,8.76347294
-2016-12-05,2016,12,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.0
-2016-12-07,2016,12,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,10.0,0.0,0.0
-2016-12-19,2016,12,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2016-12-20,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,49.89887315,0.0,0.0
-2016-12-20,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.96906082,0.0,0.0
-2016-12-21,2016,12,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,20.0,0.0,0.0
-2016-12-22,2016,12,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.0
-2016-12-23,2016,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,0.0,1.03953712
-2016-12-27,2016,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.6628552
-2016-12-29,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,1.85929347,0.0,0.0
-2016-12-29,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,37.49193083,0.0,0.0
-2016-12-30,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.37220688,0.0,0.0
-2016-12-30,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,39.33792459,0.0,0.0
-2016-12-30,2016,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,40.84489245,0.0,0.0
-2017-01-09,2017,1,ENDE,Línea de transmisión Anillo energético del Sur,56.14010744,0.0,0.0
-2017-01-11,2017,1,ENDE,Planta solar Yunchará - Tarija,17.4,0.0,0.0
-2017-01-13,2017,1,ENDE,Planta Solar Uyuni - Potosí,156.6,0.0,0.0
-2017-01-16,2017,1,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),582.640871,0.0,0.0
-2017-02-06,2017,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,0.0,6.80228124
-2017-02-10,2017,2,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,20.0,0.0,0.0
-2017-02-10,2017,2,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,20.0,0.0,0.0
-2017-03-03,2017,3,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,46.77870145,0.0,0.0
-2017-03-16,2017,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,0.0,2.32917574
-2017-03-16,2017,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,0.0,1.45025374
-2017-04-07,2017,4,YPFB,Crédito Extraordinario,0.0,174.15376787,0.0
-2017-04-07,2017,4,YPFB,Crédito Extraordinario,0.0,0.0,22.89154527
-2017-04-07,2017,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,28.38910487
-2017-04-07,2017,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,0.0,2.03966803
-2017-04-07,2017,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,0.0,0.29296116
-2017-05-05,2017,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,0.0,19.96679049
-2017-05-08,2017,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,12.48984539
-2017-05-09,2017,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,18.94250514
-2017-05-15,2017,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.80141018
-2017-05-15,2017,5,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,0.0
-2017-05-29,2017,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,8.99725001
-2017-05-29,2017,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.81321536
-2017-05-29,2017,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,0.0
-2017-06-07,2017,6,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,2.3654882,0.0,0.0
-2017-06-14,2017,6,ENDE,Ciclos combinados planta termoeléctrica del Sur,994.098721,0.0,0.0
-2017-06-14,2017,6,ENDE,Planta Solar Uyuni - Potosí,72.384001,0.0,0.0
-2017-06-19,2017,6,YPFB,Proyectos de Refinación,0.0,0.0,4.459
-2017-06-20,2017,6,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",111.17,0.0,0.0
-2017-06-20,2017,6,ENDE,Planta solar Yunchará - Tarija,38.306202,0.0,0.0
-2017-06-26,2017,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.32831236
-2017-06-26,2017,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.63191066
-2017-06-30,2017,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.47662116,1.48237789
-2017-07-11,2017,7,ENDE,Ciclos combinados planta termoeléctrica Warnes,605.665056,0.0,0.0
-2017-07-11,2017,7,ENDE,Línea de transmisión Warnes - Las Brechas,34.24454252,0.0,0.0
-2017-07-26,2017,7,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,17.562186,0.0,0.0
-2017-08-01,2017,8,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.96162624,0.0
-2017-08-31,2017,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,13.13081415
-2017-09-07,2017,9,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",181.190964,0.0,0.0
-2017-09-13,2017,9,ENDE,Línea de transmisión Juana Azurduy de Padilla,69.58007097,0.0,0.0
-2017-09-13,2017,9,ENDE,Proyecto Hidroeléctrico Miguillas,459.906973,0.0,0.0
-2017-09-15,2017,9,ENDE,Línea de transmisión San José - Santibáñez,47.9307248,0.0,0.0
-2017-09-15,2017,9,ENDE,Línea de transmisión Anillo energético del Sur,68.40855877,0.0,0.0
-2017-09-20,2017,9,ENDE,Proyecto hidroeléctrico Ivirizu,657.373135,0.0,0.0
-2017-09-20,2017,9,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,20.00444201,0.0,0.0
-2017-09-27,2017,9,ENDE,Ciclos combinados planta termoeléctrica Warnes,321.451139,0.0,0.0
-2017-09-28,2017,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,3.26497253
-2017-10-06,2017,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,0.0
-2017-10-06,2017,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,8.13275661
-2017-10-09,2017,10,YPFB,Crédito Extraordinario,0.0,174.15376787,22.13204135
-2017-10-10,2017,10,ENDE,Planta solar Yunchará - Tarija,9.830506,0.0,0.0
-2017-10-23,2017,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,28.96398091
-2017-10-25,2017,10,ENDE,Planta Solar Uyuni - Potosí,261.696002,0.0,0.0
-2017-11-08,2017,11,ENDE,Línea de transmisión La Bélgica - Los Troncos,33.69066871,0.0,0.0
-2017-11-13,2017,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.83126782
-2017-11-20,2017,11,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,150.0,0.0,0.0
-2017-11-20,2017,11,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,79.38743492,0.0,0.0
-2017-11-20,2017,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,11.61652547
-2017-11-22,2017,11,ENDE,Ciclos combinados planta termoeléctrica del Sur,120.0,0.0,0.0
-2017-11-22,2017,11,ENDE,Ciclos combinados planta termoeléctrica Warnes,130.0,0.0,0.0
-2017-11-23,2017,11,ENDE,Línea de transmisión Anillo energético del Sur,154.16355299,0.0,0.0
-2017-12-04,2017,12,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,9.8141009,0.0,0.0
-2017-12-18,2017,12,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2017-12-22,2017,12,ENDE,Proyecto Hidroeléctrico Miguillas,103.28852,0.0,0.0
-2017-12-22,2017,12,ENDE,Línea de transmisión Warnes - Las Brechas,42.80456061,0.0,0.0
-2017-12-22,2017,12,ENDE,Línea de transmisión San José - Santibáñez,62.21734664,0.0,0.0
-2017-12-22,2017,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,0.0,2.00125242
-2017-12-26,2017,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.6628552
-2017-12-28,2017,12,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,129.949545,0.0,0.0
-2018-01-11,2018,1,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.53752919
-2018-01-15,2018,1,ENDE,Planta Solar Uyuni - Potosí,0.0,0.0,3.40281497
-2018-01-25,2018,1,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),127.130282,0.0,0.0
-2018-02-05,2018,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,0.0,9.81939227
-2018-02-14,2018,2,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,0.0,0.0,3.53450593
-2018-02-23,2018,2,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,400.0,0.0,0.0
-2018-03-16,2018,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,0.0,3.94283151
-2018-03-16,2018,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,0.0,2.3992821
-2018-03-19,2018,3,ENDE,Ciclos combinados planta termoeléctrica del Sur,280.0,0.0,0.0
-2018-03-21,2018,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,28.36731837,0.0,0.0
-2018-03-21,2018,3,ENDE,Ciclos combinados planta termoeléctrica Warnes,210.0,0.0,0.0
-2018-04-09,2018,4,YPFB,Crédito Extraordinario,0.0,174.15376787,21.13065714
-2018-04-09,2018,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,0.0,3.8706927
-2018-04-09,2018,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,0.0,0.8145410999999996
-2018-04-11,2018,4,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",40.0,0.0,0.0
-2018-04-20,2018,4,ENDE,Planta Solar Uyuni - Potosí,21.85828931,0.0,0.0
-2018-04-23,2018,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,28.80570779
-2018-05-03,2018,5,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,10.92556273,0.0,0.0
-2018-05-07,2018,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,29.08285644
-2018-05-07,2018,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,0.0,21.90631826
-2018-05-09,2018,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,32.09703313
-2018-05-14,2018,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.80141018
-2018-05-17,2018,5,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.24256673,0.0,0.0
-2018-05-28,2018,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.8132153599999999
-2018-05-28,2018,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,8.99725001
-2018-06-14,2018,6,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,0.0,0.0,7.07978165
-2018-06-19,2018,6,YPFB,Proyectos de Refinación,0.0,0.0,4.459
-2018-06-20,2018,6,ENDE,Proyecto Hidroeléctrico Miguillas,133.41765099,0.0,0.0
-2018-06-25,2018,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.31517988
-2018-06-26,2018,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.63191066
-2018-06-27,2018,6,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,350.0,0.0,0.0
-2018-06-27,2018,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,74.889834,0.0,0.0
-2018-07-02,2018,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,1.15913156
-2018-07-09,2018,7,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),692.720308,0.0,0.0
-2018-07-09,2018,7,ENDE,Ciclos combinados planta termoeléctrica del Sur,182.893521,0.0,0.0
-2018-07-25,2018,7,ENDE,Ciclos combinados planta termoeléctrica Warnes,145.841445,0.0,0.0
-2018-08-08,2018,8,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,6.9424495,0.0,0.0
-2018-08-16,2018,8,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",71.915195,0.0,0.0
-2018-08-22,2018,8,ENDE,Línea de transmisión La Bélgica - Los Troncos,28.34902078,0.0,0.0
-2018-08-22,2018,8,ENDE,Línea de transmisión Anillo energético del Sur,82.03857074,0.0,0.0
-2018-08-31,2018,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,12.25542653
-2018-09-19,2018,9,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,10.798041,0.0,0.0
-2018-09-20,2018,9,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,218.830849,0.0,0.0
-2018-09-20,2018,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,11.19725573
-2018-09-28,2018,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.20070536,3.26497253
-2018-10-05,2018,10,ENDE,Proyecto fotovoltaico Oruro,3.453648,0.0,0.0
-2018-10-08,2018,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,7.59057285
-2018-10-08,2018,10,YPFB,Crédito Extraordinario,0.0,174.15376787,20.36147798
-2018-10-22,2018,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,27.99851489
-2018-10-30,2018,10,ENDE,Línea de transmisión San José - Santibáñez,18.76414366,0.0,0.0
-2018-11-13,2018,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.83126782
-2018-11-19,2018,11,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,50.0,0.0,0.0
-2018-11-19,2018,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,18.58949352
-2018-12-10,2018,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,27.30779452
-2018-12-10,2018,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,1.20508148
-2018-12-19,2018,12,YPFB,Proyectos de Refinación,0.0,0.0,4.4835
-2018-12-24,2018,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,0.0,3.32949543
-2018-12-26,2018,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.6628552
-2018-12-27,2018,12,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",2.894922,0.0,0.0
-2019-01-11,2019,1,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.85052083
-2019-01-11,2019,1,ENDE,Planta piloto geotérmica Laguna Colorada,41.919335,0.0,0.0
-2019-01-11,2019,1,ENDE,Proyecto hidroeléctrico Ivirizu,238.332682,0.0,0.0
-2019-01-14,2019,1,ENDE,Planta Solar Uyuni - Potosí,0.0,0.0,6.73035143
-2019-01-15,2019,1,ENDE,Construcción parque eólico Warnes,45.57387,0.0,0.0
-2019-01-15,2019,1,ENDE,Construcción parque eólico El Dorado,90.692352,0.0,0.0
-2019-01-15,2019,1,ENDE,Construcción parque eólico San Julián,58.190181,0.0,0.0
-2019-01-18,2019,1,ENDE,Línea de transmisión Anillo energético del Sur,55.23679444,0.0,0.0
-2019-01-18,2019,1,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,13.67890667,0.0,0.0
-2019-02-04,2019,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,0.0,12.52388369
-2019-02-11,2019,2,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,0.0,20.79670312,2.11673563
-2019-02-14,2019,2,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,156.0,0.0,0.0
-2019-03-08,2019,3,ENDE,Línea de transmisión Warnes - Las Brechas,54.63212425,0.0,0.0
-2019-03-08,2019,3,ENDE,Línea de transmisión Juana Azurduy de Padilla,5.94657534,0.0,0.0
-2019-03-18,2019,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,0.0,4.5422202
-2019-03-18,2019,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,0.0,3.27395532
-2019-03-21,2019,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,30.13153256,0.0,0.0
-2019-04-07,2019,4,YPFB,Crédito Extraordinario,0.0,174.15376787,19.36976912
-2019-04-07,2019,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,0.0,6.40117227
-2019-04-07,2019,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,0.0,1.22361148
-2019-04-22,2019,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,26.88532734
-2019-04-22,2019,4,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,50.0,0.0,0.0
-2019-04-22,2019,4,ENDE,Ciclos combinados planta termoeléctrica del Sur,50.0,0.0,0.0
-2019-04-22,2019,4,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,150.0,0.0,0.0
-2019-05-06,2019,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,37.11816608
-2019-05-06,2019,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,0.0,33.57822187
-2019-05-09,2019,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,39.51298622
-2019-05-13,2019,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.8014102
-2019-05-14,2019,5,ENDE,Línea de transmisión San José - Santibáñez,12.8371349,0.0,0.0
-2019-05-28,2019,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.81321536
-2019-05-28,2019,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.60000001,8.99725001
-2019-06-10,2019,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,3.27095417
-2019-06-10,2019,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,0.14434583
-2019-06-14,2019,6,EASBA,Contrato de Crédito Extraordinario SANO 379/2012,0.0,0.0,2.16110417
-2019-06-19,2019,6,YPFB,Proyectos de Refinación,0.0,35.0,4.459
-2019-06-24,2019,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.30204738
-2019-06-25,2019,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),774.188317,0.0,0.0
-2019-06-26,2019,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.68070495,5.63191066
-2019-06-27,2019,6,ENDE,Proyecto hidroeléctrico Ivirizu,216.013362,0.0,0.0
-2019-06-27,2019,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,0.0,1.51504372
-2019-07-01,2019,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.407933569999999,1.17976819
-2019-07-08,2019,7,ENDE,Proyecto fotovoltaico Oruro,32.337182,0.0,0.0
-2019-08-13,2019,8,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,9.66021853,0.0,0.0
-2019-08-31,2019,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,11.38003892
-2019-09-20,2019,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,14.85690107
-2019-09-30,2019,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.20070536,3.13437363
-2019-09-30,2019,9,ENDE,Línea de transmisión La Bélgica - Los Troncos,19.57627507,0.0,0.0
-2019-10-03,2019,10,ENDE,Línea de transmisión Warnes - Las Brechas,32.85463416,0.0,0.0
-2019-10-03,2019,10,ENDE,Línea de transmisión Anillo energético del Sur,60.778382840000006,0.0,0.0
-2019-10-07,2019,10,ENDE,Proyecto fotovoltaico Oruro,0.0,0.0,0.1471499
-2019-10-07,2019,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,7.04838908
-2019-10-07,2019,10,YPFB,Crédito Extraordinario,0.0,174.15376787,18.59091471
-2019-10-17,2019,10,ENDE,Proyecto hidroeléctrico Ivirizu,223.241519,0.0,0.0
-2019-10-22,2019,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,26.06758285
-2019-11-08,2019,11,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,25.0,0.0,0.0
-2019-11-08,2019,11,ENDE,Planta piloto geotérmica Laguna Colorada,51.91748,0.0,0.0
-2019-11-08,2019,11,ENDE,Proyecto Hidroeléctrico Miguillas,148.87601,0.0,0.0
-2019-11-13,2019,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.83126782
-2019-11-19,2019,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,19.80721555
-2019-11-21,2019,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.0,0.0,1.23453009
-2019-12-10,2019,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,3.15736939
-2019-12-10,2019,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,0.13933339
-2019-12-19,2019,12,YPFB,Proyectos de Refinación,0.0,35.0,4.33405
-2019-12-23,2019,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,0.0,3.64623365
-2019-12-26,2019,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.68070495,5.47409336
-2019-12-27,2019,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),500.500777,0.0,0.0
-2020-01-13,2020,1,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.85052083
-2020-01-13,2020,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,0.67768032
-2020-01-13,2020,1,ENDE,Planta Solar Uyuni - Potosí,0.0,0.0,6.80750512
-2020-01-16,2020,1,ENDE,Construcción parque eólico San Julián,0.0,0.0,0.77287875
-2020-01-16,2020,1,ENDE,Construcción parque eólico Warnes,0.0,0.0,0.6053096099999999
-2020-01-16,2020,1,ENDE,Construcción parque eólico El Dorado,0.0,0.0,1.20457078
-2020-02-04,2020,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,13.1254
-2020-03-16,2020,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,0.0,3.96806838
-2020-03-16,2020,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,0.0,5.46359059
-2020-04-07,2020,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,0.0,7.81883185
-2020-04-07,2020,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,0.0,1.29965284
-2020-04-07,2020,4,YPFB,Crédito Extraordinario,0.0,174.15376787,0.0
-2020-04-07,2020,4,YPFB,Crédito Extraordinario,0.0,0.0,17.70563308
-2020-04-22,2020,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,25.10211677
-2020-05-05,2020,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,0.0,38.99786621
-2020-05-06,2020,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,37.6455835
-2020-05-11,2020,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,40.66322743
-2020-05-13,2020,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.81136274
-2020-05-21,2020,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,18.251847390000002,0.0
-2020-05-21,2020,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,0.0,5.5233383300000005
-2020-05-28,2020,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,0.0,0.76108046
-2020-05-28,2020,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.0
-2020-05-28,2020,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,8.42044
-2020-05-28,2020,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.60000001,0.0
-2020-06-10,2020,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,0.0
-2020-06-10,2020,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,0.0,3.02581232
-2020-06-10,2020,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.3596153899999999,0.0
-2020-06-10,2020,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.13352783
-2020-06-19,2020,6,YPFB,Proyectos de Refinación,0.0,35.0,0.0
-2020-06-19,2020,6,YPFB,Proyectos de Refinación,0.0,0.0,4.1846
-2020-06-24,2020,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.0
-2020-06-24,2020,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,0.0,0.28970643
-2020-06-25,2020,6,ENDE,Construcción parque eólico El Dorado,93.815873,0.0,0.0
-2020-06-25,2020,6,ENDE,Construcción parque eólico San Julián,65.208749,0.0,0.0
-2020-06-25,2020,6,ENDE,Construcción parque eólico Warnes,26.565153,0.0,0.0
-2020-06-26,2020,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,0.0
-2020-06-26,2020,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.2853315300000006
-2020-06-29,2020,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,0.0,2.54029667
-2020-06-30,2020,6,ENDE,Línea de transmisión Warnes - Las Brechas,7.68946156,0.0,0.0
-2020-06-30,2020,6,ENDE,Línea de transmisión La Bélgica - Los Troncos,3.0784868100000002,0.0,0.0
-2020-06-30,2020,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.0
-2020-06-30,2020,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,0.0,1.09200039
-2020-08-31,2020,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,0.0
-2020-08-31,2020,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,0.0,10.533431199999999
-2020-09-21,2020,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,22.51984441
-2020-09-28,2020,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,0.0,3.0120042400000004
-2020-09-28,2020,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.200705359999999,0.0
-2020-10-05,2020,10,ENDE,Proyecto fotovoltaico Oruro,0.0,0.0,0.465758
-2020-10-06,2020,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,0.0
-2020-10-06,2020,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,0.0,6.5240305
-2020-10-07,2020,10,YPFB,Crédito Extraordinario,0.0,174.15376787,0.0
-2020-10-07,2020,10,YPFB,Crédito Extraordinario,0.0,0.0,16.82035141
-2020-10-22,2020,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.84139958,0.0
-2020-10-22,2020,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,24.136650760000002
-2020-11-13,2020,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,0.0
-2020-11-13,2020,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.83126782
-2020-11-19,2020,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,65.42712712,0.0
-2020-11-19,2020,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,0.0,21.78450721
-2020-11-26,2020,11,ENDE,Construcción Planta geotérmica Laguna Colorada,5.0,0.0,0.0
-2020-11-26,2020,11,ENDE,Proyecto fotovoltaico Oruro,22.761387170000003,0.0,0.0
-2020-12-10,2020,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,0.0
-2020-12-10,2020,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),0.0,0.0,2.89425528
-2020-12-10,2020,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.3596153899999999,0.0
-2020-12-10,2020,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.12772227
-2020-12-21,2020,12,YPFB,Proyectos de Refinación,0.0,35.0,0.0
-2020-12-21,2020,12,YPFB,Proyectos de Refinación,0.0,0.0,4.03515
-2020-12-22,2020,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,0.0,3.72320581
-2020-12-28,2020,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,0.0
-2020-12-28,2020,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,0.0,5.096569690000001
-2020-12-30,2020,12,ENDE,Ciclos combinados planta termoeléctrica del Sur,173.868977,0.0,0.0
-2020-12-30,2020,12,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,200.0,0.0,0.0
-2021-01-11,2021,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.42728547,0.0
-2021-01-11,2021,1,ENDE,Planta solar Yunchará - Tarija,0.0,0.0,0.8528510300000001
-2021-01-11,2021,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,1.24974998
-2021-01-13,2021,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.98289972,0.0
-2021-01-13,2021,1,ENDE,Planta Solar Uyuni - Potosí,0.0,0.0,6.82615582
-2021-01-18,2021,1,ENDE,Construcción parque eólico El Dorado,0.0,0.0,1.90771132
-2021-01-18,2021,1,ENDE,Construcción parque eólico San Julián,0.0,0.0,1.26143538
-2021-01-18,2021,1,ENDE,Construcción parque eólico Warnes,0.0,0.0,0.80513665
-2021-02-03,2021,2,ENDE,Proyecto hidroeléctrico Ivirizu,479.312933,0.0,0.0
-2021-03-16,2021,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,0.0,5.76
-2021-03-16,2021,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,0.0,4.13
-2021-04-07,2021,4,YPFB,Crédito Extraordinario,0.0,0.0,7.40153543
-2021-04-07,2021,4,YPFB,Crédito Extraordinario,0.0,0.0,8.44645745
-2021-04-07,2021,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,0.0,1.3
-2021-04-07,2021,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,0.0,8.19
-2021-04-22,2021,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.04456622
-2021-05-05,2021,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,0.0,39.80831468
-2021-05-06,2021,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,37.5427267
-2021-05-10,2021,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,0.0,41.37462256
-2021-05-13,2021,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.7413631900000013
-2021-05-21,2021,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,18.25184736,1.42121051
-2021-05-26,2021,5,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,232.784059,0.0,0.0
-2021-05-28,2021,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.70478665
-2021-06-10,2021,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,2.74760209
-2021-06-10,2021,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,0.1212505
-2021-06-19,2021,6,YPFB,Proyectos de Refinación,0.0,35.0,3.86446667
-2021-06-24,2021,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.27578238
-2021-06-26,2021,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.68070495,4.88098922
-2021-06-27,2021,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,0.0,2.92598977
-2021-06-30,2021,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.99826539
-2021-09-01,2021,9,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,9.62926371
-2021-09-20,2021,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,27.8610881
-2021-09-29,2021,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.20070536,2.87317582
-2021-10-05,2021,10,ENDE,Proyecto fotovoltaico Oruro,0.0,0.0,0.71779439
-2021-10-06,2021,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.929200019999996,5.964021519999999
-2021-10-07,2021,10,YPFB,Crédito Extraordinario,0.0,0.0,15.93506976
-2021-10-22,2021,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.17118468
-2021-10-28,2021,10,ENDE,Proyecto Hidroeléctrico Miguillas,57.902368,0.0,0.0
-2021-11-15,2021,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.43615187
-2021-11-26,2021,11,ENDE,Construcción Planta geotérmica Laguna Colorada,0.0,0.0,0.09631944
-2021-11-30,2021,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,67.83972579,20.9065553
-2021-12-03,2021,12,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,2.30245481000042,0.0,0.0
-2021-12-10,2021,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,1.53935012,0.1314605
-2021-12-10,2021,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,3.74649327,0.31995052
-2021-12-10,2021,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,4.20745696,0.35931686
-2021-12-10,2021,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,12.25809229,1.04684108
-2021-12-10,2021,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,9.05822275,0.77357222
-2021-12-10,2021,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.3596153899999999,0.11611115
-2021-12-19,2021,12,YPFB,Proyectos de Refinación,0.0,35.0,3.73625
-2021-12-22,2021,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,11.18219741,3.71303311
-2021-12-26,2021,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.68070495,4.71904598
-2022-01-11,2022,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.4272854699999997,0.8190200699999999
-2022-01-11,2022,1,ENDE,Construcción Planta geotérmica Laguna Colorada,0.0,0.0,0.0
-2022-01-11,2022,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,1.2463353700000002
-2022-01-13,2022,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.982899720000002,6.555375300000001
-2022-01-17,2022,1,ENDE,Construcción parque eólico San Julián,0.0,0.0,1.63897773
-2022-01-17,2022,1,ENDE,Construcción parque eólico El Dorado,0.0,0.0,2.4506279899999996
-2022-01-17,2022,1,ENDE,Construcción parque eólico Warnes,0.0,0.0,0.9581464999999999
-2022-01-21,2022,1,ENDE,Proyecto hidroeléctrico Ivirizu,96.449141,0.0,0.0
-2022-02-04,2022,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,12.075368
-2022-02-16,2022,2,ENDE,Planta piloto geotérmica Laguna Colorada,45.868825,0.0,0.0
-2022-03-16,2022,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,17.43853536,5.79044145
-2022-03-16,2022,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,12.48083501,4.14424394
-2022-04-07,2022,4,YPFB,Crédito Extraordinario,0.0,0.0,15.84799287
-2022-04-07,2022,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,24.67191171,8.19227403
-2022-04-07,2022,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,3.9033498,1.2961018800000002
-2022-04-22,2022,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.05328488
-2022-05-05,2022,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,125.12536488,41.54770303
-2022-05-06,2022,5,ENDE,Proyecto Hidroeléctrico Miguillas,110.87095,0.0,0.0
-2022-05-06,2022,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,37.54272673
-2022-05-09,2022,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,129.08183434,42.861443789999996
-2022-05-13,2022,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,27.45528958,1.62126916
-2022-05-18,2022,5,ENDE,Proyecto hidroeléctrico Ivirizu,407.414765,0.0,0.0
-2022-05-23,2022,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,18.251847390000002,1.30277631
-2022-05-28,2022,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.60000001,7.19780002
-2022-05-28,2022,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.65057229
-2022-06-10,2022,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,0.10970283
-2022-06-10,2022,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,2.48592517
-2022-06-20,2022,6,YPFB,Proyectos de Refinación,0.0,35.0,3.5672
-2022-06-24,2022,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.2626499
-2022-06-26,2022,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.68070495,4.50552851
-2022-06-27,2022,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,16.024959,5.7467506
-2022-06-30,2022,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.90751399
-2022-08-31,2022,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,8.75387611
-2022-09-06,2022,9,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),183.58902,0.0,0.0
-2022-09-20,2022,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,34.36894595
-2022-09-28,2022,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.200705359999999,2.7425769099999995
-2022-10-05,2022,10,ENDE,Proyecto fotovoltaico Oruro,0.0,2.16860064,0.75987766
-2022-10-06,2022,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,5.42183775
-2022-10-07,2022,10,YPFB,Crédito Extraordinario,0.0,0.0,15.935069749999997
-2022-10-23,2022,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.18242066
-2022-11-14,2022,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,0.0,1.58709876
-2022-11-21,2022,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,72.6602018799999,21.518790489999997
-2022-11-21,2022,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.0,0.0,4.30812134
-2022-11-28,2022,11,ENDE,Construcción Planta geotérmica Laguna Colorada,0.0,0.0,0.09631944
-2022-12-12,2022,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,2.36802703
-2022-12-12,2022,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.35961539,0.10450004
-2022-12-19,2022,12,YPFB,Proyectos de Refinación,0.0,35.0,3.43735
-2022-12-22,2022,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,11.18219741,3.5645118
-2022-12-27,2022,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.6807049499999,3.724694
-2023-01-11,2023,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.42728547,0.78751929
-2023-01-11,2023,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,1.7954743899999999
-2023-01-13,2023,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.98289972,6.30324548
-2023-01-16,2023,1,ENDE,Construcción parque eólico San Julián,0.0,0.0,1.63897773
-2023-01-16,2023,1,ENDE,Construcción parque eólico El Dorado,0.0,0.0,2.45062799
-2023-01-16,2023,1,ENDE,Construcción parque eólico Warnes,0.0,0.0,0.9581465
-2023-02-06,2023,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,11.55035201
-2023-03-16,2023,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,12.48083501,3.97847418
-2023-03-16,2023,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,17.43853536,5.55882379
-2023-04-10,2023,4,YPFB,Crédito Extraordinario,0.0,0.0,15.847992869999999
-2023-04-10,2023,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,3.9033498,1.2442578
-2023-04-11,2023,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,24.67191171,7.864583059999999
-2023-04-24,2023,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.055740829999998
-2023-05-03,2023,5,ENDE,Proyecto hidroeléctrico Ivirizu,249.96473,0.0,0.0
-2023-05-05,2023,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,125.12536468,39.88579540999999
-2023-05-08,2023,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,0.0,37.54272673
-2023-05-09,2023,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,129.08183431999998,41.14698606
-2023-05-15,2023,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.5011751599999998
-2023-05-22,2023,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,18.25184739,1.1843421
-2023-05-28,2023,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.6,6.59798334
-2023-05-28,2023,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.59635794
-2023-06-09,2023,6,ENDE,Proyecto Hidroeléctrico Miguillas,150.0,0.0,0.0
-2023-06-09,2023,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),160.030705,0.0,0.0
-2023-06-12,2023,6,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.3596153899999999,0.09815517
-2023-06-12,2023,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,2.22424883
-2023-06-14,2023,6,ENDE,Proyecto hidroeléctrico Ivirizu,342.552572,0.0,0.0
-2023-06-19,2023,6,YPFB,Proyectos de Refinación,0.0,35.0,3.26993333
-2023-06-23,2023,6,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),0.0,187.00826305,256.01507788
-2023-06-26,2023,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,4.13006778
-2023-06-26,2023,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.2495174
-2023-06-27,2023,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,16.024959,5.53390799
-2023-06-30,2023,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.816762
-2023-07-07,2023,7,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),449.966209,0.0,0.0
-2023-08-31,2023,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,7.8784884900000005
-2023-09-06,2023,9,ENDE,Proyecto hidroeléctrico Ivirizu,336.005144,0.0,0.0
-2023-09-06,2023,9,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),0.0,0.0,5.73697947
-2023-09-20,2023,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,0.0,42.90484275
-2023-09-28,2023,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.200705359999999,2.61197802
-2023-10-05,2023,10,ENDE,Proyecto fotovoltaico Oruro,0.0,2.1686,0.7317340400000001
-2023-10-06,2023,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,4.8796539800000005
-2023-10-09,2023,10,YPFB,Crédito Extraordinario,0.0,0.0,15.93506975
-2023-10-26,2023,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.182420660000002
-2023-11-13,2023,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.46501424
-2023-11-20,2023,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,79.47838370000001,22.12122116
-2023-11-21,2023,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.0,0.0,1.83533801
-2023-11-27,2023,11,ENDE,Construcción Planta geotérmica Laguna Colorada,0.0,0.0,0.09631944
-2023-12-11,2023,12,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,0.0,30.80961539,2.1049129300000002
-2023-12-11,2023,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,0.0,0.09288892
-2023-12-11,2023,12,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),0.0,1.3596153899999999,0.0
-2023-12-17,2023,12,YPFB,Proyectos de Refinación,0.0,35.0,3.13845
-2023-12-21,2023,12,ENDE,Proyecto Hidroeléctrico Miguillas,190.0,0.0,0.0
-2023-12-22,2023,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,11.18219741,3.41599046
-2023-12-26,2023,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.6807049499999,3.96399862
-2024-01-11,2024,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.42728547,0.75601852
-2024-01-11,2024,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,1.85556256
-2024-01-15,2024,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.98289972,6.05111567
-2024-01-16,2024,1,ENDE,Construcción parque eólico San Julián,0.0,0.0,1.63897773
-2024-01-16,2024,1,ENDE,Construcción parque eólico El Dorado,0.0,0.0,2.45062799
-2024-01-16,2024,1,ENDE,Construcción parque eólico Warnes,0.0,0.0,0.9581465
-2024-02-05,2024,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,11.02533601
-2024-03-18,2024,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,12.48083501,3.82315019
-2024-03-18,2024,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,17.43853536,5.3418012
-2024-04-08,2024,4,YPFB,Crédito Extraordinario,0.0,0.0,15.93506975
-2024-04-08,2024,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,24.67191171,7.55754112
-2024-04-08,2024,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,3.9033498,1.1956806100000001
-2024-04-22,2024,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.182420660000002
-2024-05-06,2024,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,125.12536468,38.32861025
-2024-05-06,2024,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,113.06394748000001,37.6455835
-2024-05-09,2024,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,129.08183431999998,39.540562619999996
-2024-05-13,2024,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.3887114299999999
-2024-05-21,2024,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,18.251847390000002,1.06882818
-2024-05-28,2024,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.60000001,0.0
-2024-05-28,2024,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.5436289
-2024-05-28,2024,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,0.0,6.0146
-2024-06-19,2024,6,YPFB,Proyectos de Refinación,0.0,35.0,2.989
-2024-06-24,2024,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.23703253
-2024-06-27,2024,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,3.77523682
-2024-06-27,2024,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,16.024959,5.335643650000001
-2024-07-01,2024,7,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.72800027
-2024-09-02,2024,9,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,7.02228746
-2024-09-04,2024,9,ENDE,Proyecto hidroeléctrico Ivirizu,434.716061,0.0,0.0
-2024-09-04,2024,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,83.66763737000001,55.77754051
-2024-09-30,2024,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.200705359999999,2.48817742
-2024-09-30,2024,9,ENDE,Construcción parque eólico Warnes II,28.362059,0.0,0.0
-2024-10-07,2024,10,YPFB,Crédito Extraordinario,0.0,0.0,15.51272453
-2024-10-07,2024,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,4.34935368
-2024-10-07,2024,10,ENDE,Proyecto fotovoltaico Oruro,0.0,2.16860064,0.7055180799999999
-2024-10-11,2024,10,YPFB,Crédito Extraordinario,0.0,0.0,0.42234521999999997
-2024-10-22,2024,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.182420660000002
-2024-11-01,2024,11,ENDE,Proyecto Hidroeléctrico Miguillas,152.255685,0.0,0.0
-2024-11-13,2024,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.727650760000001,1.34292974
-2024-11-19,2024,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,95.77627346,24.63787811
-2024-11-21,2024,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.0,4.213678730000001,1.84035631
-2024-11-26,2024,11,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,0.0,0.09658333
-2024-12-19,2024,12,YPFB,Proyectos de Refinación,0.0,35.0,2.83955
-2024-12-23,2024,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,11.18219741,3.27642112
-2024-12-26,2024,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,3.5864749400000004
-2025-01-13,2025,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.42728547,0.72650273
-2025-01-13,2025,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,5.5882255999999995,1.86064628
-2025-01-13,2025,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.98289972,5.81487348
-2025-01-16,2025,1,ENDE,Construcción parque eólico San Julián,0.0,4.935957220000001,1.64346809
-2025-01-16,2025,1,ENDE,Construcción parque eólico El Dorado,0.0,7.380329,2.45734204
-2025-01-16,2025,1,ENDE,Construcción parque eólico Warnes,0.0,2.88556092,0.96077155
-2025-02-04,2025,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,10.529088
-2025-02-10,2025,2,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,0.0,0.0,5.0
-2025-03-17,2025,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,17.43853536,5.09558847
-2025-03-17,2025,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,12.48083501,3.6469346600000003
-2025-03-17,2025,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,11.91851568,0.013325950000000001
-2025-03-17,2025,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,5.18315832,0.009537440000000001
-2025-04-07,2025,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,24.67191171,7.20920113
-2025-04-07,2025,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,3.9033498,1.14056965
-2025-04-07,2025,4,YPFB,Crédito Extraordinario,0.0,0.0,15.847992869999999
-2025-04-22,2025,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.055740829999998
-2025-05-05,2025,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,125.12536468,36.561979130000005
-2025-05-06,2025,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,113.06394748000001,36.041017659999994
-2025-05-09,2025,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,129.08183431999998,37.71807055
-2025-05-13,2025,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.26098712
-2025-05-28,2025,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.6,5.39835
-2025-05-28,2025,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.290788,0.487929
-2025-06-20,2025,6,YPFB,Proyectos de Refinación,0.0,35.0,2.6754
-2025-06-24,2025,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.22325241
-2025-06-26,2025,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,3.37914637
-2025-06-27,2025,6,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,0.0,16.024959,5.108222759999999
-2025-06-30,2025,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.6352598
-2025-06-30,2025,6,ENDE,Construcción parque eólico Warnes II,65.965237,0.0,0.0
-2025-09-01,2025,9,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,6.12771326
-2025-09-16,2025,9,ENDE,Construcción parque eólico Warnes II,0.0,0.0,0.41408606
-2025-09-22,2025,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,83.66763737000001,61.28096653
-2025-09-29,2025,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.200705359999999,2.35078023
-2025-10-06,2025,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,3.82455137
-2025-10-06,2025,10,ENDE,Proyecto fotovoltaico Oruro,0.0,2.16860064,0.6754468100000001
-2025-10-07,2025,10,YPFB,Crédito Extraordinario,0.0,0.0,15.93506975
-2025-10-22,2025,10,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,0.0,23.182420660000002
-2025-11-13,2025,11,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.22084522
-2025-11-19,2025,11,ENDE,Proyecto Hidroeléctrico Miguillas,0.0,95.77627346,25.44190287
-2025-11-21,2025,11,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.0,4.213678730000001,1.7588655800000002
-2025-11-26,2025,11,ENDE,Construcción Planta geotérmica Laguna Colorada,0.0,0.0,0.09631944
-2025-12-19,2025,12,YPFB,Proyectos de Refinación,0.0,35.0,2.54065
-2025-12-22,2025,12,ENDE,Línea de transmisión San José - Santibáñez,0.0,11.18219741,3.11894782
-2025-12-30,2025,12,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,3.20895128
-2026-01-12,2026,1,ENDE,Planta solar Yunchará - Tarija,0.0,2.4272854699999997,0.69301697
-2026-01-12,2026,1,ENDE,Planta piloto geotérmica Laguna Colorada,0.0,5.5882255999999995,1.7813400499999996
-2026-01-13,2026,1,ENDE,Planta Solar Uyuni - Potosí,0.0,18.98289972,5.546856020000001
-2026-01-16,2026,1,ENDE,Construcción parque eólico Warnes,0.0,2.88556092,0.91982064
-2026-01-16,2026,1,ENDE,Construcción parque eólico San Julián,0.0,4.9359572,1.5734186200000002
-2026-01-16,2026,1,ENDE,Construcción parque eólico El Dorado,0.0,7.380329,2.35260287
-2026-02-04,2026,2,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",0.0,41.76,9.97530401
-2026-03-16,2026,3,ENDE,Línea de transmisión La Bélgica - Los Troncos,0.0,12.23401797,3.40297366
-2026-03-16,2026,3,ENDE,Línea de transmisión Warnes - Las Brechas,0.0,16.870987,4.692777509999999
-2026-04-07,2026,4,YPFB,Crédito Extraordinario,0.0,174.15376788999998,15.847992869999995
-2026-04-07,2026,4,ENDE,Línea de transmisión Anillo energético del Sur,0.0,24.671911709999996,6.881510179999999
-2026-04-07,2026,4,ENDE,Línea de transmisión Juana Azurduy de Padilla,0.0,3.9033498,1.08872558
-2026-04-22,2026,4,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.0,197.93733516,23.055740829999998
-2026-05-05,2026,5,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,0.0,125.12536468,34.90007099
-2026-05-06,2026,5,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,113.06394748000001,34.5393086
-2026-05-11,2026,5,ENDE,Ciclos combinados planta termoeléctrica del Sur,0.0,129.08183431999998,36.0036128
-2026-05-13,2026,5,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,0.0,13.72764479,1.1408931100000002
-2026-05-21,2026,5,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,0.0,14.60147792,11.081304939999999
-2026-05-28,2026,5,ENDE,Proyecto de Generación Termoeléctrica Warnes,0.0,69.60000001,4.79853333
-2026-05-28,2026,5,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,0.0,6.29078767,0.43371486
-2026-06-19,2026,6,YPFB,Proyectos de Refinación,0.0,35.0,2.3781333399999998
-2026-06-24,2026,6,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,0.0,1.47188608,0.21011992000000002
-2026-06-26,2026,6,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.0,38.680704950000006,3.00368564
-2026-06-29,2026,6,ENDE,Ciclos combinados planta termoeléctrica Warnes,0.0,16.024959,4.89538015
-2026-06-30,2026,6,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,0.0,10.40793357,0.54450838
-2026-08-31,2026,8,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,0.0,82.22819034,5.25232566
-2026-09-14,2026,9,ENDE,Construcción parque eólico Warnes II,0.0,0.0,1.37717852
-2026-09-21,2026,9,ENDE,Proyecto hidroeléctrico Ivirizu,0.0,83.66763737,59.85582776
-2026-09-28,2026,9,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,0.0,9.20070536,2.22018132
-2026-10-05,2026,10,ENDE,Proyecto fotovoltaico Oruro,0.0,2.16860064,0.64730319
-2026-10-06,2026,10,ENDE,Proyecto Planta Termoeléctrica del Sur,0.0,50.92920002,3.25310266
-2026-10-07,2026,10,YPFB,Crédito Extraordinario,0.0,174.15376789,15.04978812
+fecha,anio,mes,entidad,proyecto,desembolso,amortizacion,intereses,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15
+2010-10-07,2010.0,10.0,YPFB,Crédito Extraordinario,34.9258,,,,,,,,,,
+2010-12-30,2010.0,12.0,YPFB,Crédito Extraordinario,224.993,,,,,,,,,,
+2011-03-21,2011.0,3.0,YPFB,Crédito Extraordinario,84.0,,,,,,,,,,
+2011-04-05,2011.0,4.0,YPFB,Crédito Extraordinario,,,0.80961033,,,,,,,,
+2011-04-21,2011.0,4.0,YPFB,Crédito Extraordinario,26.985594,,,,,,,,,,
+2011-05-06,2011.0,5.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,64.570189,,,,,,,,,,
+2011-05-12,2011.0,5.0,YPFB,Crédito Extraordinario,68.32026,,,,,,,,,,
+2011-06-10,2011.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,40.023103,,,,,,,,,,
+2011-06-10,2011.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),3.612429,,,,,,,,,,
+2011-06-15,2011.0,6.0,YPFB,Crédito Extraordinario,132.96826012,,,,,,,,,,
+2011-06-24,2011.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,7.35943,,,,,,,,,,
+2011-07-19,2011.0,7.0,YPFB,Crédito Extraordinario,7.378558,,,,,,,,,,
+2011-08-05,2011.0,8.0,YPFB,Crédito Extraordinario,49.14628317,,,,,,,,,,
+2011-08-31,2011.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,375.50016,,,,,,,,,,
+2011-09-08,2011.0,9.0,YPFB,Crédito Extraordinario,34.6603003,,,,,,,,,,
+2011-10-06,2011.0,10.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,348.089462,,,,,,,,,,
+2011-10-06,2011.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,108.564997,,,,,,,,,,
+2011-10-07,2011.0,10.0,YPFB,Crédito Extraordinario,,,2.72630482,,,,,,,,
+2011-10-18,2011.0,10.0,YPFB,Crédito Extraordinario,46.16248795,,,,,,,,,,
+2011-11-09,2011.0,11.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,32.423104,,,,,,,,,,
+2011-11-11,2011.0,11.0,YPFB,Crédito Extraordinario,42.86344333,,,,,,,,,,
+2011-11-17,2011.0,11.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,304.893085,,,,,,,,,,
+2011-11-30,2011.0,11.0,YPFB,Crédito Extraordinario,791.6826,,,,,,,,,,
+2011-12-09,2011.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,0.16187122,,,,,,,,
+2011-12-09,2011.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.01461027,,,,,,,,
+2011-12-16,2011.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,97.4088249,,,,,,,,,,
+2011-12-16,2011.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),21.0,,,,,,,,,,
+2011-12-19,2011.0,12.0,YPFB,Crédito Extraordinario,54.02418005,,,,,,,,,,
+2011-12-19,2011.0,12.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,50.723,,,,,,,,,,
+2011-12-29,2011.0,12.0,YPFB,Crédito Extraordinario,183.26643378,,,,,,,,,,
+2012-02-24,2012.0,2.0,YPFB,Crédito Extraordinario,22.02478634,,,,,,,,,,
+2012-03-02,2012.0,3.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,35.0,,,,,,,,,,
+2012-03-28,2012.0,3.0,YPFB,Crédito Extraordinario,413.96,,,,,,,,,,
+2012-03-30,2012.0,3.0,YPFB,Crédito Extraordinario,14.92226854,,,,,,,,,,
+2012-04-04,2012.0,4.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,336.98206,,,,,,,,,,
+2012-04-09,2012.0,4.0,YPFB,Crédito Extraordinario,,,7.4865724500000015,,,,,,,,
+2012-04-27,2012.0,4.0,YPFB,Crédito Extraordinario,18.55852869,,,,,,,,,,
+2012-05-18,2012.0,5.0,YPFB,Crédito Extraordinario,37.41579281,,,,,,,,,,
+2012-06-01,2012.0,6.0,YPFB,Crédito Extraordinario,191.57234926,,,,,,,,,,
+2012-06-12,2012.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,0.5467914,,,,,,,,
+2012-06-12,2012.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.09737082,,,,,,,,
+2012-06-25,2012.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.06584237,,,,,,,,
+2012-07-02,2012.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,0.88446965,,,,,,,,
+2012-07-17,2012.0,7.0,YPFB,Crédito Extraordinario,61.73078557,,,,,,,,,,
+2012-08-03,2012.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,112.124761,,,,,,,,,,
+2012-08-22,2012.0,8.0,YPFB,Crédito Extraordinario,44.3191161,,,,,,,,,,
+2012-08-22,2012.0,8.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,18.398576,,,,,,,,,,
+2012-08-31,2012.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,10.47720687,,,,,,,,
+2012-09-03,2012.0,9.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,714.71861933,,,,,,,,,,
+2012-09-25,2012.0,9.0,YPFB,Crédito Extraordinario,53.5394328,,,,,,,,,,
+2012-09-28,2012.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,39.721052,,,,,,,,,,
+2012-10-05,2012.0,10.0,YPFB,Crédito Extraordinario,48.41391513,,,,,,,,,,
+2012-10-05,2012.0,10.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,109.393881,,,,,,,,,,
+2012-10-08,2012.0,10.0,YPFB,Crédito Extraordinario,,,12.41597174,,,,,,,,
+2012-10-08,2012.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,1.15893134,,,,,,,,
+2012-10-11,2012.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,271.412491,,,,,,,,,,
+2012-10-22,2012.0,10.0,YPFB,Crédito Extraordinario,99.00882071,,,,,,,,,,
+2012-10-22,2012.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,1121.15757119,,,,,,,,,,
+2012-11-05,2012.0,11.0,YPFB,Crédito Extraordinario,22.576336379999997,,,,,,,,,,
+2012-12-03,2012.0,12.0,YPFB,Crédito Extraordinario,39.836648909999994,,,,,,,,,,
+2012-12-05,2012.0,12.0,YPFB,Crédito Extraordinario,165.70698486,,,,,,,,,,
+2012-12-06,2012.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),10.737571,,,,,,,,,,
+2012-12-10,2012.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,0.7193342,,,,,,,,
+2012-12-10,2012.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.10104499,,,,,,,,
+2012-12-11,2012.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,318.7103996,,,,,,,,,,
+2012-12-14,2012.0,12.0,YPFB,Crédito Extraordinario,32.85239045,,,,,,,,,,
+2012-12-14,2012.0,12.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,25.392283,,,,,,,,,,
+2012-12-21,2012.0,12.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,11.039146,,,,,,,,,,
+2012-12-27,2012.0,12.0,YPFB,Crédito Extraordinario,303.53926855,,,,,,,,,,
+2012-12-28,2012.0,12.0,ENDE,Proyecto Planta Termoeléctrica del Sur,48.54864462,,,,,,,,,,
+2012-12-28,2012.0,12.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,6.55557,,,,,,,,,,
+2013-01-11,2013.0,1.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,1.27304867,,,,,,,,,,
+2013-02-21,2013.0,2.0,ENDE,Proyecto Planta Termoeléctrica del Sur,114.29885138,,,,,,,,,,
+2013-02-28,2013.0,2.0,YPFB,Crédito Extraordinario,26.58398736,,,,,,,,,,
+2013-03-04,2013.0,3.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,28.19512885,,,,,,,,,,
+2013-03-12,2013.0,3.0,YPFB,Crédito Extraordinario,52.73927594,,,,,,,,,,
+2013-04-05,2013.0,4.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,87.670128,,,,,,,,,,
+2013-04-08,2013.0,4.0,YPFB,Crédito Extraordinario,,,15.965298409999999,,,,,,,,
+2013-04-16,2013.0,4.0,YPFB,Crédito Extraordinario,26.87158557,,,,,,,,,,
+2013-04-22,2013.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,5.47819305,,,,,,,,
+2013-04-24,2013.0,4.0,YPFB,Crédito Extraordinario,6.25563028,,,,,,,,,,
+2013-04-30,2013.0,4.0,YPFB,Crédito Extraordinario,234.0145205,,,,,,,,,,
+2013-05-15,2013.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,28.0414096,,,,,,,,,,
+2013-05-21,2013.0,5.0,YPFB,Crédito Extraordinario,112.75917915,,,,,,,,,,
+2013-05-28,2013.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,27.71967292,,,,,,,,,,
+2013-05-28,2013.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,19.47385,,,,,,,,,,
+2013-05-28,2013.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,23.590454,,,,,,,,,,
+2013-05-31,2013.0,5.0,YPFB,Crédito Extraordinario,50.97107171,,,,,,,,,,
+2013-06-07,2013.0,6.0,YPFB,Crédito Extraordinario,175.08984447,,,,,,,,,,
+2013-06-07,2013.0,6.0,ENDE,Proyecto Planta Termoeléctrica del Sur,48.977983,,,,,,,,,,
+2013-06-10,2013.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,2.28019732,,,,,,,,
+2013-06-10,2013.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.14297111,,,,,,,,
+2013-06-14,2013.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,38.147185,,,,,,,,,,
+2013-06-17,2013.0,6.0,YPFB,Crédito Extraordinario,199.0841341,,,,,,,,,,
+2013-06-24,2013.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.25320529,,,,,,,,
+2013-07-01,2013.0,7.0,YPFB,Crédito Extraordinario,2.08346407,,,,,,,,,,
+2013-07-01,2013.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,1.00529256,,,,,,,,
+2013-07-10,2013.0,7.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,71.51940152,,,,,,,,,,
+2013-07-17,2013.0,7.0,YPFB,Crédito Extraordinario,155.79856843,,,,,,,,,,
+2013-07-31,2013.0,7.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,312.359002,,,,,,,,,,
+2013-08-14,2013.0,8.0,YPFB,Crédito Extraordinario,15.09223519,,,,,,,,,,
+2013-08-19,2013.0,8.0,YPFB,Crédito Extraordinario,109.21338253,,,,,,,,,,
+2013-08-21,2013.0,8.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.41204127,,,,,,,,,,
+2013-08-27,2013.0,8.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,41.054888,,,,,,,,,,
+2013-09-02,2013.0,9.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,13.05305029,,,,,,,,
+2013-09-06,2013.0,9.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.26721439,,,,,,,,,,
+2013-09-19,2013.0,9.0,YPFB,Crédito Extraordinario,1.6449741,,,,,,,,,,
+2013-09-24,2013.0,9.0,YPFB,Crédito Extraordinario,135.1877024,,,,,,,,,,
+2013-09-30,2013.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,1.28481536,,,,,,,,
+2013-10-07,2013.0,10.0,YPFB,Crédito Extraordinario,,,20.95500323,,,,,,,,
+2013-10-07,2013.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,5.33451374,,,,,,,,
+2013-10-15,2013.0,10.0,YPFB,Crédito Extraordinario,14.25040615,,,,,,,,,,
+2013-10-22,2013.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,6.249621820000001,,,,,,,,
+2013-10-24,2013.0,10.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,235.5137915,,,,,,,,,,
+2013-10-28,2013.0,10.0,YPFB,Crédito Extraordinario,59.94116632,,,,,,,,,,
+2013-10-28,2013.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,25.881077,,,,,,,,,,
+2013-10-28,2013.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,71.10410479,,,,,,,,,,
+2013-10-28,2013.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,74.54730476,,,,,,,,,,
+2013-11-07,2013.0,11.0,ENDE,Proyecto Planta Termoeléctrica del Sur,172.135033,,,,,,,,,,
+2013-11-07,2013.0,11.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,37.676785,,,,,,,,,,
+2013-11-07,2013.0,11.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,47.180908,,,,,,,,,,
+2013-11-11,2013.0,11.0,YPFB,Crédito Extraordinario,2.42656943,,,,,,,,,,
+2013-11-11,2013.0,11.0,YPFB,Crédito Extraordinario,1.411612,,,,,,,,,,
+2013-11-20,2013.0,11.0,YPFB,Crédito Extraordinario,74.33009249,,,,,,,,,,
+2013-11-20,2013.0,11.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,38.250226,,,,,,,,,,
+2013-12-05,2013.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,2.21590956,,,,,,,,,,
+2013-12-05,2013.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,213.37289588,,,,,,,,,,
+2013-12-10,2013.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,2.54582832,,,,,,,,
+2013-12-10,2013.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.14375666,,,,,,,,
+2013-12-11,2013.0,12.0,YPFB,Crédito Extraordinario,1.53100886,,,,,,,,,,
+2013-12-19,2013.0,12.0,YPFB,Proyectos de Refinación,756.091,,,,,,,,,,
+2013-12-20,2013.0,12.0,YPFB,Crédito Extraordinario,39.68473833,,,,,,,,,,
+2013-12-24,2013.0,12.0,YPFB,Crédito Extraordinario,1.70624733,,,,,,,,,,
+2013-12-26,2013.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,38.37908555,,,,,,,,,,
+2013-12-26,2013.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.48984965,,,,,,,,,,
+2013-12-26,2013.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,125.89646842,,,,,,,,,,
+2013-12-26,2013.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,69.36013755,,,,,,,,,,
+2013-12-26,2013.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,47.77621293,,,,,,,,,,
+2013-12-26,2013.0,12.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,23.590453,,,,,,,,,,
+2014-02-04,2014.0,2.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,195.174014,,,,,,,,,,
+2014-02-04,2014.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",106.907061,,,,,,,,,,
+2014-02-10,2014.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,5.795753,,,,,,,,,,
+2014-02-14,2014.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,39.58192099,,,,,,,,,,
+2014-02-28,2014.0,2.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,16.76577,,,,,,,,,,
+2014-03-18,2014.0,3.0,YPFB,Proyectos de Refinación,293.909,,,,,,,,,,
+2014-04-01,2014.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,162.44084362,,,,,,,,,,
+2014-04-07,2014.0,4.0,YPFB,Crédito Extraordinario,,,24.298828719999992,,,,,,,,
+2014-04-10,2014.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,60.68353759,,,,,,,,,,
+2014-04-10,2014.0,4.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,83.84692193,,,,,,,,,,
+2014-04-22,2014.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,9.15287599,,,,,,,,
+2014-04-28,2014.0,4.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,47.80536169,,,,,,,,,,
+2014-04-28,2014.0,4.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,53.57735999,,,,,,,,,,
+2014-05-02,2014.0,5.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.364661,,,,,,,,,,
+2014-05-06,2014.0,5.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.28637077,,,,,,,,,,
+2014-05-06,2014.0,5.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,67.14333262,,,,,,,,,,
+2014-05-07,2014.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,185.30577137,,,,,,,,,,
+2014-05-21,2014.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,49.597005,,,,,,,,,,
+2014-05-28,2014.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,3.08817723,,,,,,,,
+2014-05-28,2014.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.51355107,,,,,,,,
+2014-06-02,2014.0,6.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.60094018,,,,,,,,,,
+2014-06-09,2014.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.29715964,,,,,,,,,,
+2014-06-09,2014.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,76.49081871,,,,,,,,,,
+2014-06-09,2014.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,7.9832,,,,,,,,,,
+2014-06-10,2014.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,3.2398022300000004,,,,,,,,
+2014-06-10,2014.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.14297111,,,,,,,,
+2014-06-20,2014.0,6.0,YPFB,Proyectos de Refinación,,,3.8486489800000006,,,,,,,,
+2014-06-23,2014.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,100.91236216,,,,,,,,,,
+2014-06-23,2014.0,6.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,182.94009,,,,,,,,,,
+2014-06-24,2014.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.32831235999999997,,,,,,,,
+2014-06-24,2014.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,49.064086,,,,,,,,,,
+2014-06-24,2014.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,57.825452,,,,,,,,,,
+2014-06-26,2014.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,1.03857903,,,,,,,,
+2014-06-30,2014.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,1.00529256,,,,,,,,
+2014-07-02,2014.0,7.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,44.87032935,,,,,,,,,,
+2014-07-10,2014.0,7.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.26119673,,,,,,,,,,
+2014-07-10,2014.0,7.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,69.40292725,,,,,,,,,,
+2014-07-25,2014.0,7.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.60489685,,,,,,,,,,
+2014-07-28,2014.0,7.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.30075593,,,,,,,,,,
+2014-07-30,2014.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,8.405459,,,,,,,,,,
+2014-08-05,2014.0,8.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,179.35615027,,,,,,,,,,
+2014-08-12,2014.0,8.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,84.71603508,,,,,,,,,,
+2014-08-12,2014.0,8.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,4.98808389,,,,,,,,,,
+2014-08-12,2014.0,8.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",115.0,,,,,,,,,,
+2014-08-25,2014.0,8.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,1.46834308,,,,,,,,,,
+2014-09-01,2014.0,9.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,167.06236269,,,,,,,,,,
+2014-09-01,2014.0,9.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,13.130814149999999,,,,,,,,
+2014-09-04,2014.0,9.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,62.07893421,,,,,,,,,,
+2014-09-10,2014.0,9.0,YPFB,Crédito Extraordinario,12.35371471,,,,,,,,,,
+2014-09-29,2014.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,3.0863782300000007,,,,,,,,
+2014-10-06,2014.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,7.97209725,,,,,,,,
+2014-10-07,2014.0,10.0,YPFB,Crédito Extraordinario,,,24.66356423999999,,,,,,,,
+2014-10-13,2014.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,57.61831344,,,,,,,,,,
+2014-10-13,2014.0,10.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.11729916,,,,,,,,,,
+2014-10-13,2014.0,10.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,44.92674147,,,,,,,,,,
+2014-10-22,2014.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,12.742824250000002,,,,,,,,
+2014-10-29,2014.0,10.0,YPFB,Crédito Extraordinario,1.62967409,,,,,,,,,,
+2014-11-04,2014.0,11.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,10.0,,,,,,,,,,
+2014-11-06,2014.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,200.3572464,,,,,,,,,,
+2014-11-19,2014.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,64.075135,,,,,,,,,,
+2014-11-21,2014.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.72029471,,,,,,,,,,
+2014-11-27,2014.0,11.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,2.12182428,,,,,,,,,,
+2014-11-27,2014.0,11.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,34.32247795,,,,,,,,,,
+2014-11-27,2014.0,11.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,12.1759845,,,,,,,,,,
+2014-12-02,2014.0,12.0,YPFB,Crédito Extraordinario,7.71206843,,,,,,,,,,
+2014-12-10,2014.0,12.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,65.691674,,,,,,,,,,
+2014-12-10,2014.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,3.2576033399999997,,,,,,,,
+2014-12-10,2014.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.14375666,,,,,,,,
+2014-12-11,2014.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,208.63211951,,,,,,,,,,
+2014-12-15,2014.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,71.67082961,,,,,,,,,,
+2014-12-15,2014.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,3.73948324,,,,,,,,,,
+2014-12-19,2014.0,12.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2014-12-23,2014.0,12.0,YPFB,Crédito Extraordinario,4.58402067,,,,,,,,,,
+2014-12-23,2014.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,67.97125114,,,,,,,,,,
+2014-12-23,2014.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,134.70589591,,,,,,,,,,
+2014-12-23,2014.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,56.64538902,,,,,,,,,,
+2014-12-23,2014.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,49.648127,,,,,,,,,,
+2014-12-26,2014.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,3.7069397699999995,,,,,,,,
+2014-12-29,2014.0,12.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,4.78536139,,,,,,,,,,
+2014-12-29,2014.0,12.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,50.0,,,,,,,,,,
+2015-02-04,2015.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,,2.04121489,,,,,,,,
+2015-03-06,2015.0,3.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,133.36136374,,,,,,,,,,
+2015-03-19,2015.0,3.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,2.26406378,,,,,,,,,,
+2015-03-19,2015.0,3.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,45.16874351,,,,,,,,,,
+2015-03-30,2015.0,3.0,ENDE,Proyecto Hidroeléctrico Miguillas,370.189495,,,,,,,,,,
+2015-04-07,2015.0,4.0,YPFB,Crédito Extraordinario,,,24.629636169999994,,,,,,,,
+2015-04-09,2015.0,4.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,64.517578,,,,,,,,,,
+2015-04-14,2015.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,160.89031223,,,,,,,,,,
+2015-04-14,2015.0,4.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,40.05502746,,,,,,,,,,
+2015-04-22,2015.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,16.77526581,,,,,,,,
+2015-04-24,2015.0,4.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,35.0,,,,,,,,,,
+2015-05-13,2015.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,139.41248358,,,,,,,,,,
+2015-05-13,2015.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,139.32339106,,,,,,,,,,
+2015-05-20,2015.0,5.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,0.54341669,,,,,,,,,,
+2015-05-20,2015.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,28.83428054,,,,,,,,,,
+2015-05-21,2015.0,5.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,8.35199687,,,,,,,,,,
+2015-05-28,2015.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,33.876235109999996,,,,,,,,,,
+2015-05-28,2015.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,6.66752933,,,,,,,,
+2015-05-28,2015.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.81321536,,,,,,,,
+2015-05-29,2015.0,5.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,19.1905761,,,,,,,,,,
+2015-06-03,2015.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,66.696,,,,,,,,,,
+2015-06-09,2015.0,6.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,105.74825946,,,,,,,,,,
+2015-06-11,2015.0,6.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,19.89491786,,,,,,,,,,
+2015-06-19,2015.0,6.0,YPFB,Proyectos de Refinación,,,4.459,,,,,,,,
+2015-06-23,2015.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),1262.557138,,,,,,,,,,
+2015-06-24,2015.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.32831235999999997,,,,,,,,
+2015-06-24,2015.0,6.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,166.167007,,,,,,,,,,
+2015-06-26,2015.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.34681997,,,,,,,,
+2015-06-30,2015.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,1.10814971,,,,,,,,
+2015-07-15,2015.0,7.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.06755088,,,,,,,,,,
+2015-07-15,2015.0,7.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,56.21205964,,,,,,,,,,
+2015-07-20,2015.0,7.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,111.57118436,,,,,,,,,,
+2015-07-23,2015.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,4.279,,,,,,,,,,
+2015-07-23,2015.0,7.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",158.571858,,,,,,,,,,
+2015-08-11,2015.0,8.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,38.26433464,,,,,,,,,,
+2015-08-19,2015.0,8.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,110.48148145,,,,,,,,,,
+2015-08-20,2015.0,8.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,49.441,,,,,,,,,,
+2015-08-31,2015.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,13.13081415,,,,,,,,
+2015-09-10,2015.0,9.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.95690884,,,,,,,,,,
+2015-09-25,2015.0,9.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,5.9878714,,,,,,,,,,
+2015-09-28,2015.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,3.26497253,,,,,,,,
+2015-09-28,2015.0,9.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,40.0,,,,,,,,,,
+2015-10-06,2015.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,85.22258916,,,,,,,,,,
+2015-10-06,2015.0,10.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,24.28763889,,,,,,,,,,
+2015-10-06,2015.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,8.13275661,,,,,,,,
+2015-10-07,2015.0,10.0,YPFB,Crédito Extraordinario,,,24.7878863,,,,,,,,
+2015-10-20,2015.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,86.27230945,,20.41529448,,,,,,,,
+2015-10-20,2015.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,78.86646521,,,,,,,,,,
+2015-10-20,2015.0,10.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,14.21409932,,,,,,,,,,
+2015-10-20,2015.0,10.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,5.19573194,,,,,,,,,,
+2015-10-30,2015.0,10.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.06755088,,,,,,,,,,
+2015-11-09,2015.0,11.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,57.16393548,,,,,,,,,,
+2015-11-13,2015.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,104.00474877,,,,,,,,,,
+2015-11-13,2015.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.28674601,,,,,,,,
+2015-11-16,2015.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,167.671792,,,,,,,,,,
+2015-11-19,2015.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,4.0215101,,,,,,,,
+2015-11-30,2015.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,93.00760529,,,,,,,,,,
+2015-12-16,2015.0,12.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,15.00332581,,,,,,,,,,
+2015-12-18,2015.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,124.97597216,,,,,,,,,,
+2015-12-21,2015.0,12.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2015-12-22,2015.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,70.098428,,,,,,,,,,
+2015-12-23,2015.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,76.45897017,,,,,,,,,,
+2015-12-28,2015.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.64832463,,,,,,,,
+2016-02-04,2016.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,,3.86040112,,,,,,,,
+2016-03-14,2016.0,3.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,57.727466,,,,,,,,,,
+2016-03-16,2016.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,93.96696,,,,,,,,,,
+2016-03-16,2016.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,54.2604,,,,,,,,,,
+2016-03-22,2016.0,3.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,75.26382271,,,,,,,,,,
+2016-03-31,2016.0,3.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,3.73720228,,,,,,,,,,
+2016-03-31,2016.0,3.0,YPFB,Planta de propileno y polipropileno - Tarija,,,,,,,,,,,
+2016-04-07,2016.0,4.0,YPFB,Crédito Extraordinario,,174.15376787,24.787886259999986,,,,,,,,
+2016-04-07,2016.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,140.03182542,,,,,,,,,,
+2016-04-07,2016.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,22.05709869,,,,,,,,,,
+2016-04-07,2016.0,4.0,ENDE,Planta solar Yunchará - Tarija,,,,,,,,,,,
+2016-04-21,2016.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,77.38536837000001,,,,,,,,,,
+2016-04-22,2016.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,24.36121063,,,,,,,,
+2016-04-27,2016.0,4.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",120.0,,,,,,,,,,
+2016-05-05,2016.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,1503.303268,,,,,,,,,,
+2016-05-06,2016.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,426.517677,,,,,,,,,,
+2016-05-09,2016.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,1426.184639,,,,,,,,,,
+2016-05-13,2016.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,63.63003633,,,,,,,,,,
+2016-05-13,2016.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.75145138,,,,,,,,
+2016-05-30,2016.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,8.91596854,,,,,,,,
+2016-05-30,2016.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.81544335,,,,,,,,
+2016-06-07,2016.0,6.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,3.02424451,,,,,,,,,,
+2016-06-20,2016.0,6.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2016-06-24,2016.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.32921186,,,,,,,,
+2016-06-27,2016.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.6628552,,,,,,,,
+2016-06-30,2016.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,1.35775633,,,,,,,,
+2016-07-05,2016.0,7.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,44.9228856,,,,,,,,,,
+2016-07-06,2016.0,7.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,107.05699901,,,,,,,,,,
+2016-07-27,2016.0,7.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,73.84972742,,,,,,,,,,
+2016-07-27,2016.0,7.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,5.02251195,,,,,,,,,,
+2016-08-02,2016.0,8.0,ENDE,Proyecto Hidroeléctrico Miguillas,188.252602,,,,,,,,,,
+2016-08-10,2016.0,8.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",136.35,,,,,,,,,,
+2016-08-29,2016.0,8.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.7619464,,,,,,,,,,
+2016-08-31,2016.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,13.16678898,,,,,,,,
+2016-09-22,2016.0,9.0,ENDE,Línea de transmisión Warnes - Las Brechas,169.771101,,,,,,,,,iii,
+2016-09-22,2016.0,9.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,114.56717329,,,,,,,,,,
+2016-09-28,2016.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,3.27391766,,,,,,,,
+2016-09-30,2016.0,9.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,30.0,,,,,,,,,,
+2016-10-04,2016.0,10.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),361.452357,,,,,,,,,,
+2016-10-06,2016.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,8.15503814,,,,,,,,
+2016-10-07,2016.0,10.0,YPFB,Crédito Extraordinario,,174.15376787,23.9026046,,,,,,,,
+2016-10-24,2016.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,26.36953116,,,,,,,,
+2016-10-28,2016.0,10.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,987.12337,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.99377168,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,12.08144758,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,68.12387893,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.52071913,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,5.06688,,,,,,,,,,
+2016-11-10,2016.0,11.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,59.69865598,,,,,,,,,,
+2016-11-10,2016.0,11.0,ENDE,Línea de transmisión San José - Santibáñez,67.707157,,,,,,,,,,
+2016-11-14,2016.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.82033736,,,,,,,,
+2016-11-21,2016.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,8.76347294,,,,,,,,
+2016-12-05,2016.0,12.0,ENDE,Planta solar Yunchará - Tarija,0.0,,,,,,,,,,
+2016-12-07,2016.0,12.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,10.0,,,,,,,,,,
+2016-12-19,2016.0,12.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2016-12-20,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,49.89887315,,,,,,,,,,
+2016-12-20,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,4.96906082,,,,,,,,,,
+2016-12-21,2016.0,12.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,20.0,,,,,,,,,,
+2016-12-22,2016.0,12.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,,,,,,,,,
+2016-12-23,2016.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,,1.03953712,,,,,,,,
+2016-12-27,2016.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.6628552,,,,,,,,
+2016-12-29,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,1.85929347,,,,,,,,,,
+2016-12-29,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,37.49193083,,,,,,,,,,
+2016-12-30,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,0.37220688,,,,,,,,,,
+2016-12-30,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,39.33792459,,,,,,,,,,
+2016-12-30,2016.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,40.84489245,,,,,,,,,,
+2017-01-09,2017.0,1.0,ENDE,Línea de transmisión Anillo energético del Sur,56.14010744,,,,,,,,,,
+2017-01-11,2017.0,1.0,ENDE,Planta solar Yunchará - Tarija,17.4,,,,,,,,,,
+2017-01-13,2017.0,1.0,ENDE,Planta Solar Uyuni - Potosí,156.6,,,,,,,,,,
+2017-01-16,2017.0,1.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),582.640871,,,,,,,,,,
+2017-02-06,2017.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,,6.80228124,,,,,,,,
+2017-02-10,2017.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,20.0,,,,,,,,,,
+2017-02-10,2017.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,20.0,,,,,,,,,,
+2017-03-03,2017.0,3.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,46.77870145,,,,,,,,,,
+2017-03-16,2017.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,,2.32917574,,,,,,,,
+2017-03-16,2017.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,,1.45025374,,,,,,,,
+2017-04-07,2017.0,4.0,YPFB,Crédito Extraordinario,,174.15376787,,,,,,,,,
+2017-04-07,2017.0,4.0,YPFB,Crédito Extraordinario,,,22.89154527,,,,,,,,
+2017-04-07,2017.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,28.38910487,,,,,,,,
+2017-04-07,2017.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,,2.03966803,,,,,,,,
+2017-04-07,2017.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,,0.29296116,,,,,,,,
+2017-05-05,2017.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,,19.96679049,,,,,,,,
+2017-05-08,2017.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,12.48984539,,,,,,,,
+2017-05-09,2017.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,18.94250514,,,,,,,,
+2017-05-15,2017.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.80141018,,,,,,,,
+2017-05-15,2017.0,5.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,,,,,,,,,
+2017-05-29,2017.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,8.99725001,,,,,,,,
+2017-05-29,2017.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.81321536,,,,,,,,
+2017-05-29,2017.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,,,,,,,,,
+2017-06-07,2017.0,6.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,2.3654882,,,,,,,,,,
+2017-06-14,2017.0,6.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,994.098721,,,,,,,,,,
+2017-06-14,2017.0,6.0,ENDE,Planta Solar Uyuni - Potosí,72.384001,,,,,,,,,,
+2017-06-19,2017.0,6.0,YPFB,Proyectos de Refinación,,,4.459,,,,,,,,
+2017-06-20,2017.0,6.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",111.17,,,,,,,,,,
+2017-06-20,2017.0,6.0,ENDE,Planta solar Yunchará - Tarija,38.306202,,,,,,,,,,
+2017-06-26,2017.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.32831236,,,,,,,,
+2017-06-26,2017.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.63191066,,,,,,,,
+2017-06-30,2017.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.47662116,1.48237789,,,,,,,961626.24,961626.24
+2017-07-11,2017.0,7.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,605.665056,,,,,,,,,,
+2017-07-11,2017.0,7.0,ENDE,Línea de transmisión Warnes - Las Brechas,34.24454252,,,,,,,,,,
+2017-07-26,2017.0,7.0,EASBA,Contrato de Crédito Extraordinario SANO 184/2011 y Adenda,17.562186,,,,,,,,,,
+2017-08-01,2017.0,8.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,0.96162624,,,,,,,,,
+2017-08-31,2017.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,13.13081415,,,,,,,,
+2017-09-07,2017.0,9.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",181.190964,,,,,,,,,,
+2017-09-13,2017.0,9.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,69.58007097,,,,,,,,,,
+2017-09-13,2017.0,9.0,ENDE,Proyecto Hidroeléctrico Miguillas,459.906973,,,,,,,,,,
+2017-09-15,2017.0,9.0,ENDE,Línea de transmisión San José - Santibáñez,47.9307248,,,,,,,,,,
+2017-09-15,2017.0,9.0,ENDE,Línea de transmisión Anillo energético del Sur,68.40855877,,,,,,,,,,
+2017-09-20,2017.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,657.373135,,,,,,,,,,
+2017-09-20,2017.0,9.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,20.00444201,,,,,,,,,,
+2017-09-27,2017.0,9.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,321.451139,,,,,,,,,,
+2017-09-28,2017.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,3.26497253,,,,,,,,
+2017-10-06,2017.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,,,,,,,,,
+2017-10-06,2017.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,8.13275661,,,,,,,,
+2017-10-09,2017.0,10.0,YPFB,Crédito Extraordinario,,174.15376787,22.13204135,,,,,,,,
+2017-10-10,2017.0,10.0,ENDE,Planta solar Yunchará - Tarija,9.830506,,,,,,,,,,
+2017-10-23,2017.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,28.96398091,,,,,,,,
+2017-10-25,2017.0,10.0,ENDE,Planta Solar Uyuni - Potosí,261.696002,,,,,,,,,,
+2017-11-08,2017.0,11.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,33.69066871,,,,,,,,,,
+2017-11-13,2017.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.83126782,,,,,,,,
+2017-11-20,2017.0,11.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,150.0,,,,,,,,,,
+2017-11-20,2017.0,11.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,79.38743492,,,,,,,,,,
+2017-11-20,2017.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,11.61652547,,,,,,,,
+2017-11-22,2017.0,11.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,120.0,,,,,,,,,,
+2017-11-22,2017.0,11.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,130.0,,,,,,,,,,
+2017-11-23,2017.0,11.0,ENDE,Línea de transmisión Anillo energético del Sur,154.16355299,,,,,,,,,,
+2017-12-04,2017.0,12.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,9.8141009,,,,,,,,,,
+2017-12-18,2017.0,12.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2017-12-22,2017.0,12.0,ENDE,Proyecto Hidroeléctrico Miguillas,103.28852,,,,,,,,,,
+2017-12-22,2017.0,12.0,ENDE,Línea de transmisión Warnes - Las Brechas,42.80456061,,,,,,,,,,
+2017-12-22,2017.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,62.21734664,,,,,,,,,,
+2017-12-22,2017.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,,2.00125242,,,,,,,,
+2017-12-26,2017.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.6628552,,,,,,,,
+2017-12-28,2017.0,12.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,129.949545,,,,,,,,,,
+2018-01-11,2018.0,1.0,ENDE,Planta solar Yunchará - Tarija,,,0.53752919,,,,,,,,
+2018-01-15,2018.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,,3.40281497,,,,,,,,
+2018-01-25,2018.0,1.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),127.130282,,,,,,,,,,
+2018-02-05,2018.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,,9.81939227,,,,,,,,
+2018-02-14,2018.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,,,3.53450593,,,,,,,,
+2018-02-23,2018.0,2.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,400.0,,,,,,,,,,
+2018-03-16,2018.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,,3.94283151,,,,,,,,
+2018-03-16,2018.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,,2.3992821,,,,,,,,
+2018-03-19,2018.0,3.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,280.0,,,,,,,,,,
+2018-03-21,2018.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,28.36731837,,,,,,,,,,
+2018-03-21,2018.0,3.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,210.0,,,,,,,,,,
+2018-04-09,2018.0,4.0,YPFB,Crédito Extraordinario,,174.15376787,21.13065714,,,,,,,,
+2018-04-09,2018.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,,3.8706927,,,,,,,,
+2018-04-09,2018.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,,0.8145410999999996,,,,,,,,
+2018-04-11,2018.0,4.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",40.0,,,,,,,,,,
+2018-04-20,2018.0,4.0,ENDE,Planta Solar Uyuni - Potosí,21.85828931,,,,,,,,,,
+2018-04-23,2018.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,28.80570779,,,,,,,,
+2018-05-03,2018.0,5.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,10.92556273,,,,,,,,,,
+2018-05-07,2018.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,29.08285644,,,,,,,,
+2018-05-07,2018.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,,21.90631826,,,,,,,,
+2018-05-09,2018.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,32.09703313,,,,,,,,
+2018-05-14,2018.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.80141018,,,,,,,,
+2018-05-17,2018.0,5.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,0.24256673,,,,,,,,,,
+2018-05-28,2018.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.8132153599999999,,,,,,,,
+2018-05-28,2018.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,8.99725001,,,,,,,,
+2018-06-14,2018.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,,,7.07978165,,,,,,,,
+2018-06-19,2018.0,6.0,YPFB,Proyectos de Refinación,,,4.459,,,,,,,,
+2018-06-20,2018.0,6.0,ENDE,Proyecto Hidroeléctrico Miguillas,133.41765099,,,,,,,,,,
+2018-06-25,2018.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.31517988,,,,,,,,
+2018-06-26,2018.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.63191066,,,,,,,,
+2018-06-27,2018.0,6.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,350.0,,,,,,,,,,
+2018-06-27,2018.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,74.889834,,,,,,,,,,
+2018-07-02,2018.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,1.15913156,,,,,,,,
+2018-07-09,2018.0,7.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),692.720308,,,,,,,,,,
+2018-07-09,2018.0,7.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,182.893521,,,,,,,,,,
+2018-07-25,2018.0,7.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,145.841445,,,,,,,,,,
+2018-08-08,2018.0,8.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,6.9424495,,,,,,,,,,
+2018-08-16,2018.0,8.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",71.915195,,,,,,,,,,
+2018-08-22,2018.0,8.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,28.34902078,,,,,,,,,,
+2018-08-22,2018.0,8.0,ENDE,Línea de transmisión Anillo energético del Sur,82.03857074,,,,,,,,,,
+2018-08-31,2018.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,12.25542653,,,,,,,,
+2018-09-19,2018.0,9.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,10.798041,,,,,,,,,,
+2018-09-20,2018.0,9.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,218.830849,,,,,,,,,,
+2018-09-20,2018.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,11.19725573,,,,,,,,
+2018-09-28,2018.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.20070536,3.26497253,,,,,,,,
+2018-10-05,2018.0,10.0,ENDE,Proyecto fotovoltaico Oruro,3.453648,,,,,287.01158625,,,,,
+2018-10-08,2018.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,7.59057285,,,3.453648,,,,,
+2018-10-08,2018.0,10.0,YPFB,Crédito Extraordinario,,174.15376787,20.36147798,,,,,,,,
+2018-10-22,2018.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,27.99851489,,,,,,,,
+2018-10-30,2018.0,10.0,ENDE,Línea de transmisión San José - Santibáñez,18.76414366,,,,,,0,0.0,,,
+2018-11-13,2018.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.83126782,,,,,,,,
+2018-11-19,2018.0,11.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,50.0,,,,,,,,,,
+2018-11-19,2018.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,18.58949352,,,,,,,,
+2018-12-10,2018.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,27.30779452,,,,,,,,
+2018-12-10,2018.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,1.20508148,,,,,,,,
+2018-12-19,2018.0,12.0,YPFB,Proyectos de Refinación,,,4.4835,,,,,,,,
+2018-12-24,2018.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,,3.32949543,,,,,,,,
+2018-12-26,2018.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.6628552,,,,,,,,
+2018-12-27,2018.0,12.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",2.894922,,,,,,,,,,
+2019-01-11,2019.0,1.0,ENDE,Planta solar Yunchará - Tarija,,,0.85052083,,,,,,,,
+2019-01-11,2019.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,41.919335,,,,,,,,,,
+2019-01-11,2019.0,1.0,ENDE,Proyecto hidroeléctrico Ivirizu,238.332682,,,,,,,,,,
+2019-01-14,2019.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,,6.73035143,,,,,,,,
+2019-01-15,2019.0,1.0,ENDE,Construcción parque eólico Warnes,45.57387,,,,,,,,,,
+2019-01-15,2019.0,1.0,ENDE,Construcción parque eólico El Dorado,90.692352,,,,,,,,,,
+2019-01-15,2019.0,1.0,ENDE,Construcción parque eólico San Julián,58.190181,,,,,,,,,,
+2019-01-18,2019.0,1.0,ENDE,Línea de transmisión Anillo energético del Sur,55.23679444,,,,,,,,,,
+2019-01-18,2019.0,1.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,13.67890667,,,,,,,,,,
+2019-02-04,2019.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,,12.52388369,,,,,,,,
+2019-02-11,2019.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,,20.79670312,2.11673563,,,,,,,,
+2019-02-14,2019.0,2.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,156.0,,,,,,,,,,
+2019-03-08,2019.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,54.63212425,,,,,,,,,,
+2019-03-08,2019.0,3.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,5.94657534,,,,,,,,,,
+2019-03-18,2019.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,,4.5422202,,,,,,,,
+2019-03-18,2019.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,,3.27395532,,,,,,,,
+2019-03-21,2019.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,30.13153256,,,,,,,,,,
+2019-04-07,2019.0,4.0,YPFB,Crédito Extraordinario,,174.15376787,19.36976912,,,,,,,,
+2019-04-07,2019.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,,6.40117227,,,,,,,,
+2019-04-07,2019.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,,1.22361148,,,,,,,,
+2019-04-22,2019.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,26.88532734,,,,,,,,
+2019-04-22,2019.0,4.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,50.0,,,,,,,,,,
+2019-04-22,2019.0,4.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,50.0,,,,,,,,,,
+2019-04-22,2019.0,4.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,150.0,,,,,,,,,,
+2019-05-06,2019.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,37.11816608,,,,,,,,
+2019-05-06,2019.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,,33.57822187,,,,,,,,
+2019-05-09,2019.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,39.51298622,,,,,,,,
+2019-05-13,2019.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.8014102,,,,,,,,
+2019-05-14,2019.0,5.0,ENDE,Línea de transmisión San José - Santibáñez,12.8371349,,,,,,,,,,
+2019-05-28,2019.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.81321536,,,,,,,,
+2019-05-28,2019.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.60000001,8.99725001,,,,,,,,
+2019-06-10,2019.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,3.27095417,,,,,,,,
+2019-06-10,2019.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,0.14434583,,,,,,,,
+2019-06-14,2019.0,6.0,EASBA,Contrato de Crédito Extraordinario SANO 379/2012 ,,,2.16110417,,,,,,,,
+2019-06-19,2019.0,6.0,YPFB,Proyectos de Refinación,,35.0,4.459,,,,,,,,
+2019-06-24,2019.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.30204738,,,,,,,,
+2019-06-25,2019.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),774.188317,,,,,,,,,,
+2019-06-26,2019.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.68070495,5.63191066,,,,,,,,
+2019-06-27,2019.0,6.0,ENDE,Proyecto hidroeléctrico Ivirizu,216.013362,,,,,,,,,,
+2019-06-27,2019.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,,1.51504372,,,,,,,,
+2019-07-01,2019.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.407933569999999,1.17976819,,,,,,,,
+2019-07-08,2019.0,7.0,ENDE,Proyecto fotovoltaico Oruro,32.337182,,,,,,,,,,
+2019-08-13,2019.0,8.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,9.66021853,,,,,,,,,,
+2019-08-31,2019.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,11.38003892,,,,,,,,
+2019-09-20,2019.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,14.85690107,,,,,,,,
+2019-09-30,2019.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.20070536,3.13437363,,,,,,,,
+2019-09-30,2019.0,9.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,19.57627507,,,,,,,,,,
+2019-10-03,2019.0,10.0,ENDE,Línea de transmisión Warnes - Las Brechas,32.85463416,,,,,,,,,,
+2019-10-03,2019.0,10.0,ENDE,Línea de transmisión Anillo energético del Sur,60.778382840000006,,,,,,,,,,
+2019-10-07,2019.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,,0.1471499,,,,,,,,
+2019-10-07,2019.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,7.04838908,,,,,,,,
+2019-10-07,2019.0,10.0,YPFB,Crédito Extraordinario,,174.15376787,18.59091471,,,,,,,,
+2019-10-17,2019.0,10.0,ENDE,Proyecto hidroeléctrico Ivirizu,223.241519,,,,,,,,,,
+2019-10-22,2019.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,26.06758285,,,,,,,,
+2019-11-08,2019.0,11.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,25.0,,,,,,,,,,
+2019-11-08,2019.0,11.0,ENDE,Planta piloto geotérmica Laguna Colorada,51.91748,,,,,,,,,,
+2019-11-08,2019.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,148.87601,,,,,,,,,,
+2019-11-13,2019.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.83126782,,,,,,,,
+2019-11-19,2019.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,19.80721555,,,,,,,,
+2019-11-21,2019.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,,1.23453009,,,,,,,,
+2019-12-10,2019.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,3.15736939,,,,,,,,
+2019-12-10,2019.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,0.13933339,,,,,,,,
+2019-12-19,2019.0,12.0,YPFB,Proyectos de Refinación,,35.0,4.33405,,,,,,,,
+2019-12-23,2019.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,,3.64623365,,,,,,,,
+2019-12-26,2019.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.68070495,5.47409336,,,,,,,,
+2019-12-27,2019.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),500.500777,,,,,,,,,,
+2020-01-13,2020.0,1.0,ENDE,Planta solar Yunchará - Tarija,,,0.85052083,,,,,,,,
+2020-01-13,2020.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,0.67768032,,,,,,,,
+2020-01-13,2020.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,,6.80750512,,,,,,,,
+2020-01-16,2020.0,1.0,ENDE,Construcción parque eólico San Julián,,,0.77287875,,,,,,,,
+2020-01-16,2020.0,1.0,ENDE,Construcción parque eólico Warnes,,,0.6053096099999999,,,,,,,,
+2020-01-16,2020.0,1.0,ENDE,Construcción parque eólico El Dorado,,,1.20457078,,,,,,,,
+2020-02-04,2020.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,13.1254,,,,,,,,
+2020-03-16,2020.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,,3.96806838,,,,,,,,
+2020-03-16,2020.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,,5.46359059,,,,,,,,
+2020-04-07,2020.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,,7.81883185,,,,,,,,
+2020-04-07,2020.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,,1.29965284,,,,,,,,
+2020-04-07,2020.0,4.0,YPFB,Crédito Extraordinario,,174.15376787,,,,,,,,,
+2020-04-07,2020.0,4.0,YPFB,Crédito Extraordinario,,,17.70563308,,,,,,,,
+2020-04-22,2020.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,25.10211677,,,,,,,,
+2020-05-05,2020.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,,38.99786621,,,,,,,,
+2020-05-06,2020.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,37.6455835,,,,,,,,
+2020-05-11,2020.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,40.66322743,,,,,,,,
+2020-05-13,2020.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.81136274,,,,,,,,
+2020-05-21,2020.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,18.251847390000002,,,,,,,,,
+2020-05-21,2020.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,,5.5233383300000005,,,,,,,,
+2020-05-28,2020.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,,0.76108046,,,,,,,,
+2020-05-28,2020.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,,,,,,,,,
+2020-05-28,2020.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,8.42044,,,,,,,,
+2020-05-28,2020.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.60000001,,,,,,,,,
+2020-06-10,2020.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,,,,,,,,,
+2020-06-10,2020.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,,3.02581232,,,,,,,,
+2020-06-10,2020.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.3596153899999999,,,,,,,,,
+2020-06-10,2020.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.13352783,,,,,,,,
+2020-06-19,2020.0,6.0,YPFB,Proyectos de Refinación,,35.0,,,,,,,,,
+2020-06-19,2020.0,6.0,YPFB,Proyectos de Refinación,,,4.1846,,,,,,,,
+2020-06-24,2020.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,,,,,,,,,
+2020-06-24,2020.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,,0.28970643,,,,,,,,
+2020-06-25,2020.0,6.0,ENDE,Construcción parque eólico El Dorado,93.815873,,,,,,,,,,
+2020-06-25,2020.0,6.0,ENDE,Construcción parque eólico San Julián,65.208749,,,,,,,,,,
+2020-06-25,2020.0,6.0,ENDE,Construcción parque eólico Warnes,26.565153,,,,,,,,,,
+2020-06-26,2020.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,,,,,,,,,
+2020-06-26,2020.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.2853315300000006,,,,,,,,
+2020-06-29,2020.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,,2.54029667,,,,,,,,
+2020-06-30,2020.0,6.0,ENDE,Línea de transmisión Warnes - Las Brechas,7.68946156,,,,,,,,,,
+2020-06-30,2020.0,6.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,3.0784868100000002,,,,,,,,,,
+2020-06-30,2020.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,,,,,,,,,
+2020-06-30,2020.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,,1.09200039,,,,,,,,
+2020-08-31,2020.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,,,,,,,,,
+2020-08-31,2020.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,,10.533431199999999,,,,,,,,
+2020-09-21,2020.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,22.51984441,,,,,,,,
+2020-09-28,2020.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,,3.0120042400000004,,,,,,,,
+2020-09-28,2020.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.200705359999999,,,,,,,,,
+2020-10-05,2020.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,,0.465758,,,,,,,,
+2020-10-06,2020.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,,,,,,,,,
+2020-10-06,2020.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,,6.5240305,,,,,,,,
+2020-10-07,2020.0,10.0,YPFB,Crédito Extraordinario,,174.15376787,,,,,,,,,
+2020-10-07,2020.0,10.0,YPFB,Crédito Extraordinario,,,16.82035141,,,,,,,,
+2020-10-22,2020.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.84139958,,,,,,,,,
+2020-10-22,2020.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,24.136650760000002,,,,,,,,
+2020-11-13,2020.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,,,,,,,,,
+2020-11-13,2020.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.83126782,,,,,,,,
+2020-11-19,2020.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,65.42712712,,,,,,,,,
+2020-11-19,2020.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,,21.78450721,,,,,,,,
+2020-11-26,2020.0,11.0,ENDE,Construcción Planta geotérmica Laguna Colorada,5.0,,,,,,,,,,
+2020-11-26,2020.0,11.0,ENDE,Proyecto fotovoltaico Oruro,22.761387170000003,,,,,,,,,,
+2020-12-10,2020.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,,,,,,,,,
+2020-12-10,2020.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),,,2.89425528,,,,,,,,
+2020-12-10,2020.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.3596153899999999,,,,,,,,,
+2020-12-10,2020.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.12772227,,,,,,,,
+2020-12-21,2020.0,12.0,YPFB,Proyectos de Refinación,,35.0,,,,,,,,,
+2020-12-21,2020.0,12.0,YPFB,Proyectos de Refinación,,,4.03515,,,,,,,,
+2020-12-22,2020.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,,3.72320581,,,,,,,,
+2020-12-28,2020.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,,,,,,,,,
+2020-12-28,2020.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,,5.096569690000001,,,,,,,,
+2020-12-30,2020.0,12.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,173.868977,,,,,,,,,,
+2020-12-30,2020.0,12.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,200.0,,,,,,,,,,
+2021-01-11,2021.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.42728547,,,,,,,,,
+2021-01-11,2021.0,1.0,ENDE,Planta solar Yunchará - Tarija,,,0.8528510300000001,,,,,,,,
+2021-01-11,2021.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,1.24974998,,,,,,,,
+2021-01-13,2021.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.98289972,,,,,,,,,
+2021-01-13,2021.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,,6.82615582,,,,,,,,
+2021-01-18,2021.0,1.0,ENDE,Construcción parque eólico El Dorado,,,1.90771132,,,,,,,,
+2021-01-18,2021.0,1.0,ENDE,Construcción parque eólico San Julián,,,1.26143538,,,,,,,,
+2021-01-18,2021.0,1.0,ENDE,Construcción parque eólico Warnes,,,0.80513665,,,,,,,,
+2021-02-03,2021.0,2.0,ENDE,Proyecto hidroeléctrico Ivirizu,479.312933,,,,,,,,,,
+2021-03-16,2021.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,,5.76,,,,,,,,
+2021-03-16,2021.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,,4.13,,,,,,,,
+2021-04-07,2021.0,4.0,YPFB,Crédito Extraordinario,,,7.40153543,,,,,,,,
+2021-04-07,2021.0,4.0,YPFB,Crédito Extraordinario,,,8.44645745,,,,,,,,
+2021-04-07,2021.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,,1.3,,,,,,,,
+2021-04-07,2021.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,,8.19,,,,,,,,
+2021-04-22,2021.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.04456622,,,,,,,,
+2021-05-05,2021.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,,39.80831468,,,,,,,,
+2021-05-06,2021.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,37.5427267,,,,,,,,
+2021-05-10,2021.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,,41.37462256,,,,,,,,
+2021-05-13,2021.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.7413631900000013,,,,,,,,
+2021-05-21,2021.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,18.25184736,1.42121051,,,,,,,,
+2021-05-26,2021.0,5.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,232.784059,,,,,,,,,,
+2021-05-28,2021.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.70478665,,,,,,,,
+2021-06-10,2021.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,2.74760209,,,,,,,,
+2021-06-10,2021.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,0.1212505,,,,,,,,
+2021-06-19,2021.0,6.0,YPFB,Proyectos de Refinación,,35.0,3.86446667,,,,,,,,
+2021-06-24,2021.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.27578238,,,,,,,,
+2021-06-26,2021.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.68070495,4.88098922,,,,,,,,
+2021-06-27,2021.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,,2.92598977,,,,,,,,
+2021-06-30,2021.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.99826539,,,,,,,,
+2021-09-01,2021.0,9.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,9.62926371,,,,,,,,
+2021-09-20,2021.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,27.8610881,,,,,,,,
+2021-09-29,2021.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.20070536,2.87317582,,,,,,,,
+2021-10-05,2021.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,,0.71779439,,,,,,,,
+2021-10-06,2021.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.929200019999996,5.964021519999999,,,,,,,,
+2021-10-07,2021.0,10.0,YPFB,Crédito Extraordinario,,,15.93506976,,,,,,,,
+2021-10-22,2021.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.17118468,,,,,,,,
+2021-10-28,2021.0,10.0,ENDE,Proyecto Hidroeléctrico Miguillas,57.902368,,,,,,,,,,
+2021-11-15,2021.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.43615187,,,,,,,,
+2021-11-26,2021.0,11.0,ENDE,Construcción Planta geotérmica Laguna Colorada,,,0.09631944,,,,,,,,
+2021-11-30,2021.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,67.83972579,20.9065553,,,,,,,,
+2021-12-03,2021.0,12.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,2.30245481000042,,,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,1.53935012,0.1314605,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,3.74649327,0.31995052,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,4.20745696,0.35931686,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,12.25809229,1.04684108,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,9.05822275,0.77357222,,,,,,,,
+2021-12-10,2021.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.3596153899999999,0.11611115,,,,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,,
+2021-12-19,2021.0,12.0,YPFB,Proyectos de Refinación,,35.0,3.73625,,,,,,,,
+2021-12-22,2021.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,11.18219741,3.71303311,,,,,,,,
+2021-12-26,2021.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.68070495,4.71904598,,,,,,,,
+2022-01-11,2022.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.4272854699999997,0.8190200699999999,,,,,,,,
+2022-01-11,2022.0,1.0,ENDE,Construcción Planta geotérmica Laguna Colorada,,,,,,,,,,,
+2022-01-11,2022.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,1.2463353700000002,,,,,,,,
+2022-01-13,2022.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.982899720000002,6.555375300000001,,,,,,,,
+2022-01-17,2022.0,1.0,ENDE,Construcción parque eólico San Julián,,,1.63897773,,,Para confirmar fechas de vencimientos,,,,,
+2022-01-17,2022.0,1.0,ENDE,Construcción parque eólico El Dorado,,,2.4506279899999996,,,,,,,,
+2022-01-17,2022.0,1.0,ENDE,Construcción parque eólico Warnes,,,0.9581464999999999,,,,,,,,
+2022-01-21,2022.0,1.0,ENDE,Proyecto hidroeléctrico Ivirizu,96.449141,,,,,,,,,,
+2022-02-04,2022.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,12.075368,,,,,,,,
+2022-02-16,2022.0,2.0,ENDE,Planta piloto geotérmica Laguna Colorada,45.868825,,,,,,,,,,
+2022-03-16,2022.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,17.43853536,5.79044145,,,,,,,,
+2022-03-16,2022.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,12.48083501,4.14424394,,,,,,,,
+2022-04-07,2022.0,4.0,YPFB,Crédito Extraordinario,,,15.84799287,,,,,,,,
+2022-04-07,2022.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,24.67191171,8.19227403,,,,,,,,
+2022-04-07,2022.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,3.9033498,1.2961018800000002,,,,,,,,
+2022-04-22,2022.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.05328488,,,,,,,,
+2022-05-05,2022.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,125.12536488,41.54770303,,,,,476.0,,,
+2022-05-06,2022.0,5.0,ENDE,Proyecto Hidroeléctrico Miguillas,110.87095,,,,,,,,,,
+2022-05-06,2022.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,37.54272673,,,,,,,,
+2022-05-09,2022.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,129.08183434,42.861443789999996,,,,,,,,
+2022-05-13,2022.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,27.45528958,1.62126916,,,,,,,,
+2022-05-18,2022.0,5.0,ENDE,Proyecto hidroeléctrico Ivirizu,407.414765,,,,,,,,,,
+2022-05-23,2022.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,18.251847390000002,1.30277631,,,,,,,,
+2022-05-28,2022.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.60000001,7.19780002,,,,,,,,
+2022-05-28,2022.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.65057229,,,,,,,,
+2022-06-10,2022.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,0.10970283,,,,,,,,
+2022-06-10,2022.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,2.48592517,,,,,,,,
+2022-06-20,2022.0,6.0,YPFB,Proyectos de Refinación,,35.0,3.5672,,,,,,,,
+2022-06-24,2022.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.2626499,,,,,,,,
+2022-06-26,2022.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.68070495,4.50552851,,,,,,,,
+2022-06-27,2022.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,16.024959,5.7467506,,,,,,,,
+2022-06-30,2022.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.90751399,,,,,,,,
+2022-08-31,2022.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,8.75387611,,,,,,,,
+2022-09-06,2022.0,9.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),183.58902,,,,,,,,,,
+2022-09-20,2022.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,34.36894595,,,,,,,,
+2022-09-28,2022.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.200705359999999,2.7425769099999995,,,,,,,,
+2022-10-05,2022.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,2.16860064,0.75987766,,,,,,,,
+2022-10-06,2022.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,5.42183775,,,,,,,,
+2022-10-07,2022.0,10.0,YPFB,Crédito Extraordinario,,,15.935069749999997,,,,,,,,
+2022-10-23,2022.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.18242066,,,,,,,,
+2022-11-14,2022.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,,1.58709876,,,,,,,,
+2022-11-21,2022.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,72.6602018799999,21.518790489999997,,,,,,,,
+2022-11-21,2022.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,,4.30812134,,,,,,,,
+2022-11-28,2022.0,11.0,ENDE,Construcción Planta geotérmica Laguna Colorada,,,0.09631944,,,,,,,,
+2022-12-12,2022.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,2.36802703,,,,,,,,
+2022-12-12,2022.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.35961539,0.10450004,,,,,,,,
+2022-12-19,2022.0,12.0,YPFB,Proyectos de Refinación,,35.0,3.43735,,,,,,,,
+2022-12-22,2022.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,11.18219741,3.5645118,,,,,,,,
+2022-12-27,2022.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.6807049499999,3.724694,,,,,,,,
+2023-01-11,2023.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.42728547,0.78751929,,,,,,,,
+2023-01-11,2023.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,1.7954743899999999,,,,,,,,
+2023-01-13,2023.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.98289972,6.30324548,,,,,,,,
+2023-01-16,2023.0,1.0,ENDE,Construcción parque eólico San Julián,,,1.63897773,,,,,,,,
+2023-01-16,2023.0,1.0,ENDE,Construcción parque eólico El Dorado,,,2.45062799,,,,,,,,
+2023-01-16,2023.0,1.0,ENDE,Construcción parque eólico Warnes,,,0.9581465,,,,,,,,
+2023-02-06,2023.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,11.55035201,,,,,,,,
+2023-03-16,2023.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,12.48083501,3.97847418,,,,,,,,
+2023-03-16,2023.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,17.43853536,5.55882379,,,,,,,,
+2023-04-10,2023.0,4.0,YPFB,Crédito Extraordinario,,,15.847992869999999,,,,,,,,
+2023-04-10,2023.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,3.9033498,1.2442578,,,,,,,,
+2023-04-11,2023.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,24.67191171,7.864583059999999,,,,,,,,
+2023-04-24,2023.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.055740829999998,,,,,,,,
+2023-05-03,2023.0,5.0,ENDE,Proyecto hidroeléctrico Ivirizu,249.96473,,,,,,,,,,
+2023-05-05,2023.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,125.12536468,39.88579540999999,,,,,,,,
+2023-05-08,2023.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,,37.54272673,,,,,,,,
+2023-05-09,2023.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,129.08183431999998,41.14698606,,,,,,,,
+2023-05-15,2023.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.5011751599999998,,,,,,,,
+2023-05-22,2023.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,18.25184739,1.1843421,,,,,,,,
+2023-05-28,2023.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.6,6.59798334,,,,,,,,
+2023-05-28,2023.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.59635794,,,,,,,,
+2023-06-09,2023.0,6.0,ENDE,Proyecto Hidroeléctrico Miguillas,150.0,,,,,,,,,,
+2023-06-09,2023.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),160.030705,,,,,,,,,,
+2023-06-12,2023.0,6.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.3596153899999999,0.09815517,,,,,,,,
+2023-06-12,2023.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,2.22424883,,,,,,,,
+2023-06-14,2023.0,6.0,ENDE,Proyecto hidroeléctrico Ivirizu,342.552572,,,,,,,,,,
+2023-06-19,2023.0,6.0,YPFB,Proyectos de Refinación,,35.0,3.26993333,,,,,,,,
+2023-06-23,2023.0,6.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase II (Producción),,187.00826305,256.01507788,,,,,,,,
+2023-06-26,2023.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,4.13006778,,,,,,,,
+2023-06-26,2023.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.2495174,,,,,,,,
+2023-06-27,2023.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,16.024959,5.53390799,,,,,,,,
+2023-06-30,2023.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.816762,,,,,,,,
+2023-07-07,2023.0,7.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),449.966209,,,,,,,,,,
+2023-08-31,2023.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,7.8784884900000005,,,,,,,,
+2023-09-06,2023.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,336.005144,,,,,,,,,,
+2023-09-06,2023.0,9.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase III (Producción),,,5.73697947,,,,,,,,
+2023-09-20,2023.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,,42.90484275,,,,,,,,
+2023-09-28,2023.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.200705359999999,2.61197802,,,,,,,,
+2023-10-05,2023.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,2.1686,0.7317340400000001,,,,,,,,
+2023-10-06,2023.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,4.8796539800000005,,,,,,,,
+2023-10-09,2023.0,10.0,YPFB,Crédito Extraordinario,,,15.93506975,,,,,,,,
+2023-10-26,2023.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.182420660000002,,,,,,,,
+2023-11-13,2023.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.46501424,,,,,,,,
+2023-11-20,2023.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,79.47838370000001,22.12122116,,,,,,,,
+2023-11-21,2023.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,,1.83533801,,,,,,,,
+2023-11-27,2023.0,11.0,ENDE,Construcción Planta geotérmica Laguna Colorada,,,0.09631944,,,,,,,,
+2023-12-11,2023.0,12.0,YLB,Proyecto Desarrollo Integral de la Salmuera del Salar de Uyuni Planta Industrial Fase I,,30.80961539,2.1049129300000002,,,,,,,,
+2023-12-11,2023.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,,0.09288892,,,,,,,,
+2023-12-11,2023.0,12.0,YLB,Proyecto Implementación Planta Piloto de Baterías de Litio en Bolivia Fase III (Industrialización),,1.3596153899999999,,,,,,,,,
+2023-12-17,2023.0,12.0,YPFB,Proyectos de Refinación,,35.0,3.13845,,,,,,,,
+2023-12-21,2023.0,12.0,ENDE,Proyecto Hidroeléctrico Miguillas,190.0,,,,,,,,,,
+2023-12-22,2023.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,11.18219741,3.41599046,,,,,,,,
+2023-12-26,2023.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.6807049499999,3.96399862,,,,,,,,
+2024-01-11,2024.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.42728547,0.75601852,,,,,,,,
+2024-01-11,2024.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,1.85556256,,,,,,,,
+2024-01-15,2024.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.98289972,6.05111567,,,,,,,,
+2024-01-16,2024.0,1.0,ENDE,Construcción parque eólico San Julián,,,1.63897773,,,,,,,,
+2024-01-16,2024.0,1.0,ENDE,Construcción parque eólico El Dorado,,,2.45062799,,,,,,,,
+2024-01-16,2024.0,1.0,ENDE,Construcción parque eólico Warnes,,,0.9581465,,,,,,,,
+2024-02-05,2024.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,11.02533601,,,,,,,,
+2024-03-18,2024.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,12.48083501,3.82315019,,,,,,,,
+2024-03-18,2024.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,17.43853536,5.3418012,,,,,,,,
+2024-04-08,2024.0,4.0,YPFB,Crédito Extraordinario,,,15.93506975,,,,,,,,
+2024-04-08,2024.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,24.67191171,7.55754112,,,,,,,,
+2024-04-08,2024.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,3.9033498,1.1956806100000001,,,,,,,,
+2024-04-22,2024.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.182420660000002,,,,,,,,
+2024-05-06,2024.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,125.12536468,38.32861025,,,,,,,,
+2024-05-06,2024.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,113.06394748000001,37.6455835,,,,,,,,
+2024-05-09,2024.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,129.08183431999998,39.540562619999996,,,,,,,,
+2024-05-13,2024.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.3887114299999999,,,,,,,,
+2024-05-21,2024.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,18.251847390000002,1.06882818,,,,,,,,
+2024-05-28,2024.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.60000001,,,,,,,,,
+2024-05-28,2024.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.5436289,,,,,,,,
+2024-05-28,2024.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,,6.0146,,,,,,,,
+2024-06-19,2024.0,6.0,YPFB,Proyectos de Refinación,,35.0,2.989,,,,,,,,
+2024-06-24,2024.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.23703253,,,,,,,,
+2024-06-27,2024.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,3.77523682,,,,,,,,
+2024-06-27,2024.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,16.024959,5.335643650000001,,,,,,,,
+2024-07-01,2024.0,7.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.72800027,,,,,,,,
+2024-09-02,2024.0,9.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,7.02228746,,,,,,,,
+2024-09-04,2024.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,434.716061,,,,,,,,,,
+2024-09-04,2024.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,83.66763737000001,55.77754051,,,,,,,,
+2024-09-30,2024.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.200705359999999,2.48817742,,,,,,,,
+2024-09-30,2024.0,9.0,ENDE,Construcción parque eólico Warnes II,28.362059,,,,,,,,,,
+2024-10-07,2024.0,10.0,YPFB,Crédito Extraordinario,,,15.51272453,,,,,,,,
+2024-10-07,2024.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,4.34935368,,,,,,,,
+2024-10-07,2024.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,2.16860064,0.7055180799999999,,,,,,,,
+2024-10-11,2024.0,10.0,YPFB,Crédito Extraordinario,,,0.42234521999999997,,,,,,,,
+2024-10-22,2024.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.182420660000002,,,,,,,,
+2024-11-01,2024.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,152.255685,,,,,,,,,,
+2024-11-13,2024.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.727650760000001,1.34292974,,,,,,,,
+2024-11-19,2024.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,95.77627346,24.63787811,,,,,,,,
+2024-11-21,2024.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,4.213678730000001,1.84035631,,,,,,,,
+2024-11-26,2024.0,11.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,0.09658333,,,,,,,,
+2024-12-19,2024.0,12.0,YPFB,Proyectos de Refinación,,35.0,2.83955,,,,,,,,
+2024-12-23,2024.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,11.18219741,3.27642112,,,,,,,,
+2024-12-26,2024.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,3.5864749400000004,,,,,,,,
+2025-01-13,2025.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.42728547,0.72650273,,,,,,,,
+2025-01-13,2025.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,5.5882255999999995,1.86064628,,,,,,,,
+2025-01-13,2025.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.98289972,5.81487348,,,,,,,,
+2025-01-16,2025.0,1.0,ENDE,Construcción parque eólico San Julián,,4.935957220000001,1.64346809,,,,,,,,
+2025-01-16,2025.0,1.0,ENDE,Construcción parque eólico El Dorado,,7.380329,2.45734204,,,,,,,,
+2025-01-16,2025.0,1.0,ENDE,Construcción parque eólico Warnes,,2.88556092,0.96077155,,,,,,,,
+2025-02-04,2025.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,10.529088,,,,,,,,
+2025-02-10,2025.0,2.0,EASBA,Contrato de Crédito Extraordinario SANO 400/2013,,,5.0,,,,,,,,
+2025-03-17,2025.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,17.43853536,5.09558847,,,,,,,,
+2025-03-17,2025.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,12.48083501,3.6469346600000003,,,,,,,,
+2025-03-17,2025.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,11.91851568,0.013325950000000001,,,,,,,,
+2025-03-17,2025.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,5.18315832,0.009537440000000001,,,,,,,,
+2025-04-07,2025.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,24.67191171,7.20920113,,,,,,,,
+2025-04-07,2025.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,3.9033498,1.14056965,,,,,,,,
+2025-04-07,2025.0,4.0,YPFB,Crédito Extraordinario,,,15.847992869999999,,,,,,,,
+2025-04-22,2025.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.055740829999998,,,,,,,,
+2025-05-05,2025.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,125.12536468,36.561979130000005,,,,,,,,
+2025-05-06,2025.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,113.06394748000001,36.041017659999994,,,,,,,,
+2025-05-09,2025.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,129.08183431999998,37.71807055,,,,,,,,
+2025-05-13,2025.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.26098712,,,,,,,,
+2025-05-28,2025.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.6,5.39835,,,,,,,,
+2025-05-28,2025.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.290788,0.487929,,,,,,,,
+2025-06-20,2025.0,6.0,YPFB,Proyectos de Refinación,,35.0,2.6754,,,,,,,,
+2025-06-24,2025.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.22325241,,,,,,,,
+2025-06-26,2025.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,3.37914637,,,,,,,,
+2025-06-27,2025.0,6.0,ENDE,Proyecto Complementario Ciclos Combinados Planta termoeléctrica Warnes,,16.024959,5.108222759999999,,,,,,,,
+2025-06-30,2025.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.6352598,,,,,,,,
+2025-06-30,2025.0,6.0,ENDE,Construcción parque eólico Warnes II,65.965237,,,,,,,,,,
+2025-09-01,2025.0,9.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,6.12771326,,,,,,,,
+2025-09-16,2025.0,9.0,ENDE,Construcción parque eólico Warnes II,,,0.41408606,,,,,,,,
+2025-09-22,2025.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,83.66763737000001,61.28096653,,,,,,,,
+2025-09-29,2025.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.200705359999999,2.35078023,,,,,,,,
+2025-10-06,2025.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,3.82455137,,,,,,,,
+2025-10-06,2025.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,2.16860064,0.6754468100000001,,,,,,,,
+2025-10-07,2025.0,10.0,YPFB,Crédito Extraordinario,,,15.93506975,,,,,,,,
+2025-10-22,2025.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,,23.182420660000002,,,,,,,,
+2025-11-13,2025.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.22084522,,,,,,,,
+2025-11-19,2025.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,95.77627346,25.44190287,,,,,,,,
+2025-11-21,2025.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,4.213678730000001,1.7588655800000002,,,,,,,,
+2025-11-26,2025.0,11.0,ENDE,Construcción Planta geotérmica Laguna Colorada,,,0.09631944,,,,,,,,
+2025-12-19,2025.0,12.0,YPFB,Proyectos de Refinación,,35.0,2.54065,,,,,,,,
+2025-12-22,2025.0,12.0,ENDE,Línea de transmisión San José - Santibáñez,,11.18219741,3.11894782,,,,,,,,
+2025-12-30,2025.0,12.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,3.20895128,,,,,,,,
+2026-01-12,2026.0,1.0,ENDE,Planta solar Yunchará - Tarija,,2.4272854699999997,0.69301697,,,,,,,,
+2026-01-12,2026.0,1.0,ENDE,Planta piloto geotérmica Laguna Colorada,,5.5882255999999995,1.7813400499999996,,,,,,,,
+2026-01-13,2026.0,1.0,ENDE,Planta Solar Uyuni - Potosí,,18.98289972,5.546856020000001,,,,,,,,
+2026-01-16,2026.0,1.0,ENDE,Construcción parque eólico Warnes,,2.88556092,0.91982064,,,,,,,,
+2026-01-16,2026.0,1.0,ENDE,Construcción parque eólico San Julián,,4.9359572,1.5734186200000002,,,,,,,,
+2026-01-16,2026.0,1.0,ENDE,Construcción parque eólico El Dorado,,7.380329,2.35260287,,,,,,,,
+2026-02-04,2026.0,2.0,ENDE,"Proyecto Hidroeléctrico San José, Líneas de Transmisión y Subestaciones Asociadas",,41.76,9.97530401,,,,,,,,
+2026-03-16,2026.0,3.0,ENDE,Línea de transmisión La Bélgica - Los Troncos,,12.23401797,3.40297366,,,,,,,,
+2026-03-16,2026.0,3.0,ENDE,Línea de transmisión Warnes - Las Brechas,,16.870987,4.692777509999999,,,,,,,,
+2026-04-07,2026.0,4.0,YPFB,Crédito Extraordinario,,174.15376788999998,15.847992869999995,,,,,,,,
+2026-04-07,2026.0,4.0,ENDE,Línea de transmisión Anillo energético del Sur,,24.671911709999996,6.881510179999999,,,,,,,,
+2026-04-07,2026.0,4.0,ENDE,Línea de transmisión Juana Azurduy de Padilla,,3.9033498,1.08872558,,,,,,,,
+2026-04-22,2026.0,4.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.93733516,23.055740829999998,,,,,,,,
+2026-05-05,2026.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Entre Ríos,,125.12536468,34.90007099,,,,,,,,
+2026-05-06,2026.0,5.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,113.06394748000001,34.5393086,,,,,,,,
+2026-05-11,2026.0,5.0,ENDE,Ciclos combinados planta termoeléctrica del Sur,,129.08183431999998,36.0036128,,,,,,,,
+2026-05-13,2026.0,5.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.1408931100000002,,,,,,,,
+2026-05-21,2026.0,5.0,YLB,Implementación Centro de Investigación Desarrollo y Pilotaje CIDYP La Palca,,14.60147792,11.081304939999999,,,,,,,,
+2026-05-28,2026.0,5.0,ENDE,Proyecto de Generación Termoeléctrica Warnes,,69.60000001,4.79853333,,,,,,,,
+2026-05-28,2026.0,5.0,ENDE,Proyecto Adición Cuarta Unidad Termoeléctrica del Sur,,6.29078767,0.43371486,,,,,,,,
+2026-06-19,2026.0,6.0,YPFB,Proyectos de Refinación,,35.0,2.3781333399999998,,,,,,,,
+2026-06-24,2026.0,6.0,ENDE,Proyecto Suministro de Energía Eléctrica al Centro Minero Huanuni,,1.47188608,0.21011992000000002,,,,,,,,
+2026-06-26,2026.0,6.0,YPFB,Proyecto Planta de Separación de Líquidos Gran Chaco - Tarija,,38.680704950000006,3.00368564,,,,,,,,
+2026-06-29,2026.0,6.0,ENDE,Ciclos combinados planta termoeléctrica Warnes,,16.024959,4.89538015,,,,,,,,
+2026-06-30,2026.0,6.0,ENDE,Proyecto Plan de Emergencia de Abastecimiento de Electricidad al SIN,,10.40793357,0.54450838,,,,,,,,
+2026-08-31,2026.0,8.0,ENDE,Proyecto Plan Inmediato de Adición de Potencia Empresa Subsidiaria Valle Hermoso,,82.22819034,5.25232566,,,,,,,,
+2026-09-14,2026.0,9.0,ENDE,Construcción parque eólico Warnes II,,,1.37717852,,,,,,,,
+2026-09-21,2026.0,9.0,ENDE,Proyecto hidroeléctrico Ivirizu,,83.66763737,59.85582776,,,,,,,,
+2026-09-28,2026.0,9.0,ENDE,Proyecto Línea de Transmisión 230kV Chaco Tarija,,9.20070536,2.22018132,,,,,,,,
+2026-10-05,2026.0,10.0,ENDE,Proyecto fotovoltaico Oruro,,2.16860064,0.64730319,,,,,,,,
+2026-10-06,2026.0,10.0,ENDE,Proyecto Planta Termoeléctrica del Sur,,50.92920002,3.25310266,,,,,,,,
+2026-10-07,2026.0,10.0,YPFB,Crédito Extraordinario,,174.15376789,15.04978812,,,,,,,,
+2026-10-22,2026.0,10.0,YPFB,Proyecto Construcción Planta de Urea y Amoniaco Carrasco - Cochabamba,,197.93733516,22.21648651,,,,,,,,
+2026-11-03,2026.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,818.16151111,,,,,,,,,,
+2026-11-13,2026.0,11.0,YPFB,Planta de Separación de Líquidos Gran Chaco-Tarija-Carlos Villegas Quiroga,,13.72764479,1.0987607,,,,,,,,
+2026-11-19,2026.0,11.0,ENDE,Proyecto Hidroeléctrico Miguillas,,138.83740562,24.646159530000002,,,,,,,,
+2026-11-23,2026.0,11.0,EBIH,Planta de Tuberías y Accesorios para Redes de Gas Natural - El Alto,,4.21367873,1.68239317,,,,,,,,
+2026-11-26,2026.0,11.0,ENDE,Planta piloto geotérmica Laguna Colorada,,,0.09331944,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+,,,,,0.0,,,,,,,,,,
