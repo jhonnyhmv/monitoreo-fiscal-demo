@@ -255,8 +255,8 @@ ul.task-list li input[type="checkbox"] {
 </table>
 
 </div>
-<div class="cut-nota-tabla">Información preliminar sujeta a revisión.
-La cuenta en UFV se presenta separadamente.</div>
+<div class="cut-nota-tabla">Nota: CCF = Cuenta Corriente Fiscal.
+.</div>
 
 </div>
   </div>
@@ -4189,39 +4189,20 @@ return Plotly;
 
     const series = {diaria: puntos, mensual: cierres(7), anual: cierres(4)};
 
-    function anchosBarras(registros, maxDias) {
-      const fechas = registros.map(punto => Date.parse(punto.fecha));
-      return new Map(registros.map((punto, i) => {
-        const antes = i > 0 ? fechas[i] - fechas[i - 1] : Infinity;
-        const despues = i + 1 < fechas.length ? fechas[i + 1] - fechas[i] : Infinity;
-        return [punto.fecha, Math.min(maxDias * unDia, 0.8 * antes, 0.8 * despues)];
-      }));
-    }
-    const anchos = {mensual: anchosBarras(series.mensual, 18), anual: anchosBarras(series.anual, 150)};
-
     function traza(registros, nombre, modo, esProgramado) {
-      const base = {
+      return {
+        type: "scatter",
         x: registros.map(punto => punto.fecha),
         y: registros.map(punto => punto.saldo),
         customdata: registros.map(punto => [punto.estado.toLowerCase(), punto.comentario]),
-        hovertemplate: "<b>Fecha:</b> %{x|%d/%m/%Y}<br><b>Saldo %{customdata[0]}:</b> " +
-          "%{y:,.2f} MM Bs%{customdata[1]}<extra></extra>"
-      };
-      if (modo !== "diaria") {
-        return {
-          ...base, type: "bar", name: nombre,
-          width: registros.map(punto => anchos[modo].get(punto.fecha)),
-          marker: {color: esProgramado ? "#D8C5A6" : color}
-        };
-      }
-      return {
-        ...base, type: "scatter",
-        mode: "lines",
+        mode: modo === "diaria" ? "lines" : "lines+markers",
         name: nombre,
         line: {color, width: esProgramado ? 2 : 1.7, dash: esProgramado ? "dot" : "solid"},
         marker: {size: 5, color},
         fill: "tozeroy",
-        fillcolor: esProgramado ? "rgba(181,138,56,0.10)" : "rgba(152,120,67,0.75)"
+        fillcolor: esProgramado ? "rgba(181,138,56,0.10)" : "rgba(152,120,67,0.75)",
+        hovertemplate: "<b>Fecha:</b> %{x|%d/%m/%Y}<br><b>Saldo %{customdata[0]}:</b> " +
+          "%{y:,.2f} MM Bs%{customdata[1]}<extra></extra>"
       };
     }
 
@@ -4232,8 +4213,7 @@ return Plotly;
       const resultado = [traza(ejecutados, "Ejecutado", modo, false)];
 
       if (programados.length) {
-        const datosProgramados = modo === "diaria" ? [...ejecutados.slice(-1), ...programados] : programados;
-        resultado.push(traza(datosProgramados, "Programado", modo, true));
+        resultado.push(traza([...ejecutados.slice(-1), ...programados], "Programado", modo, true));
       }
       return resultado;
     }
@@ -4282,7 +4262,6 @@ return Plotly;
       actualizando = true;
       try {
         await Plotly.relayout(grafico, {"xaxis.autorange": false, "xaxis.range": rango});
-        await actualizarEtiquetas();
         sincronizarFechas();
         periodo.value = seleccion;
         mensaje.textContent = "";
@@ -4298,44 +4277,6 @@ return Plotly;
     let modoActivo = "diaria";
     let actualizando = false;
     let cargandoExcel;
-    function etiquetasFecha(modo, rango, ancho) {
-      const [inicio, fin] = rango.map(fechaPlotly);
-      const dia = 86400000;
-      const meses = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
-      const capacidad = Math.max(1, Math.floor((ancho - 100) / 44));
-      const fechas = [];
-      const diarias = modo === "diaria" && fin - inicio <= 60 * dia;
-      let fecha = new Date(inicio);
-      fecha.setUTCHours(0, 0, 0, 0);
-      if (!diarias) fecha.setUTCDate(1);
-      if (modo === "anual") fecha.setUTCMonth(0);
-      while (+fecha <= fin) {
-        fechas.push(Math.max(inicio, +fecha));
-        if (diarias) fecha.setUTCDate(fecha.getUTCDate() + 1);
-        else fecha.setUTCMonth(fecha.getUTCMonth() + (modo === "anual" ? 12 : 1));
-      }
-      const paso = Math.max(1, Math.ceil(fechas.length / capacidad));
-      const visibles = fechas.filter((_, i) => (fechas.length - 1 - i) % paso === 0);
-      return {
-        tickmode: "array", tickangle: modo === "anual" ? 0 : -90, automargin: true,
-        tickvals: visibles.map(t => new Date(t).toISOString()),
-        ticktext: visibles.map(t => {
-          const d = new Date(t);
-          const anio = String(d.getUTCFullYear());
-          if (modo === "anual") return anio;
-          const mes = meses[d.getUTCMonth()];
-          return diarias ? d.getUTCDate() + "-" + mes + "-" + anio.slice(-2) : mes + "-" + anio.slice(-2);
-        })
-      };
-    }
-
-    function actualizarEtiquetas() {
-      const eje = etiquetasFecha(modoActivo, rangoVisible(), panel.clientWidth);
-      return Plotly.relayout(grafico, Object.fromEntries(
-        Object.entries(eje).map(([clave, valor]) => ["xaxis." + clave, valor])
-      ));
-    }
-
     const layoutInicial = {
       ...layout,
       width: panel.clientWidth,
@@ -4343,7 +4284,6 @@ return Plotly;
       autosize: false,
       xaxis: {
         ...layout.xaxis,
-        ...etiquetasFecha(modoActivo, layout.xaxis.range, panel.clientWidth),
         rangeslider: {...layout.xaxis.rangeslider, autorange: false, range: rangoCompleto}
       }
     };
@@ -4377,7 +4317,7 @@ return Plotly;
         const nuevoAncho = panel.clientWidth;
         if (nuevoAncho > 0 && nuevoAncho !== ancho) {
           ancho = nuevoAncho;
-          Plotly.relayout(grafico, {width: ancho}).then(actualizarEtiquetas);
+          Plotly.relayout(grafico, {width: ancho});
         }
       }
 
@@ -4394,7 +4334,6 @@ return Plotly;
       grafico.on("plotly_relayout", cambios => {
         if (!actualizando && Object.keys(cambios).some(clave => clave.startsWith("xaxis.range") || clave === "xaxis.autorange")) {
           sincronizarFechas();
-          actualizarEtiquetas();
           mensaje.textContent = "";
         }
       });
@@ -4428,9 +4367,8 @@ return Plotly;
         try {
           await Plotly.react(grafico, trazas(nuevoModo), {
             ...layoutInicial,
-            barmode: "overlay",
             width: panel.clientWidth,
-            xaxis: {...layoutInicial.xaxis, ...etiquetasFecha(nuevoModo, rango, panel.clientWidth), autorange: false, range: rango}
+            xaxis: {...layoutInicial.xaxis, autorange: false, range: rango}
           }, opciones);
           modoActivo = nuevoModo;
         } catch (error) {
@@ -4625,11 +4563,11 @@ return Plotly;
 La programación de diciembre de 2026 contempla como financiamiento la emisión de títulos del TGN por Bs 1.300 millones y el rollover del FPAH por Bs 3.100 millones.
 </li>
 <li>
-Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6.560 millones, así queda en saldo cero. Sin embargo, tendría dificultades para iniciar sus pagos a inicios de enero de 2027, como el pago de sueldos y de deuda interna.
+Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 4.773 millones, así queda en saldo cero. Sin embargo, tendría dificultades para iniciar sus pagos a inicios de enero de 2027, como el pago de sueldos y de deuda interna.
 </li>
 </ul>
 </div>
-<div id="8be0323e" class="cell" data-execution_count="2">
+<div id="b405a119" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div class="pagos-monitor" id="pagos-monitor-MN">
   <div id="pagos-raiz-MN"></div>
@@ -4756,7 +4694,7 @@ Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6
 .pagos-tabla-controles { display: flex; gap: 8px; margin-bottom: 10px; }
 .pagos-tabla-controles input { flex: 1; }
 .pagos-tabla-controles select { width: 160px; }
-.cut-mn-detalle-scroll { width: 100%; max-height: 350px; overflow: auto; }
+.pagos-tabla-scroll { width: 100%; max-height: 350px; overflow: auto; }
 .pagos-tabla { width: 100%; border-collapse: collapse; font-size: 12px; }
 .pagos-tabla th {
   position: sticky; top: 0; z-index: 1; padding: 10px 9px;
@@ -4789,25 +4727,14 @@ Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6
   .pagos-cabecera h2 { font-size: 19px !important; }
   .pagos-tabla-controles { flex-wrap: wrap; }
 }
-/* Tabla y ranking comparten el ancho disponible y mantienen legibles los nombres largos. */
-/* El cuadro ocupa todo el espacio hasta el separador del ranking. */
-.cut-mn-detalle-layout {display:flex;align-items:flex-start;gap:16px;width:100%}
-.cut-mn-detalle-layout > .cut-mn-detalle-scroll {display:block;flex:57 1 0%;width:auto!important;max-width:none!important;min-width:0;max-height:520px;overflow:auto}
-.cut-mn-detalle-layout > aside {flex:43 1 0%;min-width:0}
-.cut-mn-detalle-layout .pagos-tabla {display:table;width:100%!important;max-width:none!important;table-layout:fixed;font-size:17px;margin:0}
-.cut-mn-detalle-layout .pagos-tabla :is(th,td):nth-child(n) {min-width:0;width:auto;white-space:normal;overflow-wrap:anywhere;font-size:inherit;padding:9px 6px}
-.cut-mn-detalle-layout .pagos-tabla th:nth-child(4) {width:28%}
-.cut-mn-detalle-layout .pagos-tabla :is(th,td):first-child {white-space:nowrap}
-.pagos-panel-tabla h3 {font-size:24px !important}
-.pagos-panel-tabla .pagos-sub,.pagos-panel-tabla :is(input,select) {font-size:16px}
-.pagos-panel-tabla [data-area=totaldetalle] {font-size:22px}
-.pagos-ranking {min-width:0;border-left:1px solid #e4dcd2;padding-left:18px}
-.pagos-ranking [data-area=ranking] {max-height:520px;overflow:auto}
-.pagos-ranking-fila {display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 5ch;align-items:center;gap:10px;padding:8px 0;font-size:18px;color:#3e2c1e;overflow-wrap:anywhere}
-.pagos-ranking-fila i {height:17px;background:#987843;display:block}
-.pagos-ranking-fila strong {text-align:right;font-variant-numeric:tabular-nums}
-@media(max-width:1100px){.cut-mn-detalle-layout{display:block}.cut-mn-detalle-layout > aside{margin-top:16px}.pagos-ranking{border:0;padding:0}}
-@media(max-width:650px){.cut-mn-detalle-layout .pagos-tabla{min-width:650px}}
+.pagos-comparacion {display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px}
+.pagos-ranking {min-width:0;border-left:1px solid #e4dcd2;padding-left:16px}
+.pagos-ranking h3 {font-size:21px;color:#3e2c1e}
+.pagos-ranking [data-area=ranking] {max-height:350px;overflow:auto}
+.pagos-ranking-fila {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;align-items:center;gap:9px;padding:5px 0;font-size:16px;color:#3e2c1e;overflow-wrap:anywhere}
+.pagos-ranking-fila i {height:13px;background:#987843;display:block}
+.pagos-comparacion .pagos-tabla {font-size:14px}
+@media(max-width:1000px){.pagos-comparacion{grid-template-columns:1fr}.pagos-ranking{border:0;padding:0}}
 </style>
 
 <script>
@@ -4830,7 +4757,7 @@ Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6
   ];
   const paleta = ["#E8DCC7", "#C9AC7C", "#A27B45", "#79502E", "#3E2C1E"];
   const formato = new Intl.NumberFormat("es-BO", {
-    minimumFractionDigits: 0, maximumFractionDigits: 0
+    minimumFractionDigits: 1, maximumFractionDigits: 1
   });
   const numero = valor => formato.format(valor / 1e6);
   const seguro = valor => String(valor).replace(/[&<>"']/g, caracter => ({
@@ -4940,7 +4867,7 @@ Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6
             <option value="monto">Mayor monto</option>
           </select>
         </div>
-        <div class="cut-mn-detalle-layout"><div class="cut-mn-detalle-scroll">
+        <div class="pagos-comparacion"><div class="pagos-tabla-scroll">
           
 <table class="pagos-tabla caption-top" data-quarto-postprocess="true">
 <thead>
@@ -5160,7 +5087,7 @@ Para cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 6
     $("[data-area='escala']").innerHTML = paleta.map(color =>
       `<div class="pagos-escala-item" style="background:${color}"></div>`
     ).join("");
-
+    
     // Dibujar / actualizar el gráfico Plotly con los mismos filtros.
     actualizarGrafico(sumas, mes);
 
