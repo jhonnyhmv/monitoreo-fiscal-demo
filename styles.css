@@ -2532,3 +2532,55 @@ body {
     flex-wrap: nowrap;
   }
 }
+
+/* CUT MN: dar mayor longitud y grosor a las barras del detalle de pagos. */
+@media (min-width: 1001px) {
+  #pagos-monitor-MN .pagos-comparacion {
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+  }
+}
+#pagos-monitor-MN .pagos-ranking-fila {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) max-content;
+  column-gap: 10px;
+  min-height: 36px;
+}
+#pagos-monitor-MN .pagos-ranking-fila i {
+  height: 22px;
+}
+#pagos-monitor-MN .pagos-ranking-fila strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* La tabla de CUT MN ocupa todo el espacio hasta el ranking. */
+#pagos-monitor-MN .pagos-comparacion > :first-child,
+#pagos-monitor-MN .pagos-comparacion .pagos-tabla-scroll {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  justify-self: stretch;
+  box-sizing: border-box;
+}
+#pagos-monitor-MN .pagos-comparacion .pagos-tabla {
+  display: table;
+  width: 100% !important;
+  max-width: none;
+  min-width: 0;
+  table-layout: fixed;
+}
+#pagos-monitor-MN .pagos-comparacion .pagos-tabla :is(th, td) {
+  min-width: 0;
+  width: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(1) {width:14%}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(2) {width:14%}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(3) {width:18%}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(4) {width:30%}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(5) {width:14%}
+#pagos-monitor-MN .pagos-tabla thead th:nth-child(6) {width:10%}
+@media (max-width: 640px) {
+  #pagos-monitor-MN .pagos-comparacion .pagos-tabla {min-width: 610px}
+}
