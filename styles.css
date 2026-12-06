@@ -2584,3 +2584,45 @@ body {
 @media (max-width: 640px) {
   #pagos-monitor-MN .pagos-comparacion .pagos-tabla {min-width: 610px}
 }
+
+/* CUT MN y CUT ME: ancho del detalle de pagos en las tres versiones del calendario. */
+:is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla
+:is(.cut-mn-detalle-layout, .mn-pagos-fila, .pagos-comparacion) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 57fr) minmax(0, 43fr) !important;
+  gap: 16px;
+  align-items: start;
+  width: 100% !important;
+}
+:is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla
+:is(.cut-mn-detalle-layout, .mn-pagos-fila, .pagos-comparacion) > :first-child {
+  grid-column: 1;
+  justify-self: stretch !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  overflow-x: auto;
+}
+:is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla table.pagos-tabla {
+  display: table !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 620px !important;
+  table-layout: auto !important;
+}
+:is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla
+.pagos-tabla :is(th,td):nth-child(n) {
+  min-width: 0;
+  overflow-wrap: normal;
+}
+:is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla
+.pagos-tabla :is(th,td):is(:first-child,:nth-child(5),:last-child) {
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  :is(#pagos-monitor-MN, #pagos-monitor-ME) .pagos-panel-tabla
+  :is(.cut-mn-detalle-layout, .mn-pagos-fila, .pagos-comparacion) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
