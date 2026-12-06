@@ -2626,3 +2626,35 @@ body {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+
+/* Distribucion del detalle de pagos en CUT MN y CUT ME. */
+[id^="pagos-monitor-"] .cut-pagos-columnas {
+  display: grid;
+  grid-template-columns: minmax(0, 57fr) minmax(0, 43fr);
+  gap: 16px;
+  align-items: start;
+  inline-size: 100%;
+}
+[id^="pagos-monitor-"] .cut-pagos-columnas > * {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: none;
+}
+[id^="pagos-monitor-"] .cut-pagos-columnas > .cut-pagos-grafico-detalle {
+  margin: 0;
+  border: 0;
+  border-inline-start: 1px solid #e4dcd2;
+  padding: 0 0 0 16px;
+}
+@media (max-width: 1100px) {
+  [id^="pagos-monitor-"] .cut-pagos-columnas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  [id^="pagos-monitor-"] .cut-pagos-columnas > .cut-pagos-grafico-detalle {
+    padding: 14px 0 0;
+    border-inline-start: 0;
+    border-block-start: 1px solid #e4dcd2;
+  }
+}
