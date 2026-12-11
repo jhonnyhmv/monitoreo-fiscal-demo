@@ -4203,7 +4203,7 @@ return Plotly;
 }));</script>
 <script>
 (() => {
-  const opciones = {responsive: false, displaylogo: false, displayModeBar: true};
+  const opciones = {responsive: false, displaylogo: false, displayModeBar: "hover"};
 
   function iniciar() {
     const datos = document.getElementById("cut-me-datos");
@@ -4304,8 +4304,8 @@ return Plotly;
     }
 
     function rangoVisible() {
-      const eje = grafico.layout.xaxis;
-      if (eje.autorange || !eje.range) return [...rangoCompleto];
+      const eje = grafico._fullLayout?.xaxis || grafico.layout.xaxis;
+      if (!eje.range) return [...rangoCompleto];
       return [...eje.range].sort((a, b) => fechaPlotly(a) - fechaPlotly(b));
     }
 
@@ -4359,7 +4359,7 @@ return Plotly;
       const [inicio, fin] = rango.map(fechaPlotly);
       const dia = 86400000;
       const meses = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
-      const capacidad = Math.max(1, Math.floor((ancho - 100) / 44));
+      const capacidad = Math.max(1, Math.floor((ancho - 100) / 24));
       const fechas = [];
       const diarias = modo === "diaria" && fin - inicio <= 60 * dia;
       let fecha = new Date(inicio);
@@ -4381,16 +4381,35 @@ return Plotly;
           const anio = String(d.getUTCFullYear());
           if (modo === "anual") return anio;
           const mes = meses[d.getUTCMonth()];
-          return diarias ? d.getUTCDate() + "-" + mes + "-" + anio.slice(-2) : mes + "-" + anio.slice(-2);
+          return diarias ? d.getUTCDate() + "-" + mes + "-" + anio.slice(-2) : mes + "-" + anio;
         })
       };
     }
 
-    function actualizarEtiquetas() {
-      const eje = etiquetasFecha(modoActivo, rangoVisible(), panel.clientWidth);
-      return Plotly.relayout(grafico, Object.fromEntries(
+    function escalaVisible(modo, rango) {
+      const [inicio, fin] = rango.map(fechaPlotly);
+      const valores = series[modo].filter(p => {
+        const x = fechaPlotly(p.fecha);
+        const mitad = modo === "diaria" ? 0 : (anchos[modo].get(p.fecha) || 0) / 2;
+        return x + mitad >= inicio && x - mitad <= fin;
+      }).map(p => p.saldo).filter(Number.isFinite);
+      if (!valores.length) return {};
+      const minimo = Math.min(0, ...valores);
+      const maximo = Math.max(0, ...valores);
+      const margen = (maximo - minimo || 1) * 0.08;
+      return {autorange: false, range: [minimo < 0 ? minimo - margen : 0, maximo + margen]};
+    }
+
+    function actualizarEtiquetas(ajustarY = true) {
+      const rango = rangoVisible();
+      const eje = etiquetasFecha(modoActivo, rango, panel.clientWidth);
+      const cambios = Object.fromEntries(
         Object.entries(eje).map(([clave, valor]) => ["xaxis." + clave, valor])
-      ));
+      );
+      if (ajustarY) Object.entries(escalaVisible(modoActivo, rango)).forEach(([clave, valor]) => {
+        cambios["yaxis." + clave] = valor;
+      });
+      return Plotly.relayout(grafico, cambios);
     }
 
     const layoutInicial = {
@@ -4398,6 +4417,8 @@ return Plotly;
       width: panel.clientWidth,
       height: panel.clientHeight,
       autosize: false,
+      dragmode: "zoom",
+      yaxis: {...layout.yaxis, fixedrange: false, ...escalaVisible(modoActivo, layout.xaxis.range)},
       xaxis: {
         ...layout.xaxis,
         ...etiquetasFecha(modoActivo, layout.xaxis.range, panel.clientWidth),
@@ -4434,7 +4455,7 @@ return Plotly;
         const nuevoAncho = panel.clientWidth;
         if (nuevoAncho > 0 && nuevoAncho !== ancho) {
           ancho = nuevoAncho;
-          Plotly.relayout(grafico, {width: ancho}).then(actualizarEtiquetas);
+          Plotly.relayout(grafico, {width: ancho}).then(() => actualizarEtiquetas(false));
         }
       }
 
@@ -4448,12 +4469,19 @@ return Plotly;
       descargar.disabled = false;
 
       sincronizarFechas();
+      let ajustePendiente;
       grafico.on("plotly_relayout", cambios => {
-        if (!actualizando && Object.keys(cambios).some(clave => clave.startsWith("xaxis.range") || clave === "xaxis.autorange")) {
-          sincronizarFechas();
-          actualizarEtiquetas();
-          mensaje.textContent = "";
-        }
+        if (actualizando || !Object.keys(cambios).some(clave => clave.startsWith("xaxis.range") || clave === "xaxis.autorange")) return;
+        cancelAnimationFrame(ajustePendiente);
+        ajustePendiente = requestAnimationFrame(async () => {
+          if (actualizando) return;
+          actualizando = true;
+          try {
+            await actualizarEtiquetas();
+            sincronizarFechas();
+            mensaje.textContent = "";
+          } finally { actualizando = false; }
+        });
       });
 
       periodo.addEventListener("change", () => {
@@ -4487,9 +4515,11 @@ return Plotly;
             ...layoutInicial,
             barmode: "overlay",
             width: panel.clientWidth,
+            yaxis: {...layoutInicial.yaxis, ...escalaVisible(nuevoModo, rango)},
             xaxis: {...layoutInicial.xaxis, ...etiquetasFecha(nuevoModo, rango, panel.clientWidth), autorange: false, range: rango}
           }, opciones);
           modoActivo = nuevoModo;
+          await actualizarEtiquetas();
         } catch (error) {
           frecuencia.value = modoActivo;
           mensaje.textContent = "No se pudo cambiar la frecuencia.";
@@ -4632,6 +4662,10 @@ return Plotly;
     <a class="dropdown-item" href="./deuda-privados.html">
  <span class="dropdown-text">Créditos del Sector Privado al TGN</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./deuda-flotante.html">
+ <span class="dropdown-text">Deuda flotante</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -4691,7 +4725,7 @@ La programación de diciembre de 2026 no contempla ningun desembolso de deuda ex
 </li>
 </ul>
 </div>
-<div id="39ffe9dc" class="cell" data-execution_count="2">
+<div id="74957191" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div class="pagos-monitor" id="pagos-monitor-ME">
   <div id="pagos-raiz-ME"></div>

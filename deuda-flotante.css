@@ -1,0 +1,25 @@
+#df-panel {font-family:Arial,sans-serif;color:#3e2c1e;background:#f2f0ea;padding:16px;border-radius:8px;}
+#df-panel .df-head {display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;}
+#df-panel h2 {font-size:24px;font-weight:700;margin:0 0 6px;border:0;padding:0;}
+#df-panel .df-head p {font-size:12px;margin:0;}
+#df-panel .df-controls {display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;}
+#df-panel label {display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;}
+#df-panel select,#df-panel button {height:36px;border:1px solid #ded8ce;border-radius:6px;background:#fff;color:#3e2c1e;padding:0 12px;font-size:13px;}
+#df-panel button {cursor:pointer;}
+#df-panel #df-export {background:#3e2c1e;color:white;border-color:#3e2c1e;}
+#df-panel button:hover {filter:brightness(.94);}
+#df-panel select:focus-visible,#df-panel button:focus-visible {outline:2px solid #5e286f;outline-offset:2px;}
+#df-panel .df-card {background:white;border-radius:10px;padding:12px 16px;min-width:0;}
+#df-chart {width:100%;min-width:0;}
+#df-note {font-size:12px;color:#68625a;margin:8px 0 0;}
+@media(max-width:650px){#df-panel{padding:8px;}#df-panel .df-card{padding:4px;}#df-panel .df-controls{width:100%;}#df-panel label{flex:1;}}
+
+#df-panel h2 {font-size:28px;}
+#df-panel .df-head p,#df-panel label,#df-note {font-size:14px;}
+#df-panel select,#df-panel button {font-size:15px;height:40px;}
+#df-panel .df-card {padding:12px 16px 10px;}
+
+/* Ajustar el gráfico al ancho disponible sin desbordamientos. */
+#df-panel, #df-panel .df-card, #df-chart {box-sizing:border-box;width:100%;max-width:100%;min-width:0;}
+#df-panel .df-card {overflow:hidden;}
+#df-chart .plot-container, #df-chart .svg-container {max-width:100%;}
