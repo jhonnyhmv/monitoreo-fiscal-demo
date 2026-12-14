@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Submenús de Balance Fiscal SPNF. El orden de opciones es el orden visual.
-document.addEventListener("DOMContentLoaded", () => {
+function configurarSubmenusBCB() {
   const grupos = [
     {
       principal: "ingresos.html",
@@ -51,9 +51,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const cabecera = document.querySelector("#quarto-header");
   if (!cabecera) return;
-  const archivo = enlace => new URL(enlace.href).pathname.split("/").pop();
+  // Normaliza enlaces .html/.qmd, parámetros y posibles rutas con barra final.
+  const archivo = enlace => {
+    try {
+      return new URL(enlace.href, document.baseURI).pathname
+        .replace(/\/+$/, "").split("/").pop().toLowerCase()
+        .replace(/\.qmd$/, ".html");
+    } catch { return ""; }
+  };
+  const etiquetas = {
+    "balance-fiscal.html": "Balance Fiscal",
+    "ingresos.html": "Ingresos",
+    "ingresos-tributarios.html": "Ingresos tributarios",
+    "ingresos-hidrocarburos.html": "Ingresos por hidrocarburos",
+    "gastos.html": "Gastos",
+    "salario.html": "Sueldos"
+  };
+  const normalizar = texto => texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .trim().replace(/\s+/g, " ").toLowerCase();
+  const coincide = (enlace, nombre) => archivo(enlace) === nombre ||
+    normalizar(enlace.textContent) === normalizar(etiquetas[nombre] || nombre);
   const balance = [...cabecera.querySelectorAll(".dropdown-menu a[href]")]
-    .find(enlace => archivo(enlace) === "balance-fiscal.html");
+    .find(enlace => coincide(enlace, "balance-fiscal.html"));
   const menu = balance?.closest(".dropdown-menu");
   if (!menu) return;
 
@@ -101,7 +120,9 @@ document.addEventListener("DOMContentLoaded", () => {
   document.head.append(estilos);
 
   const enlaces = [...menu.querySelectorAll("a[href]")];
-  const buscar = nombre => enlaces.find(enlace => archivo(enlace) === nombre);
+  // Buscar primero la URL; ante diferencias de navegación, usar el texto visible.
+  const buscar = nombre => enlaces.find(enlace => archivo(enlace) === nombre)
+    || enlaces.find(enlace => coincide(enlace, nombre));
   const cursor = window.matchMedia("(hover: hover) and (pointer: fine)");
   const cierres = [];
 
@@ -167,4 +188,10 @@ document.addEventListener("DOMContentLoaded", () => {
   menu.closest(".dropdown")?.addEventListener("hidden.bs.dropdown", () => {
     cierres.forEach(cerrar => cerrar());
   });
-}, { once: true });
+}
+// Ejecutar también si el documento ya cargó antes de este script.
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", configurarSubmenusBCB, { once:true });
+} else {
+  configurarSubmenusBCB();
+}
