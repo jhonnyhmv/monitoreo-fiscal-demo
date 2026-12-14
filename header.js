@@ -40,6 +40,12 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       principal: "ingresos.html",
       opciones: ["ingresos-tributarios.html", "ingresos-hidrocarburos.html"]
+    },
+    {
+      // Para añadir más opciones a Gastos, agregar su HTML a esta lista
+      // y su correspondiente QMD en el menú de _quarto.yml.
+      principal: "gastos.html",
+      opciones: ["salario.html"]
     }
   ];
 
@@ -119,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     principal.replaceWith(fila);
     fila.append(principal, flecha, panel);
-    // Reúne las dos páginas en el mismo panel, una por fila.
+    // Reúne las opciones de cada grupo en un solo panel, una por fila.
     for (const enlace of opciones) {
       const anterior = enlace.closest("li");
       const item = document.createElement("li");

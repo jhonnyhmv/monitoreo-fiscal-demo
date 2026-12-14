@@ -1,0 +1,122 @@
+/* 1. Paleta institucional y cabecera, igual a Ingresos por hidrocarburos. */
+#salario-spnf {
+  --ing-borde: #e4dcd2;
+  --ing-marron: #3e2c1e;
+  --spnf-letra-filtros: 13px;
+  color: var(--ing-marron);
+  margin-bottom: 22px;
+  min-width: 0;
+}
+#salario-spnf h1 { font-size: clamp(23px,2.2vw,30px); margin: 0; }
+#salario-spnf h2 { font-size: 23px; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--ing-borde); }
+#salario-spnf .ingresos-cabecera, #salario-spnf .ingresos-filtros {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+#salario-spnf .ingresos-cabecera { justify-content: space-between; margin-bottom: 4px; }
+/* 2. Una sola tarjeta: gráfico amplio a la izquierda, composición a la derecha. */
+#salario-spnf .ingresos-tarjeta {
+  background: #fff; border: 1px solid var(--ing-borde); border-radius: 10px;
+  min-width: 0; padding: 16px;
+}
+#salario-spnf .spnf-columnas {
+  display: grid; grid-template-columns: minmax(0,3fr) minmax(340px,1fr);
+  gap: 0; padding: 15px 16px; align-items: start;
+}
+#salario-spnf .spnf-columnas > .ingresos-tarjeta { border: 0; padding: 0; border-radius: 0; }
+#salario-spnf .spnf-columnas > section { padding-left: 12px; min-width: 0; }
+#salario-spnf #spnf-grafico { width: 100%; min-width: 0; }
+/* 3. Filtros: nominal, PIB, meses y años. */
+#salario-spnf .spnf-vistas { display: flex; gap: 6px; flex-wrap: wrap; }
+#salario-spnf .spnf-vistas button { font-size: 13px; background: white; color: inherit; cursor: pointer; }
+#salario-spnf .spnf-vistas button[aria-pressed="true"] { background: var(--ing-marron); color: white; }
+#salario-spnf .spnf-filtro { background: white; border: 1px solid var(--ing-borde); border-radius: 9px; padding: 6px 8px; min-width: 145px; }
+#salario-spnf .spnf-filtro > span { font-size: 13px; font-weight: 650; }
+#salario-spnf .spnf-filtro details { position: relative; }
+#salario-spnf .spnf-filtro summary, #salario-spnf #spnf-limpiar {
+  font-size: 13px; cursor: pointer; border: 1px solid #cfdbeb; border-radius: 6px; padding: 6px 8px;
+}
+#salario-spnf .spnf-filtro summary { margin-top: 3px; }
+#salario-spnf .spnf-opciones { position: absolute; top: 100%; right: 0; z-index: 20; min-width: 155px; max-height: 270px; overflow: auto; background: white; border: 1px solid var(--ing-borde); padding: 8px; }
+#salario-spnf .spnf-opciones label { display: flex; align-items: center; gap: 6px; padding: 3px; font-size: 13px; }
+#salario-spnf #spnf-limpiar { color: #173e73; background: #f7faff; font-weight: 650; }
+#salario-spnf #spnf-exportar { font-size: 13px; padding: 6px 10px; border: 1px solid var(--ing-marron); border-radius: 6px; color: white; background: var(--ing-marron); cursor: pointer; }
+/* 4. Tabla comparativa: dos años, variación y participación. */
+#salario-spnf table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; margin-bottom: 0; }
+#salario-spnf th, #salario-spnf td { border-bottom: 1px solid var(--ing-borde); padding: 8px 6px; overflow-wrap: normal; }
+#salario-spnf th { background: var(--ing-marron); color: white; text-align: left; }
+#salario-spnf th:not(:first-child), #salario-spnf td:not(:first-child) { text-align: right; }
+#salario-spnf th:first-child { width: 28%; }
+#salario-spnf th:nth-child(2) { width: 27%; }
+#salario-spnf th:nth-child(3) { width: 25%; }
+#salario-spnf th:last-child { width: 20%; }
+#salario-spnf td:not(:first-child) { white-space: nowrap; }
+#salario-spnf tbody tr:nth-child(even) { background: #f4f1eb; }
+#salario-spnf .spnf-ranking-actual, #salario-spnf .spnf-ranking-anterior {
+  position: relative; background: linear-gradient(to right,var(--tono) 0%,var(--tono) var(--ancho),transparent var(--ancho)); padding: 1px 3px; font-weight: 650;
+}
+#salario-spnf .spnf-ranking-actual { --tono: #d8c5a6; }
+#salario-spnf .spnf-ranking-anterior { --tono: #f4ccc8; color: #a92b24; }
+/* 5. Resumen sin barra horizontal; el texto puede bajar a una segunda línea. */
+#salario-spnf .spnf-resumen { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 6px; font-size: 12px; margin-bottom: 6px; }
+#salario-spnf .spnf-resumen span:empty, #salario-spnf #spnf-exportacion:empty, #salario-spnf #spnf-aviso:empty { display: none; }
+#salario-spnf .spnf-resumen span + span::before { content: "·"; margin-right: 6px; }
+#salario-spnf .spnf-nota { font-size: 12px; color: #71675f; margin: 4px 0 7px; }
+/* 6. Adaptación a pantallas pequeñas. En escritorio se conserva la fila. */
+@media (max-width: 950px) {
+  #salario-spnf .spnf-columnas { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  #salario-spnf .spnf-columnas > section { padding-left: 0; }
+}
+
+/* 7. Primer gráfico: histórico anual de ancho completo, estilo Balance Fiscal. */
+#salario-anual { color:#3e2c1e; margin-bottom:24px; min-width:0; }
+#salario-anual h1 { font-size:clamp(26px,2.2vw,32px); margin:0 0 15px; }
+#salario-anual .salario-anual-vistas { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 12px; }
+#salario-anual .salario-anual-vistas button {
+  background:#fff; color:#3e2c1e; padding:9px 18px; border:1px solid #e4dcd2; border-radius:6px; font-size:14px; cursor:pointer;
+}
+#salario-anual .salario-anual-vistas button[aria-pressed="true"] { background:#3e2c1e; color:#fff; font-weight:650; }
+#salario-anual .salario-anual-tarjeta { background:#fff; border:1px solid #e4dcd2; border-radius:10px; padding:16px; min-width:0; }
+#salario-anual .salario-anual-tarjeta header { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+#salario-anual h2 { font-size:23px; margin:0 0 5px; }
+#salario-anual #salario-anual-unidad { font-size:14px; color:#71675f; margin:0; }
+#salario-anual #salario-anual-exportar { background:#3e2c1e; color:#fff; border:1px solid #3e2c1e; border-radius:6px; font-size:13px; padding:7px 11px; cursor:pointer; }
+#salario-anual #salario-anual-grafico { width:100%; min-width:0; }
+#salario-anual .salario-anual-nota { color:#71675f; margin:4px 0 0; font-size:12px; }
+#salario-anual #salario-anual-aviso:empty { display:none; }
+
+/* 8. Gráfico mensual de sueldos: misma apariencia que Hidrocarburos mensual. */
+#salario-mensual { color:#3e2c1e; margin:24px 0; min-width:0; }
+#salario-mensual .ingresos-cabecera { display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+#salario-mensual h2 { font-size:24px; margin:0; }
+#salario-mensual .ingresos-tarjeta { padding:16px; min-width:0; border-radius:10px; background:#fff; border:1px solid #e4dcd2; }
+#salario-mensual .spnf-nota { margin:6px 0 0; font-size:12px; color:#71675f; }
+#salario-mensual .salario-mensual-controles { display:flex; flex-wrap:wrap; gap:8px; }
+#salario-mensual .salario-mensual-controles button { padding:6px 10px; border:1px solid #e4dcd2; border-radius:6px; background:#fff; color:#3e2c1e; cursor:pointer; font-size:13px; }
+#salario-mensual #salario-mensual-excel { background:#3e2c1e; color:#fff; border-color:#3e2c1e; }
+#salario-mensual #salario-mensual-grafico { width:100%; min-width:0; }
+#salario-mensual #salario-mensual-aviso:empty { display:none; }
+
+/* 9. TIPOGRAFÍA UNIFORME DE LOS TRES GRÁFICOS.
+   Aumentos moderados. No se cambian colores, dimensiones ni posición de los cuadros. */
+#salario-anual h1 { font-size:clamp(28px,2.3vw,34px); font-weight:700; }
+#salario-anual h2,
+#salario-spnf .ingresos-cabecera h2,
+#salario-mensual h2 {
+  font-size:26px; line-height:1.25; font-weight:700; margin:0 0 5px;
+  border-bottom:0; padding-bottom:0;
+}
+#salario-spnf .spnf-columnas h2 { font-size:25px; font-weight:700; }
+#salario-anual #salario-anual-unidad,
+#salario-spnf #spnf-unidad,
+#salario-mensual .ingresos-cabecera .spnf-nota {
+  font-size:15px; line-height:1.4; font-weight:400;
+}
+#salario-spnf { --spnf-letra-filtros:14px; }
+#salario-anual button, #salario-spnf button, #salario-mensual button,
+#salario-spnf .spnf-filtro > span, #salario-spnf .spnf-filtro summary,
+#salario-spnf .spnf-opciones label, #salario-spnf table,
+#salario-spnf .spnf-resumen select { font-size:14px !important; }
+#salario-spnf .spnf-resumen,
+#salario-anual .salario-anual-nota,
+#salario-spnf .spnf-nota,
+#salario-mensual .spnf-nota { font-size:13px; }
