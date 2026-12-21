@@ -25,7 +25,7 @@
     "href": "index.html",
     "title": "CUT MN",
     "section": "",
-    "text": "Nota\n\n\nLa programación de diciembre de 2026 contempla como financiamiento la emisión de títulos del TGN por Bs 1.300 millones. Se observó financiamiento interno del FPAH por Bs 940 millones, recursos de JICA por Bs 736 millones y FONDEO DE LA CUT ME por Bs 2.995 millones.\n\n\nPara cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 1.676 millones, así queda en saldo cero. Sin embargo, tendría dificultades para iniciar sus pagos a inicios de enero de 2027, como el pago de sueldos y de deuda interna."
+    "text": "Nota\n\n\nLa programación de diciembre de 2026 contempla como financiamiento la emisión de títulos del TGN por Bs 1.300 millones. Se observó financiamiento interno del FPAH por Bs 940 millones, recursos de JICA por Bs 736 millones y FONDEO DE LA CUT ME por Bs 2.995 millones.\n\n\nPara cerrar las operaciones de la gestión 2026 la CUT MN necesita cerca de Bs 1.676 millones, así queda en saldo cero. Sin embargo, tendría dificultades para iniciar sus pagos a inicios de enero de 2027, como el pago de sueldos y de deuda interna.\n\n\n\n\n\n\n\n\n\n Evolución de los flujos de caja de la CUT MNEn millones de bolivianos\n \n  FrecuenciaMensualAnual\n  Gestión\n  Mes\n  Ocultar cifras\n  Exportar Excel\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n \n  \n   \n    Factores de variación de la CUT MNEn millones de bolivianos\n    PeríodoExportar Excel"
   },
   {
     "objectID": "fmi-depositos.html#indicador-de-depósitos-del-spnf-en-el-bcb",
@@ -33,6 +33,13 @@
     "title": "Depósitos del SPNF en el BCB",
     "section": "Indicador de depósitos del SPNF en el BCB",
     "text": "Indicador de depósitos del SPNF en el BCB\nEl indicador permite realizar el seguimiento de los depósitos del Sector Público No Financiero (SPNF) en el Banco Central de Bolivia (BCB), en el marco del programa acordado con el Fondo Monetario Internacional (FMI). Su cálculo considera las cuentas contables y entidades comprendidas en la definición del Memorando Técnico de Entendimiento (TMU), aplicando los criterios de cobertura y valoración correspondientes.\nPara su construcción, se identifican y clasifican las cuentas contables de depósitos, diferenciando aquellas consideradas para el cálculo del indicador. Posteriormente, se determina el saldo diario según el programa y se calcula el promedio de los últimos 20 días hábiles, incluido el día de evaluación, para compararlo con el piso ajustado establecido en el programa."
+  },
+  {
+    "objectID": "deuda-privados.html",
+    "href": "deuda-privados.html",
+    "title": "Deuda del TGN con el sector privado",
+    "section": "",
+    "text": "Colocaciones acumuladas de títulos del TGNEn millones de bolivianos\n   \n    FrecuenciaMensualAnual\n    Gestión\n    VisualizaciónAcumuladoMensual\n    Mes\n    Exportar Excel\n   \n   \n   \n   \n   Variación a igual fecha\n   \n   Pasa el cursor sobre la línea para consultar los montos por titular. Haz clic para fijar el detalle."
   },
   {
     "objectID": "cut-me.html",
