@@ -1,0 +1,696 @@
+---
+title: "Variables FMI"
+format:
+  html:
+    css: variables-fmi.css
+    page-layout: full
+    title-block: false
+    toc: false
+resources:
+  - recursos-variables-fmi/plotly.min.js
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+  cache: false
+  freeze: false
+---
+
+```{python}
+#| output: asis
+from pathlib import Path
+from io import BytesIO
+from base64 import b64encode
+from html import escape
+import json
+import pandas as pd
+import plotly.graph_objects as go
+from plotly.offline import get_plotlyjs
+
+# Cambiar aquí al iniciar una nueva gestión fiscal.
+GESTION = 2026
+HORIZONTE = "2027-09"
+METAS_DEPOSITOS = {"2026-09": 25000, "2026-12": 22000, "2027-03": 21000, "2027-06": 20000, "2027-09": 20000}
+
+def archivo_datos(*nombres):
+    for carpeta in (Path("datos"), Path.cwd()):
+        for nombre in nombres:
+            ruta = carpeta / nombre
+            if ruta.is_file():
+                return ruta
+    raise FileNotFoundError("No se encontró: " + " / ".join(nombres))
+
+archivo_cd = archivo_datos("creditos_depositos_FMI.xlsx", "creditos_depositos_FMI(1).xlsx")
+archivo_spnf = archivo_datos("base de datos spnf.xlsx", "base de datos spnf(2).xlsx")
+
+# Una sola biblioteca local, para no saturar el filtro Lua de Quarto.
+recurso = Path("recursos-variables-fmi/plotly.min.js")
+recurso.parent.mkdir(exist_ok=True)
+if not recurso.exists():
+    recurso.write_text(get_plotlyjs(), encoding="utf-8")
+
+def depositos():
+    # ============================================================
+
+    # 1. IMPORTAR LIBRERÍAS Y LEER EXCEL
+
+    # ============================================================
+
+    from pathlib import Path
+    from datetime import date
+
+    import re
+    from math import ceil
+
+    import pandas as pd
+
+    import plotly.graph_objects as go
+
+    archivo = archivo_cd
+
+    df = pd.read_excel(
+
+        archivo,
+
+        sheet_name="depositos"
+
+    )
+
+    # ============================================================
+
+    # 2. CONVERTIR FECHAS DEL EXCEL
+
+    # ============================================================
+
+    # El Excel contiene fechas como 1-dic, 1-ene, etc.
+
+    # La serie comienza en diciembre de 2025.
+
+    meses = {
+
+        "ene": 1, "feb": 2, "mar": 3, "abr": 4,
+
+        "may": 5, "jun": 6, "jul": 7, "ago": 8,
+
+        "sep": 9, "sept": 9, "oct": 10,
+
+        "nov": 11, "dic": 12
+
+    }
+
+    fechas = []
+
+    anio = 2025
+
+    mes_anterior = None
+
+    for etiqueta in df.iloc[:, 0]:
+
+        # Excel entrega las fechas nativas con el año incluido.
+        if isinstance(etiqueta, date):
+            fecha = pd.Timestamp(etiqueta).normalize()
+            fechas.append(fecha)
+            anio, mes_anterior = fecha.year, fecha.month
+            continue
+
+        texto = str(etiqueta).strip().lower()
+
+        coincidencia = re.fullmatch(
+
+            r"(\d{1,2})\s*[-/]\s*([a-záéíóú]+)",
+
+            texto
+
+        )
+
+        if not coincidencia:
+
+            raise ValueError(
+
+                f"Fecha no reconocida: {etiqueta}"
+
+            )
+
+        dia = int(coincidencia.group(1))
+
+        mes = meses[coincidencia.group(2)]
+
+        if mes_anterior is not None and mes < mes_anterior:
+
+            anio += 1
+
+        fechas.append(
+
+            pd.Timestamp(anio, mes, dia)
+
+        )
+
+        mes_anterior = mes
+
+    df["fecha"] = fechas
+
+    # ============================================================
+
+    # 3. PREPARAR LOS SALDOS
+
+    # ============================================================
+
+    columnas = [
+
+        "depositos_brutos",
+
+        "depositos_ajustados",
+
+        "depositos_indicador_promedio",
+
+        "Piso FMI"
+
+    ]
+
+    for columna in columnas:
+
+        df[columna] = pd.to_numeric(
+
+            df[columna],
+
+            errors="coerce"
+
+        )
+
+    df = df.sort_values("fecha").reset_index(drop=True)
+
+    # El saldo bruto tiene signo contable negativo.
+
+    # Para el gráfico se muestra su magnitud positiva.
+
+    df["saldo_observado"] = df["depositos_brutos"].abs()
+
+    # Tomar la última observación disponible de cada mes.
+
+    mensual = (
+
+        df.groupby(df["fecha"].dt.to_period("M"))
+
+          .tail(1)
+
+          .sort_values("fecha")
+
+    )
+
+    ultimo = df.dropna(subset=["depositos_indicador_promedio"]).iloc[-1].copy()
+    mensual = mensual.copy()
+    mensual.index = mensual["fecha"].dt.to_period("M")
+    mensual = mensual.reindex(pd.period_range(mensual.index.min(), max(mensual.index.max(), pd.Period(HORIZONTE, freq="M")), freq="M"))
+    mensual["fecha"] = mensual["fecha"].fillna(pd.Series(mensual.index.to_timestamp(how="end").normalize(), index=mensual.index))
+    # Piso escalonado: cada nuevo piso rige desde su mes de evaluación.
+    for periodo, piso in METAS_DEPOSITOS.items():
+        mensual.loc[mensual.index >= pd.Period(periodo, freq="M"), "Piso FMI"] = piso
+    periodo_corte = ultimo["fecha"].to_period("M")
+    ultimo["Piso FMI"] = mensual.loc[periodo_corte, "Piso FMI"]
+
+    # ============================================================
+
+    # 4. CALCULAR INDICADORES
+
+    # ============================================================
+
+    # Formato numérico boliviano: 45.813
+
+    def formato(valor):
+
+        if pd.isna(valor):
+
+            return "—"
+
+        return (
+
+            f"{valor:,.0f}"
+
+            .replace(",", "X")
+
+            .replace(".", ",")
+
+            .replace("X", ".")
+
+        )
+
+    fecha_actual = ultimo["fecha"].strftime("%d/%m/%Y")
+
+    # ============================================================
+
+    # 5. CREAR GRÁFICO CON PLOTLY
+
+    # ============================================================
+
+    fig = go.Figure()
+
+    # Colores de las cuatro series.
+
+    series = [
+
+        (
+
+            "Saldo observado",
+
+            "saldo_observado",
+
+            "#8C6D3F",
+
+            "solid"
+
+        ),
+
+        (
+
+            "Saldo ajustado FMI",
+
+            "depositos_ajustados",
+
+            "#6E8B5A",
+
+            "solid"
+
+        ),
+
+        (
+
+            "Promedio móvil de 20 días hábiles",
+
+            "depositos_indicador_promedio",
+
+            "#3B1E6E",
+
+            "solid"
+
+        ),
+
+        (
+
+            "Piso FMI",
+
+            "Piso FMI",
+
+            "#C7342E",
+
+            "dash"
+
+        )
+
+    ]
+
+    # Agregar las cuatro líneas al gráfico.
+
+    for nombre, columna, color, estilo in series:
+
+        fig.add_trace(
+
+            go.Scatter(
+
+                x=mensual["fecha"].dt.to_period("M").dt.to_timestamp(),
+                customdata=mensual["fecha"].dt.strftime("%d/%m/%Y"),
+
+                y=mensual[columna],
+
+                name=nombre,
+
+                mode="lines+markers",
+
+                line=dict(
+
+                    color=color,
+
+                    width=(
+
+                        3.5
+
+                        if columna == "depositos_indicador_promedio"
+
+                        else 2.5
+
+                    ),
+
+                    shape="hv" if columna == "Piso FMI" else "linear",
+                    dash=estilo
+
+                ),
+
+                marker=dict(
+
+                    size=(
+
+                        8
+
+                        if columna == "depositos_indicador_promedio"
+
+                        else 6
+
+                    )
+
+                ),
+
+                hovertemplate=(
+
+                    f"<b>{nombre}</b><br>"
+
+                    "%{customdata} · %{y:,.1f} millones de bolivianos"
+
+                    "<extra></extra>"
+
+                )
+
+            )
+
+        )
+
+    # ============================================================
+
+    # 6. DISEÑO GENERAL DEL GRÁFICO
+
+    # ============================================================
+
+    fig.update_layout(
+
+        autosize=True,
+
+        margin=dict(
+
+            l=45,
+
+            r=15,
+
+            t=20,
+
+            b=85
+
+        ),
+
+        paper_bgcolor="#FFFFFF",
+
+        plot_bgcolor="#FFFFFF",
+
+        font=dict(
+
+            family="Arial",
+
+            size=14,
+
+            color="#3E2C1E"
+
+        ),
+
+        hovermode="x unified",
+
+        separators=",.",
+
+        legend=dict(
+
+            orientation="h",
+
+            x=0,
+
+            y=-0.20,
+
+            xanchor="left",
+
+            yanchor="top",
+
+            font=dict(size=12)
+
+        )
+
+    )
+
+    # ============================================================
+
+    # 7. EJE X: MESES EN ESPAÑOL
+
+    # ============================================================
+
+    meses_es = {
+
+        1: "Ene",
+
+        2: "Feb",
+
+        3: "Mar",
+
+        4: "Abr",
+
+        5: "May",
+
+        6: "Jun",
+
+        7: "Jul",
+
+        8: "Ago",
+
+        9: "Sep",
+
+        10: "Oct",
+
+        11: "Nov",
+
+        12: "Dic"
+
+    }
+
+    # Posiciones mensuales uniformes, incluso cuando el último mes es parcial.
+    periodos = mensual["fecha"].dt.to_period("M")
+    origen = periodos.iloc[0]
+    posiciones = [p.ordinal - origen.ordinal for p in periodos]
+    for traza in fig.data:
+        traza.x = posiciones
+
+    fig.update_layout(height=490, hovermode="closest",
+                      margin=dict(l=75, r=99, t=22, b=106),
+                      legend=dict(x=0, y=-0.23, font=dict(size=17)))
+    fig.update_xaxes(type="linear", range=[-0.25, posiciones[-1]+0.25],
+                     tickmode="array", tickvals=posiciones,
+                     ticktext=[meses_es[p.month] for p in periodos],
+                     ticks="outside", ticklen=4, tickfont=dict(size=17), showgrid=False,
+                     showline=True, linewidth=1, linecolor="#3E2C1E")
+    for anio in periodos.dt.year.unique():
+        tramo = [x for x, p in zip(posiciones, periodos) if p.year == anio]
+        fig.add_annotation(x=(tramo[0]+tramo[-1])/2, y=0, yref="paper", yshift=-34, yanchor="top",
+                           text=str(anio), showarrow=False, font=dict(size=16))
+
+    valores = mensual[[col for _, col, _, _ in series]].stack().dropna()
+    inferior = 0
+    superior = max(inferior+10000, ceil(valores.max()/10000)*10000)
+    fig.update_yaxes(range=[inferior, superior], tick0=0, dtick=10000, tickfont=dict(size=17), tickformat=",.0f",
+                     showline=True, linewidth=1, linecolor="#3E2C1E",
+                     gridcolor="#E4DCD2", zeroline=False)
+    # Reservar espacio vertical entre rótulos cercanos y conectarlos con su dato.
+    cierres = sorted((float(ultimo[col]), color) for _, col, color, _ in series
+                     if pd.notna(ultimo[col]) and col == "Piso FMI")
+    cierres = [(float(mensual["Piso FMI"].dropna().iloc[-1]), "#C7342E")]
+    alto = superior-inferior
+    anterior = -1.0
+    etiquetas = []
+    for valor, color in cierres:
+        altura = max((valor-inferior)/alto, anterior+0.10)
+        etiquetas.append((valor, color, altura))
+        anterior = altura
+    techo = 0.98
+    for valor, color, altura in reversed(etiquetas):
+        altura = min(altura, techo)
+        techo = altura-0.10
+        fig.add_shape(type="line", xref="paper", yref="paper", x0=1, x1=1.016,
+                      y0=(valor-inferior)/alto, y1=altura, line=dict(color=color,width=1))
+        fig.add_annotation(xref="paper", yref="paper", x=1.016, y=altura,
+                           xanchor="left", yanchor="middle", text=formato(valor),
+                           showarrow=False, bgcolor=color, borderpad=3,
+                           font=dict(size=17, color="white"))
+
+
+    exportacion = mensual[["fecha"] + [col for _, col, _, _ in series]].copy()
+    fig.update_layout(height=520, margin=dict(l=85,r=110,t=25,b=115), font=dict(size=16), legend=dict(font=dict(size=15), y=-0.20))
+    fig.update_xaxes(tickfont=dict(size=13))
+    fig.update_yaxes(tickfont=dict(size=15))
+    for a in fig.layout.annotations:
+        a.font.size = 16
+    return fig, exportacion, ultimo["fecha"], ultimo["depositos_indicador_promedio"], ultimo["Piso FMI"]
+
+def creditos():
+    from base64 import b64encode
+    from io import BytesIO
+    from pathlib import Path
+
+    import pandas as pd
+    import plotly.graph_objects as go
+    from plotly.subplots import make_subplots
+
+    archivo = archivo_cd
+    df = pd.read_excel(archivo, sheet_name="creditos")
+    df = df.rename(columns={df.columns[0]: "Fecha", "créditos_brutos": "Observado",
+                            "créditos_ajustados": "Ajustado"})
+    df = df[["Fecha", "Observado", "Ajustado"]].dropna(subset=["Fecha"]).copy()
+    df["Fecha"] = pd.to_datetime(df["Fecha"], errors="raise")
+    for columna in ["Observado", "Ajustado"]:
+        df[columna] = pd.to_numeric(df[columna], errors="raise")
+    df = df.dropna(subset=["Observado", "Ajustado"], how="all").sort_values("Fecha")
+    mensual = df.groupby(df["Fecha"].dt.to_period("M")).tail(1).set_index("Fecha")
+    base = mensual.loc["2025-12":"2025-12", "Ajustado"].dropna()
+    if len(base) != 1:
+        raise ValueError("Falta el saldo ajustado de referencia de diciembre de 2025.")
+    mensual = mensual.loc["2025-12":].copy()
+    mensual["Variación acumulada"] = mensual["Ajustado"] - base.iloc[0]
+    mensual["Tope"] = 0
+    ultimo = mensual.iloc[-1]
+    corte = mensual.index[-1]
+    meses = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+    fecha_corte = f"{corte.day} de {meses[corte.month-1]} de {corte.year}"
+
+    def numero(valor):
+        return f"{valor:,.0f}".replace(",", ".") if pd.notna(valor) else "—"
+
+    variacion = ultimo["Variación acumulada"]
+    estado = "Sin evaluación" if pd.isna(variacion) else ("Cumple" if variacion <= 0 else "Supera el tope")
+    etiquetas = [f"{meses[f.month-1][:3].capitalize()} {f.year%100:02d}" for f in mensual.index]
+    x = mensual.index.to_period("M").to_timestamp()
+    fig = make_subplots(rows=2, cols=1, shared_xaxes=True, vertical_spacing=0.17,
+                        subplot_titles=("Saldo de crédito", f"Variación respecto a diciembre de 2025 · {estado} al último corte"))
+    for columna, nombre, color in [
+        ("Observado", "Crédito observado", "#8C6D3F"),
+        ("Ajustado", "Crédito ajustado FMI", "#6E8B5A")
+    ]:
+        fig.add_scatter(x=x, y=mensual[columna], name=nombre, mode="lines+markers",
+                        line=dict(color=color, width=3), marker=dict(size=7),
+                        customdata=etiquetas, hovertemplate="%{customdata} · %{y:,.2f}<extra>%{fullData.name}</extra>",
+                        row=1, col=1)
+    fig.add_bar(x=x, y=mensual["Variación acumulada"], name="Variación acumulada",
+                marker_color="#3B1E6E", customdata=etiquetas,
+                hovertemplate="%{customdata} · %{y:,.2f}<extra>Variación acumulada</extra>", row=2, col=1)
+    fig.add_hline(y=0, line_dash="dash", line_color="#C7342E", annotation_text="Tope: 0",
+                  annotation_position="top left", row=2, col=1)
+    if pd.notna(variacion):
+        fig.add_annotation(x=x[-1], y=variacion, text=numero(variacion), showarrow=False,
+                           yanchor="top" if variacion < 0 else "bottom", bgcolor="#3B1E6E",
+                           font=dict(color="white", size=15), row=2, col=1)
+    fig.update_yaxes(autorange=True, rangemode="normal", row=1, col=1)
+    magnitud = max(1, mensual["Variación acumulada"].abs().max())
+    fig.update_yaxes(range=[min(0, mensual["Variación acumulada"].min()) - magnitud*0.18,
+                            max(0, mensual["Variación acumulada"].max()) + magnitud*0.18], row=2, col=1)
+    horizonte_credito = pd.period_range(x[0].to_period("M"), max(x[-1].to_period("M"), pd.Period(HORIZONTE, freq="M")), freq="M").to_timestamp()
+    etiquetas_eje = [f"{meses[f.month-1][:3].capitalize()} {f.year%100:02d}" for f in horizonte_credito]
+    fig.update_xaxes(range=[horizonte_credito[0]-pd.Timedelta(days=12), horizonte_credito[-1]+pd.Timedelta(days=12)], tickvals=horizonte_credito, ticktext=etiquetas_eje, ticks="outside", showgrid=False,
+                     showline=True, linecolor="#3E2C1E", automargin=True)
+    fig.update_yaxes(tickformat=",.0f", gridcolor="#E5E0D8", showline=True,
+                     linecolor="#3E2C1E", automargin=True, zeroline=False)
+    fig.update_layout(height=510, autosize=True, separators=",.", plot_bgcolor="white",
+                      font=dict(size=16, color="#3E2C1E"), margin=dict(l=72,r=24,t=42,b=70),
+                      legend=dict(orientation="h",y=-0.13), hovermode="x unified")
+
+    fig.update_layout(height=560, font=dict(size=16), margin=dict(l=85,r=35,t=45,b=95), legend=dict(font=dict(size=15),y=-0.16))
+    fig.update_xaxes(tickangle=0, tickfont=dict(size=15))
+    for a in fig.layout.annotations:
+        a.font.size = 16
+    exportacion = mensual.copy()
+    exportacion.index = exportacion.index.to_period("M")
+    exportacion = exportacion.reindex(horizonte_credito.to_period("M"))
+    exportacion["Tope"] = 0
+    exportacion.index = exportacion.index.to_timestamp(how="end").normalize()
+    exportacion.index.name = "Fecha"
+    return fig, exportacion.reset_index(), corte, variacion, 0
+
+# Metas y efectivos de evaluación: Tabla 1 preliminar, primera revisión.
+# No se interpolan metas trimestrales ni se imputan efectivos faltantes.
+METAS = {
+    "primario": {"2026-09": -12000, "2026-12": -32951, "2027-03": -4381, "2027-06": -8762, "2027-09": -11432},
+    "global": {"2026-09": -21200, "2026-12": -46800, "2027-03": -9585, "2027-06": -19277, "2027-09": -25560},
+}
+EFECTIVOS = {"primario": {"2026-06": 2005, "2026-09": -3236},
+             "global": {"2026-06": -3008, "2026-09": -12432}}
+
+fiscal = pd.read_excel(archivo_spnf, sheet_name="SPNF")
+fiscal.columns = fiscal.columns.str.strip()
+fiscal["Fecha"] = pd.to_datetime(fiscal["CUENTAS"], errors="coerce")
+fiscal = fiscal.dropna(subset=["Fecha"]).sort_values("Fecha")
+fiscal = fiscal[fiscal.Fecha.dt.year == GESTION].copy()
+if fiscal.empty:
+    raise ValueError("No hay información fiscal para la gestión seleccionada.")
+fiscal["Periodo"] = fiscal.Fecha.dt.to_period("M")
+if fiscal.Periodo.duplicated().any():
+    raise ValueError("Existen meses duplicados en la base SPNF.")
+fiscal = fiscal.set_index("Periodo").reindex(pd.period_range(f"{GESTION}-01", f"{GESTION}-12", freq="M"))
+fiscal["Global mensual"] = pd.to_numeric(fiscal["RESULTADO FISCAL GLOBAL SUPERAVIT(+)DEFICIT(-)"], errors="coerce")
+fiscal["Intereses"] = pd.to_numeric(fiscal["INTERESES DEUDA EXTERNA"], errors="coerce") + pd.to_numeric(fiscal["INTERESES DEUDA INTERNA"], errors="coerce")
+fiscal["Primario mensual"] = fiscal["Global mensual"] + fiscal["Intereses"]
+for nombre in ("Primario", "Global"):
+    fiscal[nombre+" acumulado"] = fiscal[nombre+" mensual"].cumsum(skipna=False)
+
+def balance(tipo):
+    nombre = tipo.capitalize()
+    datos = fiscal[[nombre+" mensual", nombre+" acumulado"]].copy()
+    datos = datos.reindex(pd.period_range(datos.index.min(), max(datos.index.max(), pd.Period(HORIZONTE, freq="M")), freq="M"))
+    datos["Piso FMI"] = [METAS[tipo].get(str(m)) for m in datos.index]
+    datos["Efectivo evaluación FMI"] = [EFECTIVOS[tipo].get(str(m)) for m in datos.index]
+    datos["Margen evaluación FMI"] = datos["Efectivo evaluación FMI"] - datos["Piso FMI"]
+    x = list(range(1,len(datos)+1))
+    fig = go.Figure()
+    fig.add_bar(x=x, y=datos[nombre+" acumulado"], name="Acumulado base SPNF", marker_color="#8C6D3F", hovertemplate="%{y:,.0f}<extra>Base SPNF</extra>")
+    fig.add_scatter(x=x, y=datos["Piso FMI"], name="Piso FMI (trimestral)", mode="markers+text", marker=dict(color="#C7342E",symbol="diamond",size=11), text=[f"{v:,.0f}".replace(",",".") if pd.notna(v) else "" for v in datos["Piso FMI"]], textposition="bottom center", textfont=dict(color="#C7342E",size=15), hovertemplate="%{y:,.0f}<extra>Piso FMI</extra>")
+    fig.add_scatter(x=x, y=datos["Efectivo evaluación FMI"], name="Efectivo tabla FMI", mode="markers", marker=dict(color="#3B1E6E",size=11,symbol="circle"), hovertemplate="%{y:,.0f}<extra>Evaluación FMI</extra>")
+    fig.update_layout(height=520, autosize=True, paper_bgcolor="white", plot_bgcolor="white", separators=",.", font=dict(family="Arial",size=16,color="#3E2C1E"), margin=dict(l=85,r=35,t=30,b=100), legend=dict(orientation="h",x=0,y=-0.20,font=dict(size=15)), hovermode="x unified")
+    fig.update_xaxes(tickvals=x,ticktext=[f"{'Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic'.split()[m.month-1]} {m.year%100:02d}" for m in datos.index],range=[0.4,len(x)+0.6],tickfont=dict(size=13),showgrid=False,showline=True,linecolor="#3E2C1E")
+    fig.update_yaxes(tickformat=",.0f",gridcolor="#E5E0D8",zeroline=True,zerolinecolor="#A6A296",automargin=True)
+    ultimo = datos[nombre+" acumulado"].last_valid_index()
+    corte = ultimo.to_timestamp(how="end").normalize() if ultimo is not None else None
+    evaluados = datos.dropna(subset=["Piso FMI","Efectivo evaluación FMI"])
+    ev = evaluados.iloc[-1] if not evaluados.empty else None
+    datos.index = datos.index.astype(str)
+    return fig, datos.reset_index(names="Mes"), corte, (ev["Efectivo evaluación FMI"] if ev is not None else None), (ev["Piso FMI"] if ev is not None else None)
+
+def num(v):
+    return "—" if pd.isna(v) else f"{v:,.0f}".replace(",", ".")
+
+paneles = [
+    ("depositos", "Depósitos del SPNF en el BCB", "QPC · PISO", depositos(), "Promedio de 20 días hábiles según la base; piso actualizado según Tabla 1 preliminar; representación escalonada hasta septiembre de 2027.", True),
+    ("creditos", "Créditos del BCB al SPNF", "QPC · TECHO CONTINUO", creditos(), "Variación del saldo ajustado respecto a diciembre de 2025; el cierre mensual no certifica el cumplimiento continuo.", False),
+    ("primario", "Balance primario del SPNF", "QPC · PISO", balance("primario"), "Acumulado desde enero: resultado global más intereses internos y externos. Evaluación FMI separada; falta conciliación a caja modificada.", True),
+    ("global", "Balance global del SPNF", "IT · PISO", balance("global"), "Acumulado desde enero según base SPNF. Los puntos de evaluación FMI provienen de la tabla preliminar.", True),
+]
+
+# Exportación conjunta y gráficos aislados para evitar conflictos con Quarto.
+with BytesIO() as buffer:
+    with pd.ExcelWriter(buffer, engine="openpyxl") as writer:
+        for clave, _, _, (_, tabla, _, _, _), _, _ in paneles:
+            tabla.to_excel(writer, sheet_name=clave, index=False)
+    excel = b64encode(buffer.getvalue()).decode("ascii")
+
+# Cambiar a True para mostrar las notas metodológicas y fuentes en la página.
+MOSTRAR_NOTAS = False
+
+# ===== EDITAR AQUÍ: NOTAS DE CONCILIACIÓN METODOLÓGICA SPNF - FMI =====
+# True: mostrar debajo del gráfico correspondiente. False: ocultar.
+MOSTRAR_NOTAS_CONCILIACION = True
+NOTAS_CONCILIACION = {
+    "primario": "Nota: Las cifras de la base SPNF y los efectivos de evaluación del programa FMI presentan diferencias que podrían explicarse por la metodología de cálculo del programa, la cual incorpora información adicional disponible en el MEFP, como la variación neta de la deuda flotante, incluidas las obligaciones no registradas en el SIGEP, y su incorporación al gasto sobre la línea.",
+    "global": "Nota: Las cifras de la base SPNF y los efectivos de evaluación del programa FMI presentan diferencias que podrían explicarse por la metodología de cálculo del programa, la cual incorpora información adicional disponible en el MEFP, como la variación neta de la deuda flotante, incluidas las obligaciones no registradas en el SIGEP, y su incorporación al gasto sobre la línea.",
+}
+# ===== FIN DE NOTAS DE CONCILIACIÓN =====
+
+html = [f'<section class="vfmi"><header class="vfmi-header"><div><h1>Seguimiento de variables FMI</h1><p>Programa SAF · Primera revisión preliminar · Horizonte hasta septiembre de 2027 · Millones de bolivianos</p></div><a class="vfmi-export" download="variables-fmi.xlsx" href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,{excel}">Exportar Excel</a></header><div class="vfmi-grid">']
+payload = {}
+for clave,titulo,tipo,(fig,tabla,corte,ef,meta),nota,piso in paneles:
+    margen = (ef-meta if piso else meta-ef) if pd.notna(ef) and pd.notna(meta) else None
+    clase = "favorable" if margen is not None and margen>=0 else "alerta" if margen is not None else ""
+    fecha = corte.strftime("%m/%Y") if corte is not None else "Sin datos"
+    etiqueta = "Evaluación sep-26" if clave in ("primario","global") else "Último dato de seguimiento"
+    html.append(f'<article class="vfmi-panel"><div class="vfmi-panel-head"><h2>{titulo}</h2><span>{tipo}</span></div><p class="vfmi-sub">Corte base: {fecha} · {etiqueta}</p><div class="vfmi-kpis"><div><small>Indicador</small><strong>{num(ef)}</strong></div><div><small>{"Piso" if piso else "Techo"}</small><strong>{num(meta)}</strong></div><div><small>Margen</small><strong class="{clase}">{num(margen)}</strong></div></div><iframe id="vfmi-{clave}" title="{titulo}" loading="lazy"></iframe>')
+    if MOSTRAR_NOTAS:
+        html.append(f'<p class="vfmi-note">{nota}</p>')
+    if MOSTRAR_NOTAS_CONCILIACION and clave in NOTAS_CONCILIACION:
+        html.append(f'<p class="vfmi-note">{escape(NOTAS_CONCILIACION[clave])}</p>')
+    html.append('</article>')
+    payload[clave] = fig.to_html(full_html=True,include_plotlyjs=recurso.as_posix(),config=dict(responsive=True,displaylogo=False,displayModeBar="hover")).replace("</head>","<style>html,body{margin:0;width:100%;overflow:hidden}</style></head>")
+html.append('</div>')
+if MOSTRAR_NOTAS:
+    html.append('<p class="vfmi-footer">Fuentes: bases de seguimiento BCB y SPNF; Tabla 1 preliminar y TMU de la primera revisión. Uso interno. Los márgenes son comparaciones cuantitativas, no certificaciones oficiales.</p>')
+html.append('</section>')
+print("```{=html}")
+print("".join(html))
+print('<script type="application/json" id="vfmi-data">'+json.dumps(payload).replace("<",r"\u003c")+'</script>')
+print('<script>const vfmiData=JSON.parse(document.getElementById("vfmi-data").textContent);for(const [k,v] of Object.entries(vfmiData)){document.getElementById("vfmi-"+k).srcdoc=v;}</script>')
+print("```")
+```

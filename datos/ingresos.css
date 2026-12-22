@@ -1,0 +1,325 @@
+#ingresos-panel {
+  --ing-borde: #e4dcd2;
+  --ing-marron: #3e2c1e;
+  color: var(--ing-marron);
+}
+.ingresos-cabecera, .ingresos-filtros {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ingresos-cabecera { justify-content: space-between; margin-bottom: 18px; }
+#ingresos-panel h1 { margin: 0; font-size: clamp(24px, 2.4vw, 34px); }
+#ingresos-panel h2 { font-size: 20px; margin: 0 0 12px; }
+#ingresos-panel label { display: grid; gap: 4px; font-size: 13px; }
+#ingresos-panel select, #ing-exportar, #ing-limpiar {
+  border: 1px solid var(--ing-borde);
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: inherit;
+  background: white;
+}
+#ing-exportar { background: var(--ing-marron); color: white; cursor: pointer; }
+.ingresos-columnas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.ingresos-detalle { display: grid; gap: 14px; min-width: 0; }
+.ingresos-tarjeta {
+  padding: 16px; min-width: 0; background: white;
+  border: 1px solid var(--ing-borde); border-radius: 10px;
+}
+#ingresos-panel svg[aria-label] { display: block; width: 100%; max-height: 660px; }
+#ingresos-panel path[data-depto] { cursor: pointer; stroke: white; stroke-width: 1; }
+#ingresos-panel path.seleccionado,
+#ingresos-panel path[data-depto]:focus { stroke: #5e286f; stroke-width: 3; }
+#ingresos-panel table { width: 100%; border-collapse: collapse; }
+#ingresos-panel th, #ingresos-panel td {
+  padding: 6px 8px; border-bottom: 1px solid var(--ing-borde); text-align: right;
+}
+#ingresos-panel th:first-child, #ingresos-panel td:first-child { text-align: left; }
+#ing-ranking .seleccionado { background: #f2e8f4; }
+#ing-ranking button { border: 0; background: none; color: inherit; cursor: pointer; padding: 0; }
+.ingresos-fuente, #ing-escala { font-size: 12px; margin: 10px 0 0; }
+@media (max-width: 900px) {
+  .ingresos-columnas { grid-template-columns: minmax(0, 1fr); }
+}
+.ingresos-meses { position: relative; }
+.ingresos-meses summary { cursor: pointer; border: 1px solid var(--ing-borde); border-radius: 6px; padding: 8px 10px; background: white; }
+#ing-meses { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 145px; padding: 8px; background: white; border: 1px solid var(--ing-borde); border-radius: 6px; }
+#ing-meses label { display: flex; gap: 7px; align-items: center; padding: 3px; }
+#ingresos-panel text[data-rotulo] { pointer-events: none; text-anchor: middle; font: 700 9px Arial; fill: #3e2c1e; stroke: #fff9ee; stroke-width: 2px; paint-order: stroke; }
+#ingresos-panel .ing-monto { font-size: 9px; }
+#ing-ranking button:disabled { opacity: 1; cursor: default; }
+#ing-limpiar { cursor: pointer; }
+#ing-meses label:first-child { font-weight: 700; border-bottom: 1px solid var(--ing-borde); margin-bottom: 4px; }
+
+/* Vista compacta para escritorio. El mapa conserva sus proporciones. */
+#ingresos-panel .ingresos-cabecera { margin-bottom: 8px; }
+#ingresos-panel h1 { font-size: clamp(23px, 2.1vw, 30px); }
+#ingresos-panel h2 { font-size: 18px; margin: 0 0 5px; padding-bottom: 3px; }
+#ingresos-panel .ingresos-columnas,
+#ingresos-panel .ingresos-detalle { gap: 8px; }
+#ingresos-panel .ingresos-tarjeta { padding: 9px 12px; }
+#ingresos-panel th,
+#ingresos-panel td { padding: 3px 7px; font-size: 13px; line-height: 1.25; }
+#ingresos-panel table { margin: 0; }
+#ingresos-panel #ing-mensaje:empty { display: none; }
+#ingresos-panel .ingresos-fuente,
+#ingresos-panel #ing-escala { margin: 4px 0 0; }
+@media (min-width: 901px) {
+  #ingresos-panel svg[aria-label] { max-height: clamp(310px, calc(100vh - 240px), 570px); }
+}
+
+#recaudacion-nacional { --ing-borde: #e4dcd2; color: #3e2c1e; margin-bottom: 25px; }
+#recaudacion-nacional .ingresos-cabecera { margin-bottom: 5px; }
+#recaudacion-nacional h1 { margin: 0; font-size: clamp(23px, 2.1vw, 30px); }
+#recaudacion-nacional h2 { margin: 0 0 4px; font-size: 17px; }
+#recaudacion-nacional label { display: grid; gap: 3px; font-size: 13px; }
+#recaudacion-nacional select, #recaudacion-nacional button {
+  border: 1px solid var(--ing-borde); border-radius: 6px; padding: 8px 10px; background: white;
+}
+#recaudacion-nacional button { cursor: pointer; }
+#rec-exportar { color: white; background: #3e2c1e !important; }
+.rec-columnas { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 8px; }
+.rec-rankings { display: grid; gap: 8px; min-width: 0; }
+#recaudacion-nacional .ingresos-tarjeta { padding: 9px 12px; }
+#rec-meses { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 150px; padding: 8px; background: white; border: 1px solid var(--ing-borde); border-radius: 6px; }
+#rec-meses label { display: flex; gap: 6px; padding: 3px; }
+#rec-aviso:empty { display: none; }
+#rec-aviso { font-size: 13px; margin: 4px 0 8px; }
+@media (max-width: 900px) { .rec-columnas { grid-template-columns: minmax(0, 1fr); } }
+
+#rec-impuestos, #rec-presion { --ing-borde: #e4dcd2; color: #3e2c1e; }
+#rec-impuestos h2, #rec-presion h2 { font-size: 24px; margin: 0; }
+#rec-impuestos h3, #rec-presion h3 { font-size: 16px; margin: 0 0 4px; }
+#rec-impuestos .ingresos-cabecera, #rec-presion .ingresos-cabecera { margin-bottom: 8px; }
+#rec-minigraficos { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+#rec-minigraficos .ingresos-tarjeta { padding: 8px 10px; }
+#rec-minigraficos p, #rec-impuestos-periodo { margin: 0 0 7px; font-size: 13px; }
+#rec-impuestos-meses { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 150px; padding: 8px; background: white; border: 1px solid var(--ing-borde); border-radius: 6px; }
+#rec-impuestos-meses label { display: flex; gap: 7px; padding: 3px; font-size: 13px; }
+.rec-presion-columnas { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.rec-indicadores { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-bottom: 8px; }
+.rec-indicadores > div { background: white; border: 1px solid var(--ing-borde); border-radius: 8px; padding: 8px 12px; }
+.rec-indicadores strong { display: block; font-size: 22px; color: #3b1e6e; }
+#rec-presion-aviso:empty { display: none; }
+@media (max-width: 1000px) { #rec-minigraficos { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 650px) {
+  #rec-minigraficos, .rec-presion-columnas, .rec-indicadores { grid-template-columns: minmax(0,1fr); }
+}
+
+#ingresos-spnf { --ing-borde: #e4dcd2; color: #3e2c1e; margin-bottom: 22px; }
+#ingresos-spnf h1 { font-size: clamp(23px,2.2vw,30px); margin: 0; }
+#ingresos-spnf h2 { font-size: 17px; margin: 0 0 8px; }
+#ingresos-spnf .ingresos-cabecera { margin-bottom: 4px; }
+.spnf-columnas { display: grid; grid-template-columns: minmax(0,3fr) minmax(0,2fr); gap: 8px; }
+.spnf-columnas .ingresos-tarjeta { padding: 9px 10px; }
+.spnf-nota { font-size: 12px; margin: 4px 0 7px; }
+.spnf-opciones { position: absolute; top: 100%; right: 0; z-index: 5; min-width: 150px; max-height: 270px; overflow: auto; background: white; border: 1px solid var(--ing-borde); padding: 8px; }
+.spnf-opciones label { display: flex; align-items: center; gap: 6px; padding: 3px; font-size: 13px; }
+#ingresos-spnf table { width: 100%; border-collapse: collapse; font-size: 12px; }
+#ingresos-spnf th, #ingresos-spnf td { border-bottom: 1px solid var(--ing-borde); padding: 6px 4px; }
+#ingresos-spnf th:last-child, #ingresos-spnf td:last-child { text-align: right; white-space: nowrap; }
+@media (max-width: 900px) { .spnf-columnas { grid-template-columns: minmax(0,1fr); } }
+
+#ingresos-spnf, #recaudacion-nacional, #rec-impuestos, #rec-presion {
+  margin-bottom: 24px;
+}
+
+#ingresos-spnf th { background: #3e2c1e; color: white; text-align: left; }
+#ingresos-spnf tbody tr:nth-child(odd) { background: #f6f3ed; }
+#ingresos-spnf td:nth-child(3) { text-align: right; white-space: nowrap; }
+.spnf-ranking-actual, .spnf-ranking-anterior {
+  background: linear-gradient(90deg, var(--tono) var(--ancho), transparent 0);
+  color: #3e2c1e;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+  padding: 1px 3px;
+}
+.spnf-ranking-actual { --tono: #d8c5a6; }
+.spnf-ranking-anterior { --tono: #f4ccc8; color: #a92b24; }
+
+/* Panel compartido, con divisor y encabezado de tabla como en Créditos al TGN. */
+#ingresos-spnf .spnf-columnas { gap: 0; padding: 15px 16px; align-items: start; }
+#ingresos-spnf .spnf-columnas > .ingresos-tarjeta { border: 0; padding: 0; border-radius: 0; }
+#ingresos-spnf .spnf-columnas > section { border-left: 1px solid var(--ing-borde); padding-left: 15px; }
+#ingresos-spnf .spnf-columnas h2 { font-size: 22px; }
+#ingresos-spnf th, #ingresos-spnf td { padding: 8px 6px; }
+#ingresos-spnf tbody tr:nth-child(even) { background: #f4f1eb; }
+#ingresos-spnf tbody tr:nth-child(odd) { background: #fff; }
+#ingresos-spnf th:not(:first-child) { text-align: right; white-space: normal; }
+@media (max-width: 900px) {
+  #ingresos-spnf .spnf-columnas > section { border-left: 0; padding-left: 0; }
+}
+
+/* SPNF NOMINAL: anchos y tamaños de letra de este bloque. */
+#ingresos-spnf {
+  --spnf-letra-filtros: 13px;
+  --spnf-letra-tabla: 13px;
+  --spnf-letra-resumen: 12px;
+  --spnf-letra-titulo-cuadro: 23px;
+}
+#ingresos-spnf .spnf-columnas { grid-template-columns: minmax(0,3fr) minmax(0,1fr); align-items: start; }
+#ingresos-spnf .spnf-columnas h2 { font-size: var(--spnf-letra-titulo-cuadro); }
+#ingresos-spnf table { font-size: var(--spnf-letra-tabla); margin-bottom: 0; }
+#ingresos-spnf .ingresos-cabecera { align-items: center; }
+#ingresos-spnf .ingresos-filtros { align-items: center; gap: 8px; }
+.spnf-filtro { background: white; border: 1px solid var(--ing-borde); border-radius: 9px; padding: 6px 8px; min-width: 145px; }
+.spnf-filtro > span { font-size: var(--spnf-letra-filtros); font-weight: 650; }
+.spnf-filtro details { position: relative; }
+.spnf-filtro summary, #spnf-limpiar {
+  font-size: var(--spnf-letra-filtros); cursor: pointer;
+  border: 1px solid #cfdbeb; border-radius: 6px; padding: 6px 8px;
+}
+.spnf-filtro summary { margin-top: 3px; }
+#spnf-limpiar { color: #173e73; background: #f7faff; font-weight: 650; }
+.spnf-resumen {
+  display: flex; align-items: center; gap: 6px; white-space: nowrap;
+  overflow-x: auto; font-size: var(--spnf-letra-resumen); margin-bottom: 6px;
+}
+.spnf-resumen label { flex-shrink: 0; }
+.spnf-resumen span:empty { display: none; }
+.spnf-resumen span + span::before { content: "·"; margin-right: 6px; }
+@media (max-width: 1250px) {
+  #ingresos-spnf .spnf-columnas { grid-template-columns: minmax(0,3fr) minmax(320px,1fr); }
+}
+@media (max-width: 900px) {
+  #ingresos-spnf .spnf-columnas { grid-template-columns: minmax(0,1fr); }
+}
+
+#spnf-exportar {
+  font-size: var(--spnf-letra-filtros);
+  padding: 6px 10px;
+  border: 1px solid #3e2c1e;
+  border-radius: 6px;
+  background: #3e2c1e;
+  color: white;
+  cursor: pointer;
+}
+#spnf-exportacion:empty, #spnf-aviso:empty { display: none; }
+
+/* BLOQUE 2 · Formato de filtros igual al bloque SPNF. */
+#recaudacion-nacional { --spnf-letra-filtros: 13px; }
+#recaudacion-nacional .ingresos-cabecera,
+#recaudacion-nacional .ingresos-filtros { align-items: center; }
+#rec-reiniciar { color: #173e73; background: #f7faff !important; font-weight: 650; }
+
+/* Bloque tributario: subtítulo y separación de los dos gráficos. */
+#recaudacion-nacional .rec-subtitulo { margin: 3px 0 0; font-size: 14px; }
+#recaudacion-nacional .rec-desglose h3 {
+  font-size: 15px;
+  margin: 8px 0 2px;
+}
+.rec-columnas { align-items: stretch; }
+
+#recaudacion-nacional .rec-desglose {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+#recaudacion-nacional .rec-desglose > div { min-width: 0; }
+@media (max-width: 640px) {
+  #recaudacion-nacional .rec-desglose { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Dos columnas para dar espacio al histórico mensual. */
+@media (min-width: 701px) {
+  #rec-minigraficos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+#rec-minigraficos > article { min-width: 0; }
+#rec-impuestos .rec-metodo { font-size: 13px; margin: 4px 0 8px; }
+
+#ingresos-spnf .spnf-vistas, #recaudacion-nacional .spnf-vistas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+#ingresos-spnf .spnf-vistas button[aria-pressed="true"], #recaudacion-nacional .spnf-vistas button[aria-pressed="true"] {
+  background: #3e2c1e;
+  color: white;
+}
+
+/* Barra de Plotly con fondo translúcido al pasar el cursor. */
+:is(#recaudacion-nacional, #rec-impuestos, #rec-presion, #ingresos-panel)
+.js-plotly-plot .modebar-group {
+  background: rgba(255, 255, 255, .72) !important;
+}
+
+
+/* Barra clara del SPNF, como en presión tributaria. */
+#spnf-grafico .modebar,
+#spnf-grafico .modebar-group {
+  background: #fff !important;
+}
+#spnf-grafico .modebar-btn path {
+  fill: #b9b9b9 !important;
+}
+#spnf-grafico .modebar-btn:is(:hover, .active) path {
+  fill: #747474 !important;
+}
+
+/* Comparación mensual: cabecera, filtro, descarga y estilo de la barra de Plotly. */
+#rec-comparacion { --ing-borde: #e4dcd2; color: #3e2c1e; margin-bottom: 25px; }
+#rec-comparacion h2 { font-size: 24px; margin: 0; }
+#rec-comparacion .ingresos-cabecera { align-items: center; margin-bottom: 8px; }
+#rec-comparacion .ingresos-filtros { align-items: center; }
+#rec-comparacion-exportar {
+  padding: 8px 12px; border: 1px solid #3e2c1e; border-radius: 6px;
+  background: #3e2c1e; color: white; cursor: pointer;
+}
+#rec-comparacion .modebar-group { background: #fff !important; }
+#rec-comparacion-aviso:empty { display: none; }
+
+/* Filtros del mapa con el mismo estilo que los de presión tributaria. */
+#ingresos-panel { --spnf-letra-filtros: 13px; }
+#ingresos-panel .ingresos-cabecera,
+#ingresos-panel .ingresos-filtros { align-items: center; }
+#ingresos-panel .spnf-filtro select {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  padding: 6px 8px;
+  border-color: #cfdbeb;
+  font-size: var(--spnf-letra-filtros);
+}
+#ingresos-panel .spnf-filtro summary { padding: 6px 8px; border-color: #cfdbeb; }
+#rec-presion-corte { margin: 5px 0 0; }
+#rec-presion-corte:empty { display: none; }
+
+/* Comparación mensual: total y detalle comparten la selección de gestiones. */
+.rec-comparacion-columnas {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+}
+.rec-comparacion-columnas h3 { margin: 0; font-size: 16px; line-height: 32px; }
+.rec-comparacion-columnas label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13px; }
+#rec-comparacion-impuesto {
+  max-width: 100%; min-width: 0; padding: 6px 8px;
+  border: 1px solid #cfdbeb; border-radius: 6px; background: white; color: inherit;
+}
+@media (max-width: 900px) {
+  .rec-comparacion-columnas { grid-template-columns: minmax(0,1fr); }
+}
+
+/* Encabezados y cortes de los gráficos de Ingresos. */
+:is(#ingresos-spnf, #recaudacion-nacional, #rec-comparacion, #rec-presion, #ingresos-panel) .ingresos-cabecera :is(h1,h2),
+#rec-impuestos > h2 {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: left;
+}
+:is(#ingresos-spnf, #recaudacion-nacional, #rec-comparacion, #rec-presion) .ingresos-cabecera p,
+#rec-impuestos .rec-metodo {
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+}
+.ingresos-tarjeta .spnf-nota {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #71675f;
+  text-align: left;
+}
+.ingresos-tarjeta .spnf-nota:empty { display: none; }

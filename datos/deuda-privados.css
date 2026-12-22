@@ -1,0 +1,38 @@
+/* Dos gráficos en una columna, cada uno a todo el ancho. */
+.deuda-privados { color: #3e2c1e; }
+.deuda-privados h1 { font-size: 24px; font-weight: 700; text-align: left; margin: 0 0 12px; }
+.deuda-privados-columnas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.deuda-privados-tarjeta { min-width: 0; border: 1px solid #e4dcd2; border-radius: 10px; padding: 14px; background: #fff; }
+.deuda-privados-tarjeta header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.deuda-privados-tarjeta h2 { font-size: 24px; font-weight: 700; text-align: left; margin: 0; border: 0; padding: 0; }
+.deuda-privados-tarjeta header p { font-size: 14px; font-weight: 400; text-align: left; margin: 4px 0 0; }
+.deuda-privados-excel { display: inline-block; background: #3e2c1e; color: #fff; padding: 7px 10px; border-radius: 6px; font-size: 13px; text-decoration: none; }
+.deuda-privados-excel:hover, .deuda-privados-excel:focus { background: #59422e; color: #fff; }
+.deuda-privados .modebar-group { background: #fff !important; }
+
+/* Evitar que el ancho inicial de Plotly desborde la columna de la cuadrícula. */
+.deuda-privados-grafico,
+.deuda-privados-grafico > div,
+.deuda-privados-grafico .plotly-graph-div {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Limitar ambos lienzos a sus respectivas columnas. */
+.deuda-privados,
+.deuda-privados-columnas { width: 100%; min-width: 0; max-width: 100%; }
+.deuda-privados-tarjeta { box-sizing: border-box; width: 100%; }
+.deuda-privados-grafico { position: relative; overflow: hidden; }
+
+.deuda-privados-corte {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #71675f;
+  text-align: left;
+}
+
+/* Separación del menú, del título y de los tres recuadros. */
+.deuda-privados { box-sizing: border-box; padding-top: 18px; padding-inline: clamp(12px, 2vw, 40px); }
+.deuda-privados h1 { margin-bottom: 18px; }
+.deuda-privados-columnas { gap: 26px; }

@@ -1,0 +1,560 @@
+/* ============================================================
+   DEPÓSITOS FMI - HOJA DE ESTILOS INDEPENDIENTE
+   Conserva los estilos originales del indicador, los diagramas
+   y la composición contable. La sección nueva usa fmi-dep-*.
+   ============================================================ */
+
+/* Colores institucionales usados por esta página. */
+:root {
+  --fmi-marron: #3E2C1E;
+  --fmi-bronce: #8C6D3F;
+  --fmi-dorado: #A47B32;
+  --fmi-verde: #6E8B5A;
+  --fmi-violeta: #3B1E6E;
+  --fmi-rojo: #C7342E;
+  --fmi-borde: #E5E0D8;
+}
+
+/* ============================================================
+   1. NUEVO CUADRO: GRÁFICO + INDICADORES, SEGÚN BOCETO
+   ============================================================ */
+
+.fmi-dep-cuadro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(250px, 0.85fr);
+  align-items: stretch;
+  gap: 12px 24px;
+  /* Iguala los márgenes laterales de la sección original de depósitos. */
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid var(--fmi-borde);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 18px 0 20px;
+  box-sizing: border-box;
+}
+
+.fmi-dep-encabezado {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fmi-dep-encabezado h2 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--fmi-marron);
+  margin: 0 0 5px;
+  border: none;
+}
+
+.fmi-dep-encabezado p {
+  color: #706960;
+  font-size: 12px;
+  margin: 0;
+}
+
+.fmi-dep-fecha {
+  color: var(--fmi-marron);
+  font-size: 12px;
+  white-space: nowrap;
+  border: 1px solid var(--fmi-borde);
+  border-radius: 7px;
+  padding: 8px 11px;
+  background: #FFFFFF;
+}
+
+.fmi-dep-grafico {
+  min-width: 0;
+  overflow: hidden; /* Impide que Plotly cubra las tarjetas contiguas. */
+  background: #FFFFFF;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.fmi-dep-grafico h3 {
+  color: var(--fmi-marron);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 2px 0 8px;
+  border: 0;
+}
+
+.fmi-dep-plot-host {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  contain: inline-size;
+}
+
+.fmi-dep-plot-host .js-plotly-plot,
+.fmi-dep-plot-host .plotly-graph-div {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.fmi-dep-indicadores {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 14px;
+  padding: 12px 0 8px;
+}
+
+.fmi-dep-indicador {
+  display: block;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 2px 6px;
+  box-sizing: border-box;
+}
+
+.fmi-dep-indicador h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #706960;
+  line-height: 1.35;
+  margin: 0 0 5px;
+  border: 0;
+}
+
+.fmi-dep-valor {
+  color: var(--fmi-marron);
+  font-size: 23px; /* Tamaño de los valores de los tres indicadores. */
+  line-height: 1.22;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: normal;
+}
+
+.fmi-dep-indicador p {
+  color: #706960;
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 5px 0 0;
+}
+
+.fmi-dep-indicador.cumplimiento {
+  background: #F8F5F0;
+  border: 1px solid var(--fmi-borde);
+  border-radius: 10px;
+  padding: 13px 14px;
+}
+
+.fmi-dep-cumplimiento-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.fmi-dep-cumplimiento-cabecera h3 {
+  margin: 0;
+}
+
+.fmi-dep-estado {
+  font-weight: 700;
+  font-size: 12px;
+  border-radius: 16px;
+  padding: 4px 8px;
+}
+
+.fmi-dep-estado.cumple { color: #286D47; background: #E0F2E6; }
+.fmi-dep-estado.alerta { color: var(--fmi-rojo); background: #FBE5E3; }
+
+.fmi-dep-margen {
+  font-size: 21px;
+  font-weight: 800;
+  margin-top: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.fmi-dep-margen.cumple { color: #286D47; }
+.fmi-dep-margen.alerta { color: var(--fmi-rojo); }
+
+.fmi-dep-pie {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 7px 20px;
+  border-top: 1px solid #EEE9E1;
+  padding-top: 12px;
+  margin-top: 5px;
+  color: #706960;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   2. CUADRO DESCRIPTIVO ORIGINAL DEL INDICADOR FMI
+   ============================================================ */
+
+.fmi-card {
+  background: #FFFFFF;
+  border: 1px solid var(--fmi-borde);
+  border-left: 4px solid var(--fmi-dorado);
+  border-radius: 6px;
+  padding: 13px 16px;
+  margin: 16px 0;
+  box-shadow: 0 2px 6px rgba(57, 37, 22, 0.03);
+}
+
+.fmi-card h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #392516;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  border: 0;
+  margin: 0 0 7px;
+  padding: 0;
+}
+
+.fmi-card p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #392516;
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ============================================================
+   3. METODOLOGÍAS ORIGINALES: CONSERVAR DOS PANELES
+   ============================================================ */
+
+.depositos-metodologias {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important;
+  gap: 16px !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  margin: 18px 0 20px !important;
+}
+
+.depositos-metodologias > .metodologia-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  height: auto !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  background: #FFFFFF !important;
+  border: 1px solid var(--fmi-borde);
+  border-radius: 12px !important;
+  padding: 14px 12px 16px !important;
+}
+
+.depositos-metodologias .metodologia-titulo {
+  width: 100%;
+  color: #171C2E !important;
+  text-align: center !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  margin: 0 0 12px !important;
+  line-height: 1.3;
+  flex-shrink: 0;
+}
+
+.depositos-metodologias .grafico-variacion,
+.depositos-metodologias .mermaid {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.depositos-metodologias .grafico-variacion {
+  margin: 8px auto 12px !important;
+}
+
+.depositos-metodologias .mermaid svg {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+}
+
+.depositos-metodologias .depositos-saldo .cell,
+.depositos-metodologias .depositos-saldo .cell-output,
+.depositos-metodologias .depositos-saldo .cell-output-display {
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.depositos-metodologias .nodeLabel,
+.depositos-metodologias .nodeLabel p {
+  font-size: 15px !important;
+  line-height: 1.2 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.depositos-metodologias .depositos-nota-evaluacion {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  margin: 12px auto 0 !important;
+  padding: 0 0 20px !important;
+  color: #392516 !important;
+  font-size: 14px;
+  line-height: 1.6;
+  border: 1px solid #E7C994 !important;
+  background: #F8F5F0 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+}
+
+.depositos-metodologias .depositos-criterio-titulo {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  background: #F3E8D5;
+  color: #392516;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px 15px;
+  margin: 0 0 16px;
+}
+
+.depositos-metodologias .depositos-nota-evaluacion > p {
+  margin: 12px 0 !important;
+  padding: 0 18px !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+}
+
+.depositos-metodologias .depositos-nota-evaluacion .math.display {
+  margin: 18px 0 !important;
+  text-align: center !important;
+  font-size: 18px !important;
+}
+
+/* ============================================================
+   4. COMPOSICIÓN CONTABLE ORIGINAL (BARRAS Y TABLA)
+   ============================================================ */
+
+.depositos-ejecutivo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px;
+  width: 100%;
+  margin-top: 22px;
+  align-items: stretch;
+}
+
+.depositos-ejecutivo > .depositos-panel-ejecutivo {
+  background: #FFFFFF;
+  border: 1px solid #DFE5EB;
+  border-radius: 12px;
+  padding: 20px 24px;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.depositos-ejecutivo .depositos-panel-ejecutivo h3 {
+  color: #392516;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  border: none;
+}
+
+.depositos-ejecutivo .creditos-subtitulo {
+  color: #64748B;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.depositos-ejecutivo .creditos-barras {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.depositos-ejecutivo .creditos-barra-fila {
+  display: grid;
+  grid-template-columns:
+    minmax(130px, 1.2fr) minmax(120px, 2fr) minmax(105px, 0.9fr);
+  gap: 10px;
+  align-items: center;
+  min-height: 24px;
+}
+
+.depositos-ejecutivo .creditos-barra-nombre {
+  color: #392516;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.depositos-ejecutivo .creditos-barra-fondo {
+  background: #F0EBE3;
+  height: 15px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.depositos-ejecutivo .creditos-barra-valor {
+  height: 100%;
+  border-radius: 2px;
+}
+
+.depositos-ejecutivo .creditos-barra-valor.principal { background: #392516; }
+.depositos-ejecutivo .creditos-barra-valor.secundaria { background: #A47B32; }
+
+.depositos-ejecutivo .creditos-barra-etiqueta {
+  color: #392516;
+  font-size: 12px;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.depositos-ejecutivo .creditos-nota {
+  color: #64748B;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+.depositos-ejecutivo .creditos-tabla-contenedor {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.depositos-ejecutivo .creditos-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  font-size: 12px;
+}
+
+.depositos-ejecutivo .creditos-tabla th {
+  color: #392516;
+  font-weight: 700;
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid #C9B38E;
+}
+
+.depositos-ejecutivo .creditos-tabla td {
+  color: #392516;
+  padding: 7px 6px;
+  border-bottom: 1px solid #EAE3D8;
+  vertical-align: middle;
+}
+
+.depositos-ejecutivo .creditos-tabla th:first-child,
+.depositos-ejecutivo .creditos-tabla td:first-child {
+  white-space: nowrap;
+}
+
+.depositos-ejecutivo .creditos-tabla th:nth-child(2),
+.depositos-ejecutivo .creditos-tabla td:nth-child(2) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.depositos-ejecutivo .creditos-tabla th:nth-child(n+3),
+.depositos-ejecutivo .creditos-tabla .creditos-numero {
+  text-align: right;
+}
+
+.depositos-ejecutivo .creditos-tabla .creditos-numero {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.depositos-ejecutivo .creditos-tabla tfoot td {
+  color: #392516;
+  background: #F3EBDD;
+  font-weight: 700;
+  border-top: 1px solid #A47B32;
+}
+
+.depositos-ejecutivo .creditos-tabla tbody tr:hover {
+  background: #F7F4EE;
+}
+
+/* ============================================================
+   5. ADAPTACIÓN A PANTALLAS PEQUEÑAS
+   ============================================================ */
+
+@media (max-width: 1180px) {
+  .fmi-dep-cuadro { grid-template-columns: minmax(0, 1fr); }
+  .fmi-dep-indicadores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 8px 0;
+  }
+}
+
+@media (max-width: 1050px) {
+  .depositos-metodologias {
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: start !important;
+  }
+  .depositos-ejecutivo { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .fmi-dep-cuadro {
+    width: calc(100% - 28px);
+    margin: 14px 14px 18px;
+    padding: 14px;
+  }
+  .fmi-dep-indicadores { grid-template-columns: minmax(0, 1fr); }
+  .fmi-dep-valor { font-size: 21px; }
+  .depositos-ejecutivo > .depositos-panel-ejecutivo { padding: 14px; }
+  .depositos-ejecutivo .creditos-barra-fila {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .depositos-ejecutivo .creditos-barra-nombre { grid-column: 1 / -1; }
+}
+
+/* Seguimiento mensual del programa */
+.dep-seguimiento { padding:18px; border:1px solid var(--fmi-borde); border-radius:12px; background:white; color:var(--fmi-marron); }
+.dep-seguimiento .dep-cabecera { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.dep-seguimiento .dep-cabecera { flex-wrap:wrap; margin-bottom:16px; }
+.dep-seguimiento .dep-cabecera h2 { margin:0; border:0; padding:0; font-size:24px; font-weight:700; }
+.dep-seguimiento .dep-cabecera p { margin:4px 0 0; font-size:14px; }
+.dep-excel { border-radius:6px; padding:8px 12px; background:var(--fmi-marron); color:white; text-decoration:none; font-size:13px; }
+.dep-excel:hover, .dep-excel:focus { color:white; background:#59422e; }
+.dep-grafico { min-width:0; }
+.dep-seguimiento .dep-nota { margin-top:10px; font-size:12px; color:#71675f; }
+
+.dep-modulo {
+  width: 100%;
+  margin: 18px 0;
+  box-sizing: border-box;
+  padding-inline: clamp(16px, 2.15vw, 40px);
+}
+.dep-titulo { font-size:28px; font-weight:700; color:var(--fmi-marron); }
+.dep-modulo .dep-titulo { margin:0 0 16px; }
+.dep-modulo .dep-grafico { width:100%; max-width:100%; contain:inline-size; }
+.dep-modulo .dep-grafico .plotly-graph-div { max-width:100%; }
+.dep-modulo .dep-nota { margin-bottom:0; }
+
+.dep-modulo .dep-grafico { overflow:hidden; }
+.dep-modulo iframe.dep-lienzo { display:block; width:100%; max-width:100%; height:490px; border:0; margin:0; }
